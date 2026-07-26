@@ -63,6 +63,26 @@ const STOPWORDS: ReadonlySet<string> = new Set([
   "to", "too", "two", "under", "until", "up", "very", "was", "we", "were", "what",
   "when", "where", "whether", "which", "while", "who", "whom", "why", "will", "with",
   "would", "you", "your", "yours", "yourself", "yourselves",
+
+  // Non-topical general-purpose verbs, quantifiers and comparatives. These are not
+  // function words in the strict grammatical sense, which is why they survived the
+  // first pass — but they carry no subject matter, and in a 419-document catalogue
+  // they are rare enough to clear the df/N discriminative test. Production proved
+  // the point by rendering "Covers 'zero', 'know' and 'need'" next to a real number,
+  // which makes the real number look invented too.
+  //
+  // Deliberately NOT added: domain terms that only look generic. "zero" and "trust"
+  // stay, because "zero trust" is a security topic; "edge", "cloud" and "data" stay
+  // for the same reason. The bar is "means nothing on its own in any domain".
+  "know", "knows", "need", "needs", "want", "wants", "get", "gets", "got",
+  "make", "makes", "made", "use", "used", "using", "take", "takes", "come", "comes",
+  "give", "gives", "look", "looks", "thing", "things", "everything", "anything",
+  "something", "nothing", "everyone", "someone", "way", "ways", "lot", "lots",
+  "better", "best", "worse", "worst", "faster", "fastest", "slower", "bigger",
+  "good", "great", "bad", "big", "small", "new", "old", "easy", "hard", "simple",
+  "really", "actually", "maybe", "perhaps", "always", "never", "often", "sometimes",
+  "let", "lets", "keep", "keeps", "put", "puts", "find", "finds", "help", "helps",
+  "start", "starts", "stop", "stops", "going", "doesn", "isn", "aren", "wasn",
 ]);
 
 /**

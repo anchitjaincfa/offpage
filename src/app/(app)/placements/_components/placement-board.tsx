@@ -82,6 +82,17 @@ interface VerificationRecord extends PlacementVerification {
   readonly id: string;
 }
 
+/**
+ * A post whose current answer differs from the audit's, and the verified
+ * placement that makes it differ. Derived on every render — never written back
+ * onto the audit, which is immutable by design.
+ */
+interface VerdictOverride {
+  readonly postUrl: string;
+  readonly placement: PlacementRecord;
+  readonly verification: VerificationRecord;
+}
+
 const STAGE_BADGE: Record<PlacementStage, BadgeVariant> = {
   queued: "secondary",
   pitched: "accent",
@@ -136,27 +147,24 @@ export function PlacementBoard({ data, siteSlug }: PlacementBoardProps) {
    * The override layer. Derived, never stored on top of the audit: a post appears
    * here only because a verification we performed said `verified`.
    */
-  const overrides = useMemo(() => {
-    const byPost = new Map<
-      string,
-      { readonly placement: PlacementRecord; readonly verification: VerificationRecord }
-    >();
+  const overrides = useMemo<readonly VerdictOverride[]>(() => {
+    const byPost = new Map<string, VerdictOverride>();
     for (const placement of placements) {
       const history = historyById[placement.id] ?? [];
       const latestVerified = [...history]
         .reverse()
         .find((entry) => movesVerdict(entry.status));
       if (!latestVerified) continue;
-      // First verified placement wins the explanation; the rest are still listed
-      // under the placement itself.
-      if (!byPost.has(placement.postUrl)) {
-        byPost.set(placement.postUrl, {
-          placement,
-          verification: latestVerified,
-        });
-      }
+      // The first verified placement carries the explanation; any others stay
+      // listed under their own card.
+      if (byPost.has(placement.postUrl)) continue;
+      byPost.set(placement.postUrl, {
+        postUrl: placement.postUrl,
+        placement,
+        verification: latestVerified,
+      });
     }
-    return [...byPost.entries()];
+    return [...byPost.values()];
   }, [placements, historyById]);
 
   async function verify(
@@ -486,10 +494,7 @@ function OverridePanel({
   auditCapturedAt,
   postsByUrl,
 }: {
-  overrides: readonly [
-    string,
-    { placement: PlacementRecord; verification: VerificationRecord },
-  ][];
+  overrides: readonly VerdictOverride[];
   auditCapturedAt: string;
   postsByUrl: Map<string, PlacementBoardData["posts"][number]>;
 }) {
@@ -519,14 +524,14 @@ function OverridePanel({
         </p>
       ) : (
         <ul className="divide-y divide-border">
-          {overrides.map(([postUrl, entry]) => {
-            const post = postsByUrl.get(postUrl);
+          {overrides.map((entry) => {
+            const post = postsByUrl.get(entry.postUrl);
             const auditVerdict: Verdict = post?.auditVerdict ?? "INCOMPLETE";
             const anchor = entry.verification.matches[0] ?? null;
             return (
-              <li key={postUrl} className="px-5 py-4">
+              <li key={entry.postUrl} className="px-5 py-4">
                 <a
-                  href={postUrl}
+                  href={entry.postUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="text-sm font-semibold hover:underline"
