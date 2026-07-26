@@ -1,0 +1,496 @@
+{
+  "slug": "kentcdodds",
+  "domain": "kentcdodds.com",
+  "name": "Kent C. Dodds Blog",
+  "sizeClass": "solo operator / indie blog",
+  "capturedAt": "2026-07-26T05:43:53Z",
+  "discovery": {
+    "method": "rss",
+    "sourceUrl": "https://kentcdodds.com/blog/rss.xml",
+    "robotsUrl": "https://kentcdodds.com/robots.txt",
+    "sitemapUrl": "https://kentcdodds.com/sitemap.xml",
+    "note": "robots.txt -> sitemap.xml (flat urlset, no publish dates). Blog RSS carries real pubDate (date-only granularity, normalised to 00:00:00Z). 212 items in feed, newest 60 kept. wordCount null: feed has no content:encoded and post bodies are client-rendered."
+  },
+  "posts": [
+    {
+      "url": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "title": "Implementing Hybrid Semantic + Lexical Search",
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Semantic search alone wasn't good enough. Here's how I improved search on kentcdodds.com through three rounds of iteration with Cursor and GPT-5.4, each time learning something that the previous design missed."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "title": "Simplifying Containers with Cloudflare Sandboxes",
+      "publishedAt": "2026-03-11T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How I replaced a long-lived Cloudflare Container with a one-shot Cloudflare Sandbox, deleted most of the control-plane code, and let an agent do the heavy lifting in less than an hour of my own time."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "title": "Migrating to Workspaces and Nx",
+      "publishedAt": "2026-03-10T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "The interesting part of moving kentcdodds.com to npm workspaces was not the file moves. It was everything the file moves broke."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "title": "Offloading FFmpeg with Cloudflare",
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How I moved Call Kent podcast episode processing off my primary Fly.io app server and onto Cloudflare Queues and Containers: what broke, what I missed, and whether it was worth the complexity."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "title": "Building Semantic Search on my Content",
+      "publishedAt": "2026-02-24T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I've added some pretty cool AI-powered features to kentcdodds.com and I want to tell you all about it."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "title": "Helping YOU ask ME questions with AI",
+      "publishedAt": "2026-02-24T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Here's how I've made it easier for you to call into the Call Kent podcast without having to record yourself and also make yourself anonymous using AI."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "title": "How I used Cursor to Migrate Frameworks",
+      "publishedAt": "2026-02-20T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I upgraded kentcdodds.com from Remix v2 to React Router v7 in a day with over 17k lines of code changed. Here's how I did it."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "title": "The Dow's Start on the Covenant Path",
+      "publishedAt": "2026-01-05T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "My experience sharing the gospel with Jeremiah and Beiyi Dow"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/2025-in-review",
+      "title": "2025 in Review",
+      "publishedAt": "2025-12-31T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Looking back over my 2025 and looking forward to my 2026"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "title": "The next chapter: EpicAI.pro",
+      "publishedAt": "2025-04-10T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "What I'm working on with AI education and why I think it's the future."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "title": "AI is taking your job",
+      "publishedAt": "2024-11-21T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "AI is changing how hiring works, and that makes in person connections even more important."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "title": "How I increased my visibility",
+      "publishedAt": "2024-10-29T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Someone asked me this and here's my answer."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/2023-in-review",
+      "title": "2023 in Review",
+      "publishedAt": "2023-12-20T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "A review of what happened in the life of Kent C. Dodds in 2023"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/launching-epic-web",
+      "title": "Launching Epic Web",
+      "publishedAt": "2023-12-20T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "The story of how Epic Web came to be"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "title": "Stop Being a Junior",
+      "publishedAt": "2023-05-30T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Some advise for people who still consider themselves junior developers"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "title": "RSC with Dan Abramov and Joe Savona Live Stream",
+      "publishedAt": "2023-03-14T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I had a live streamed conversation with Joe Savona and Dan Abramov. Here's a summary of our discussion."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "title": "Fixing a Memory Leak in a Production Node.js App",
+      "publishedAt": "2023-01-12T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How I found and fixed a memory leak on kentcdodds.com"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/2022-in-review",
+      "title": "2022 in Review",
+      "publishedAt": "2022-12-29T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "A review of what happened in the KCD world in 2022"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/my-car-accident",
+      "title": "My Car Accident",
+      "publishedAt": "2022-12-29T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I was involved in a very bad car accident in 2022. Here's the story."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "title": "I Migrated from a Postgres Cluster to Distributed SQLite with LiteFS",
+      "publishedAt": "2022-11-21T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Why and how I migrated from distributed postgres to distributed sqlite on kentcdodds.com"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "title": "I'm building EpicWeb.dev",
+      "publishedAt": "2022-09-07T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I've struck out on my own again to focus on my most ambitious project yet."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "title": "A review of my time at Remix",
+      "publishedAt": "2022-09-06T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "As I move on to my next adventure, I want to take this opportunity to review what I accomplished while at Remix."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "title": "Remix: The Yang to React's Yin",
+      "publishedAt": "2022-03-24T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Remix fills the missing piece that all React web applications need: The Network Chasm"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "title": "How I help you build better websites",
+      "publishedAt": "2021-11-15T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I'm making a career move to more effectively help you make the web (and the world) better."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/why-i-love-remix",
+      "title": "Why I Love Remix",
+      "publishedAt": "2021-11-13T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I've written tens of thousands of lines of code with Remix and I want to tell you why I love using this framework."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+      "title": "The State Initializer Pattern",
+      "publishedAt": "2021-11-05T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "A simple pattern used in libraries like downshift and ReachUI to enable component/hook users to initialize your state and even reset it to that initial value."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-to-react",
+      "title": "How to React ⚛️",
+      "publishedAt": "2021-11-03T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Let's see how learning React ⚛️ in the right order can make it less overwhelming."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+      "title": "Get a catch block error message with TypeScript",
+      "publishedAt": "2021-10-28T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "TypeScript forces you to acknowledge you can't know what was thrown making getting the error message a pain. Here's how you can manage it."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+      "title": "Building an awesome image loading experience",
+      "publishedAt": "2021-10-19T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How Unsplash's blurred image loading works and why I did mine differently for a more excellent experience on my site."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+      "title": "How Remix makes CSS clashes predictable",
+      "publishedAt": "2021-10-13T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Remix has this beautifully simple feature for CSS that I want to tell you all about."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+      "title": "Introducing the new kentcdodds.com",
+      "publishedAt": "2021-10-04T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "This site just experienced a huge rewrite and I want to show you around a bit."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+      "title": "How I built a modern website in 2021",
+      "publishedAt": "2021-09-29T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "I rewrote kentcdodds.com using the latest technologies and I want to talk about what I did."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+      "title": "How to use React Context effectively",
+      "publishedAt": "2021-06-05T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to create and expose React Context providers and consumers"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+      "title": "Static vs Unit vs Integration vs E2E Testing for Frontend Apps",
+      "publishedAt": "2021-06-03T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "What these mean, why they matter, and why they don't"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "title": "The Testing Trophy and Testing Classifications",
+      "publishedAt": "2021-06-03T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to interpret the testing trophy for optimal clarity"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+      "title": "Array reduce vs chaining vs for loop",
+      "publishedAt": "2021-05-24T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "A comparison of different approaches to operating on an array"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+      "title": "Don't Solve Problems, Eliminate Them",
+      "publishedAt": "2021-05-11T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How eliminating problems can drastically simplify your codebases and life"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+      "title": "Super Simple Start to Remix",
+      "publishedAt": "2021-05-03T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "The simplest distraction-free version of a remix app"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+      "title": "Super Simple Start to ESModules in Node.js",
+      "publishedAt": "2021-04-08T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "All supported versions of Node.js support ESModules now. Here's how to get started using them."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+      "title": "JavaScript Pass By Value Function Parameters",
+      "publishedAt": "2021-03-23T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How it works and how to work with it... and around it"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+      "title": "How to write a Constrained Identity Function (CIF) in TypeScript",
+      "publishedAt": "2021-03-09T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "A handy advanced TypeScript pattern to increase your productivity."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+      "title": "How to optimize your context value",
+      "publishedAt": "2021-03-08T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Why and how you can optimize your context provider's value to avoid performance issues"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+      "title": "How to write a React Component in TypeScript",
+      "publishedAt": "2021-03-04T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "There are plenty of ways to do it, here's how I recommend typing React Components"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+      "title": "TypeScript Function Syntaxes",
+      "publishedAt": "2021-02-25T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "The syntax for various functions and function types in TypeScript with simple examples."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/listify-a-java-script-array",
+      "title": "Listify a JavaScript Array",
+      "publishedAt": "2021-02-18T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Make a human readable list from an array in JavaScript."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+      "title": "Build vs Buy: Component Libraries edition",
+      "publishedAt": "2021-02-04T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Some things to think about before you decide to create your own component library."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+      "title": "Using fetch with TypeScript",
+      "publishedAt": "2021-01-26T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to make HTTP requests with fetch and TypeScript"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+      "title": "Wrapping React.useState with TypeScript",
+      "publishedAt": "2021-01-19T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to make a custom hook that wraps useState with TypeScript properly"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+      "title": "Define function overload types with TypeScript",
+      "publishedAt": "2021-01-12T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Have your JS expressiveness and type it too."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/2020-in-review",
+      "title": "2020 in Review",
+      "publishedAt": "2021-01-04T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "An overview of what I accomplished in 2020 and a bit about my goals for 2021."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+      "title": "Business and Engineering alignment",
+      "publishedAt": "2020-12-10T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to convince \"the business folks\" to let you do what you want."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+      "title": "Hi, thanks for reaching out to me 👋",
+      "publishedAt": "2020-12-02T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to get help from Kent"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+      "title": "useEffect vs useLayoutEffect",
+      "publishedAt": "2020-12-01T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "The simple rules for when to use each."
+    },
+    {
+      "url": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+      "title": "Super simple start to Firebase functions",
+      "publishedAt": "2020-11-12T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "The simplest getting started guide for Firebase Cloud functions"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+      "title": "Super simple start to Netlify functions",
+      "publishedAt": "2020-11-11T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Easily create server code without worrying about managing servers yourself"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+      "title": "Super Simple Start to css variables",
+      "publishedAt": "2020-10-28T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How to get started using css variables"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+      "title": "Favor Progress Over Pride in Open Source",
+      "publishedAt": "2020-08-24T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "How I deprecated my most popular open source project in favor of a better library"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/testing-implementation-details",
+      "title": "Testing Implementation Details",
+      "publishedAt": "2020-08-17T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "Testing implementation details is a recipe for disaster. Why is that? And what does it even mean?"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+      "title": "How getting into Open Source has been awesome for me",
+      "publishedAt": "2020-08-10T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "An anecdotal argument for contributing and using open source"
+    },
+    {
+      "url": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+      "title": "useState lazy initialization and function updates",
+      "publishedAt": "2020-08-03T00:00:00Z",
+      "author": "Kent C. Dodds",
+      "wordCount": null,
+      "excerpt": "When to pass a function to useState and setState"
+    }
+  ]
+}

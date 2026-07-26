@@ -1,0 +1,3083 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
+>
+  <url>
+  <loc>https://kentcdodds.com</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/calls</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/calls/01</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/01/balancing-conventions-and-flexibility-in-large-codebases</loc>
+  <lastmod>2024-12-06T22:29:15.749Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/01/why-do-you-use-the-express-adapter-for-your-app</loc>
+  <lastmod>2023-07-01T00:36:54.868Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/01/how-to-shamelessly-self-promote</loc>
+  <lastmod>2025-06-17T19:25:19.294Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/01/best-way-to-reset-a-form</loc>
+  <lastmod>2025-06-17T19:25:17.862Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/01/reusing-components-between-different-projects</loc>
+  <lastmod>2025-06-17T19:25:16.350Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/02/does-the-testing-trophy-need-updating-for-2025</loc>
+  <lastmod>2024-12-09T15:19:51.440Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/02/how-to-deal-with-hiring-developers</loc>
+  <lastmod>2023-07-01T00:37:02.551Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/02/would-you-recommend-to-use-playwright-or-cypress</loc>
+  <lastmod>2025-06-17T19:25:19.321Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/02/could-the-use-state-be-used-without-the-setter</loc>
+  <lastmod>2025-06-17T19:25:17.893Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/02/dealing-with-act-warning-on-react-testing</loc>
+  <lastmod>2025-06-17T19:25:16.382Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/03/dependent-driven-motivation-and-embracing-ai</loc>
+  <lastmod>2025-01-06T19:22:57.678Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/03/passing-state-across-components-in-remix-js</loc>
+  <lastmod>2023-07-01T00:37:10.283Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/03/own-code-vs-library</loc>
+  <lastmod>2025-06-17T19:25:19.350Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/03/how-can-i-incentivize-users-to-not-share-accounts</loc>
+  <lastmod>2025-06-17T19:25:17.926Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/03/difference-in-methods-emanating-from-screen-and-render</loc>
+  <lastmod>2025-06-17T19:25:16.417Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/04/what-are-your-thoughts-about-qwik-and-hydration</loc>
+  <lastmod>2025-01-08T00:39:26.382Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/04/resources-to-learn-senior-development-skills</loc>
+  <lastmod>2023-07-01T00:37:15.690Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/04/how-to-do-feature-flags-with-remix</loc>
+  <lastmod>2025-06-17T19:25:19.376Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/04/i-love-your-website-its-beautiful</loc>
+  <lastmod>2025-06-17T19:25:17.957Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/04/how-do-you-find-new-technology</loc>
+  <lastmod>2025-06-17T19:25:16.446Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/05/how-useful-is-lite-fs-in-2025</loc>
+  <lastmod>2025-01-10T18:01:38.960Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/05/should-i-go-to-college-or-not</loc>
+  <lastmod>2023-07-01T00:37:21.485Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/05/organizing-course-code</loc>
+  <lastmod>2025-06-17T19:25:19.404Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/05/servers-databases-remix</loc>
+  <lastmod>2025-06-17T19:25:17.987Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/05/what-is-the-best-way-to-go-through-epic-react</loc>
+  <lastmod>2025-06-17T19:25:16.473Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/06/when-is-a-promise-not-good-enough-and-i-need-a-web-worker</loc>
+  <lastmod>2025-01-17T16:44:09.205Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/06/a-10-year-old-itch-to-make-a-switch-qa-to-dev</loc>
+  <lastmod>2023-07-10T17:40:10.860Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/06/test-data-to-before-all-or-to-before-each</loc>
+  <lastmod>2025-06-17T19:25:19.431Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/06/using-graph-ql-queries-in-remix-loader-functions</loc>
+  <lastmod>2025-06-17T19:25:18.016Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/06/make-it-stick-interleave-curves</loc>
+  <lastmod>2025-06-17T19:25:16.503Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/07/what-do-you-think-about-mutation-testing-applied-to-components</loc>
+  <lastmod>2025-02-20T17:17:38.977Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/07/remix-full-stack-components-vs-server-components</loc>
+  <lastmod>2023-07-13T16:45:42.916Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/07/frontend-to-fullstack</loc>
+  <lastmod>2025-06-17T19:25:19.456Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/07/in-a-startup-only-testing-in-the-backend</loc>
+  <lastmod>2025-06-17T19:25:18.042Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/07/managing-burnout</loc>
+  <lastmod>2025-06-17T19:25:16.532Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/08/running-audio-in-background-while-still-offline</loc>
+  <lastmod>2025-03-17T17:03:32.358Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/08/best-practice-for-using-local-storage-in-react</loc>
+  <lastmod>2023-07-18T15:19:53.225Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/08/is-add-event-listener-ok-again</loc>
+  <lastmod>2025-06-17T19:25:19.485Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/08/imposter-syndrome-and-working-at-faang</loc>
+  <lastmod>2025-06-17T19:25:18.069Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/08/ssg-hype</loc>
+  <lastmod>2025-06-17T19:25:16.558Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/09/adding-auth-to-mcps</loc>
+  <lastmod>2025-04-17T16:50:02.291Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/09/how-are-you-still-productive</loc>
+  <lastmod>2023-08-03T21:44:58.094Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/09/why-do-you-take-short-breaks-when-coding</loc>
+  <lastmod>2025-06-17T19:25:19.511Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/09/separation-of-rendering-vs-logics-custom-hooks</loc>
+  <lastmod>2025-06-17T19:25:18.096Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/09/how-to-style</loc>
+  <lastmod>2025-06-17T19:25:16.588Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/10/securing-routes-in-react-router-framework</loc>
+  <lastmod>2025-04-28T19:20:15.407Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/10/how-do-you-host-your-videos</loc>
+  <lastmod>2023-08-10T23:25:01.334Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/10/is-using-md5-as-key-an-anti-pattern-in-react</loc>
+  <lastmod>2025-06-17T19:25:19.536Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/10/state-bloating-vs-api-call-again-and-again</loc>
+  <lastmod>2025-06-17T19:25:18.122Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/10/firm-skills</loc>
+  <lastmod>2025-06-17T19:25:16.618Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/11/building-and-maintaining-a-software-blog</loc>
+  <lastmod>2025-04-30T17:41:21.075Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/11/my-skill-stuck-at-current-job-should-i-quit</loc>
+  <lastmod>2023-08-23T21:18:03.947Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/11/testing-code-in-service-files-and-ngxs-store-files</loc>
+  <lastmod>2025-06-17T19:25:19.564Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/11/order-of-courses-to-take</loc>
+  <lastmod>2025-06-17T19:25:18.149Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/11/how-much-of-seniority-is-about-code-skills</loc>
+  <lastmod>2025-06-17T19:25:16.646Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/12/stuck-in-stack-switching-how-do-you-commit-to-one</loc>
+  <lastmod>2025-05-12T19:48:34.018Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/12/conform-sets-novalidate-and-validation-attributes</loc>
+  <lastmod>2023-08-24T15:03:11.882Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/12/appreciation</loc>
+  <lastmod>2025-06-17T19:25:19.593Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/12/understand-whats-effect-and-what-is-derived-state</loc>
+  <lastmod>2025-06-17T19:25:18.177Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/12/work-life-balance</loc>
+  <lastmod>2025-06-17T19:25:16.675Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/13/does-mcp-make-sense-confined-to-a-single-app-to-rethink-ux</loc>
+  <lastmod>2025-05-13T14:59:23.667Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/13/organizing-your-first-workshop</loc>
+  <lastmod>2023-08-25T15:14:38.500Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/13/how-to-test-semantic-html-tables</loc>
+  <lastmod>2025-06-17T19:25:19.621Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/13/feedback-speed-in-tdd</loc>
+  <lastmod>2025-06-17T19:25:18.204Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/13/mirage-js-over-msw</loc>
+  <lastmod>2025-06-17T19:25:16.709Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/14/what-should-i-learn-next</loc>
+  <lastmod>2025-05-22T14:32:10.495Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/14/how-do-you-approach-major-project-updates</loc>
+  <lastmod>2023-08-29T21:18:52.474Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/14/middleware-is-an-antipattern</loc>
+  <lastmod>2025-06-17T19:25:19.647Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/14/using-remix-with-a-custom-backend-nestjs</loc>
+  <lastmod>2025-06-17T19:25:18.230Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/14/how-does-remix-manage-many-css-files-in-a-page</loc>
+  <lastmod>2025-06-17T19:25:16.735Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/15/how-far-can-nested-ui-loaders-go-for-uis-with-list-of-components</loc>
+  <lastmod>2025-09-13T00:50:17.086Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/15/react-lazy-initializers-call-order</loc>
+  <lastmod>2023-08-31T23:41:38.310Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/15/latest-practical-css-techniques-use-tailwind</loc>
+  <lastmod>2025-06-17T19:25:19.674Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/15/isolate-fe-and-be-apps-vs-remix-full-stack</loc>
+  <lastmod>2025-06-17T19:25:18.257Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/15/cypress-component-testing-library-vs-jest</loc>
+  <lastmod>2025-06-17T19:25:16.767Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/16/request-for-o-auth-implementation</loc>
+  <lastmod>2025-09-15T14:19:07.813Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/16/scaling-epic-stack-in-a-single-region</loc>
+  <lastmod>2023-09-12T04:51:52.759Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/16/how-to-handle-action-matching-no-intent</loc>
+  <lastmod>2025-06-17T19:25:19.703Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/16/do-you-read-the-react-source-code</loc>
+  <lastmod>2025-06-17T19:25:18.283Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/16/best-approach-for-building-headless-components</loc>
+  <lastmod>2025-06-17T19:25:16.797Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/17/suggestion-on-career-advice</loc>
+  <lastmod>2025-09-24T18:49:47.357Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/17/am-i-stuck-in-tutorial-heck</loc>
+  <lastmod>2023-09-12T15:01:35.614Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/17/the-remix-testing-methodology</loc>
+  <lastmod>2025-06-17T19:25:19.730Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/17/thinking-process-when-reviewing-code</loc>
+  <lastmod>2025-06-17T19:25:18.311Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/17/how-to-buy-for-epic-react-in-installments</loc>
+  <lastmod>2025-06-17T19:25:16.827Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/18/web-framework-choice</loc>
+  <lastmod>2025-09-26T18:12:42.642Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/18/why-didnt-you-break-root-tsx-into-smaller-components</loc>
+  <lastmod>2023-09-21T20:07:10.836Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/18/how-do-you-deal-with-partial-types</loc>
+  <lastmod>2025-06-17T19:25:19.758Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/18/how-to-identify-which-button-submits-a-form</loc>
+  <lastmod>2025-06-17T19:25:18.338Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/18/filling-cs-concept-holes-as-a-non-cs-major</loc>
+  <lastmod>2025-06-17T19:25:16.855Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/19/in-which-situations-would-you-recommend-using-rsc-with-react-router</loc>
+  <lastmod>2025-10-27T20:36:27.655Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/19/improving-as-a-software-engineer</loc>
+  <lastmod>2023-09-22T19:23:30.663Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/19/tailwind-class-overriding</loc>
+  <lastmod>2025-06-17T19:25:19.785Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/19/lack-of-experience-when-problem-solving</loc>
+  <lastmod>2025-06-17T19:25:18.365Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/19/where-did-those-diagrams-come-from</loc>
+  <lastmod>2025-06-17T19:25:16.884Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/20/significance-of-in-typescript-applications</loc>
+  <lastmod>2025-10-28T18:10:45.232Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/20/what-is-full-stack-for-epic-web-dev</loc>
+  <lastmod>2023-10-10T16:23:21.431Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/20/how-to-handle-file-uploads-in-remix</loc>
+  <lastmod>2025-06-17T19:25:19.812Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/20/why-framer-motion-for-animations</loc>
+  <lastmod>2025-06-17T19:25:18.392Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/20/what-are-your-thoughts-on-svelte</loc>
+  <lastmod>2025-06-17T19:25:16.912Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/21/getting-a-developer-job-in-the-ai-chaos</loc>
+  <lastmod>2025-11-25T17:41:00.762Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/21/epic-web-dev-is-now-available</loc>
+  <lastmod>2023-10-18T17:50:47.264Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/21/whats-your-opinion-on-atomic-design</loc>
+  <lastmod>2025-06-17T19:25:19.837Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/21/remix-anti-patterns</loc>
+  <lastmod>2025-06-17T19:25:18.421Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/21/what-did-paypal-scripts-do</loc>
+  <lastmod>2025-06-17T19:25:16.940Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/22/conference-workshop-advice</loc>
+  <lastmod>2025-12-01T22:05:19.977Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/22/building-and-testing-an-mdx-based-blog</loc>
+  <lastmod>2023-10-27T15:39:19.226Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/22/how-close-should-a-hook-be-to-its-usage</loc>
+  <lastmod>2025-06-17T19:25:19.865Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/22/catch-boundary-on-empty-datasets</loc>
+  <lastmod>2025-06-17T19:25:18.451Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/22/why-remix-over-other-react-frameworks</loc>
+  <lastmod>2025-06-17T19:25:16.966Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/23/from-ai-automation-to-full-stack-engineering</loc>
+  <lastmod>2026-01-06T22:21:28.151Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/23/client-hints-and-profiling</loc>
+  <lastmod>2023-11-16T16:58:12.041Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/23/tips-for-creating-a-npm-package-stack-supporting</loc>
+  <lastmod>2025-06-17T19:25:19.892Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/23/asserting-props-on-click-in-react-testing-library</loc>
+  <lastmod>2025-06-17T19:25:18.483Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/23/how-to-plan-curriculum</loc>
+  <lastmod>2025-06-17T19:25:16.994Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/24/call-kent-podcast-updates</loc>
+  <lastmod>2026-02-24T17:50:07.300Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/24/code-organization-in-full-stack-apps</loc>
+  <lastmod>2023-11-21T17:31:35.730Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/24/playwright-support</loc>
+  <lastmod>2025-06-17T19:25:19.918Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/24/tests-for-accessible-error-messages</loc>
+  <lastmod>2025-06-17T19:25:18.512Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/24/traditional-logins-vs-passwordless-magic-links</loc>
+  <lastmod>2025-06-17T19:25:17.025Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/25/bridging-the-gap-to-community-influence-as-a-senior-engineer</loc>
+  <lastmod>2026-02-25T17:17:17.856Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/25/jake-lazaroffs-article-on-web-components</loc>
+  <lastmod>2023-12-19T21:12:49.116Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/25/aws-job-opportunity</loc>
+  <lastmod>2025-06-17T19:25:19.944Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/25/i18n-and-remix</loc>
+  <lastmod>2025-06-17T19:25:18.542Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/25/why-is-forward-ref-required-to-limit-re-renders</loc>
+  <lastmod>2025-06-17T19:25:17.060Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/26/what-to-learn</loc>
+  <lastmod>2026-03-06T19:47:02.950Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/26/using-downshift-with-conform-to-manage-an-input</loc>
+  <lastmod>2024-01-03T16:51:28.812Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/26/what-makes-a-good-react-js-developer</loc>
+  <lastmod>2025-06-17T19:25:19.971Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/26/nivo-charts-issue</loc>
+  <lastmod>2025-06-17T19:25:18.571Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/26/using-fly-io-replays</loc>
+  <lastmod>2025-06-17T19:25:17.093Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/27/exposing-internal-styles-from-design-system</loc>
+  <lastmod>2026-03-09T19:18:03.529Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/27/generating-css-with-remix-resource-routes</loc>
+  <lastmod>2024-01-04T16:00:10.037Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/27/how-are-redux-thunks-implementation-details</loc>
+  <lastmod>2025-06-17T19:25:19.998Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/27/querying-the-data-in-nested-routes</loc>
+  <lastmod>2025-06-17T19:25:18.599Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/27/how-small-should-components-be</loc>
+  <lastmod>2025-06-17T19:25:17.127Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/05/28/exploring-interests-at-15</loc>
+  <lastmod>2026-07-15T03:51:08.526Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/28/remix-flat-routes-vs-remix-v2-router</loc>
+  <lastmod>2024-01-05T19:37:21.326Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/28/advice-for-a-company-afraid-of-using-node</loc>
+  <lastmod>2023-07-01T00:32:58.313Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/28/learning-frontend-architecture</loc>
+  <lastmod>2025-06-17T19:25:18.628Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/28/forms-in-react</loc>
+  <lastmod>2025-06-17T19:25:17.164Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/29/data-structures-and-algorithms</loc>
+  <lastmod>2024-01-08T15:55:24.337Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/29/tips-on-making-the-most-of-your-short-breaks</loc>
+  <lastmod>2023-07-01T00:33:03.266Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/29/how-to-build-a-committed-following</loc>
+  <lastmod>2025-06-17T19:25:18.656Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/29/why-x-state</loc>
+  <lastmod>2025-06-17T19:25:17.200Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/30/its-fine-to-re-render</loc>
+  <lastmod>2024-01-12T15:20:29.996Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/30/looking-for-the-best-talk-idea</loc>
+  <lastmod>2023-07-01T00:33:07.695Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/30/use-memo-vs-react-memo-when-it-comes-to-jsx</loc>
+  <lastmod>2025-06-17T19:25:18.685Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/30/pricing-low-demand-workshops</loc>
+  <lastmod>2025-06-17T19:25:17.233Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/31/unpaid-internships-and-indentured-servitude</loc>
+  <lastmod>2024-01-15T18:12:18.990Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/31/inline-styles-vs-css-file-styles</loc>
+  <lastmod>2023-07-01T00:33:12.540Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/31/using-user-event-vs-fire-event</loc>
+  <lastmod>2025-06-17T19:25:18.712Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/31/some-advice-for-developers-about-the-design</loc>
+  <lastmod>2025-06-17T19:25:17.261Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/32/toasts-in-remix</loc>
+  <lastmod>2024-01-16T16:46:37.119Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/32/what-is-your-latest-thinking-on-render-props</loc>
+  <lastmod>2023-07-01T00:33:16.755Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/32/react-app-doesnt-work-on-ie-11</loc>
+  <lastmod>2025-06-17T19:25:18.739Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/32/magic-links-require-timely-email-delivery</loc>
+  <lastmod>2025-06-17T19:25:17.289Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/33/a-button-per-form-or-one-form-with-multiple-buttons</loc>
+  <lastmod>2024-01-26T21:31:00.370Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/33/seeking-for-solution-and-advice-to-progress</loc>
+  <lastmod>2023-07-01T00:33:22.244Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/33/jump-from-mid-level-to-senior-react-developer</loc>
+  <lastmod>2025-06-17T19:25:18.765Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/33/create-web-components-in-react</loc>
+  <lastmod>2025-06-17T19:25:17.315Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/34/how-do-you-create-advanced-content-for-developers</loc>
+  <lastmod>2024-01-29T18:28:54.422Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/34/v2-routing-convention</loc>
+  <lastmod>2023-07-01T00:33:28.042Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/34/decomposing-remix-component</loc>
+  <lastmod>2025-06-17T19:25:18.791Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/34/question-about-testing-alongside-rtl</loc>
+  <lastmod>2025-06-17T19:25:17.342Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/35/mocking-in-the-full-stack-metaframework-era</loc>
+  <lastmod>2024-02-08T16:56:24.887Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/35/how-to-set-titles-in-catch-boundarys-in-remix</loc>
+  <lastmod>2023-07-01T00:33:34.722Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/35/why-is-there-so-much-hate-regarding-react-lately</loc>
+  <lastmod>2025-06-17T19:25:18.820Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/35/building-an-open-source-website</loc>
+  <lastmod>2025-06-17T19:25:17.369Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/36/progress-bar-for-mutations-in-remix</loc>
+  <lastmod>2024-02-09T23:35:21.762Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/36/whats-the-bundle-analysis-story-in-remix</loc>
+  <lastmod>2023-07-01T00:35:07.758Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/36/using-vpn-during-software-development</loc>
+  <lastmod>2025-06-17T19:25:18.857Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/36/making-changes-on-a-new-team</loc>
+  <lastmod>2025-06-17T19:25:17.396Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/37/seo-optimization-and-hosting</loc>
+  <lastmod>2024-04-25T17:42:04.338Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/37/should-we-transition-from-jest-to-vitest</loc>
+  <lastmod>2023-07-01T00:35:13.546Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/37/live-loading-data-with-remix</loc>
+  <lastmod>2025-06-17T19:25:18.883Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/37/protected-route-and-redirect-after-payment</loc>
+  <lastmod>2025-06-17T19:25:17.423Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/38/design-the-react-component-library</loc>
+  <lastmod>2024-04-25T17:42:02.144Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/38/tech-to-use-for-a-video-streaming-site</loc>
+  <lastmod>2023-07-01T00:35:18.184Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/38/leveling-up-your-career-while-putting-family-first</loc>
+  <lastmod>2025-06-17T19:25:18.909Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/38/testing-a-drag-and-drop-experience</loc>
+  <lastmod>2025-06-17T19:25:17.449Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/39/prevent-revalidation-of-remix-loaders-after-mutation</loc>
+  <lastmod>2024-04-25T17:41:25.814Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/39/is-it-really-all-about-who-knows-you</loc>
+  <lastmod>2023-07-01T00:35:30.466Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/39/using-cookie-privacy-policies-on-personal-websites</loc>
+  <lastmod>2025-06-17T19:25:18.936Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/39/learning-web-development-the-right-way</loc>
+  <lastmod>2025-06-17T19:25:17.477Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/40/do-generated-types-from-open-api-spec-change-testing</loc>
+  <lastmod>2024-04-29T18:18:50.034Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/40/how-remix-fits-6-different-web-apps</loc>
+  <lastmod>2023-07-01T00:35:36.535Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/40/do-you-have-any-thoughts-on-playwright</loc>
+  <lastmod>2025-06-17T19:25:18.963Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/40/remix-styling-w-css-in-js</loc>
+  <lastmod>2025-06-17T19:25:17.504Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/41/when-to-add-a-csp-content-security-policy</loc>
+  <lastmod>2024-05-02T15:57:53.576Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/41/side-income</loc>
+  <lastmod>2023-07-01T00:35:43.927Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/41/migration-from-react-rails-hybrid-to-remix</loc>
+  <lastmod>2025-06-17T19:25:18.990Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/41/bailing-out-of-re-rendering-in-use-state</loc>
+  <lastmod>2025-06-17T19:25:17.532Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/42/inspired-by-your-work</loc>
+  <lastmod>2024-06-06T20:44:41.088Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/42/when-why-should-i-choose-ssr-over-csr</loc>
+  <lastmod>2023-07-01T00:35:48.953Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/42/how-do-you-convince-your-team-to-use-e2-e</loc>
+  <lastmod>2025-06-17T19:25:19.019Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/42/why-react-js</loc>
+  <lastmod>2025-06-17T19:25:17.569Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/43/remix-vite-debugging-production-issues</loc>
+  <lastmod>2024-06-05T13:29:54.335Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/43/how-do-you-plan-e2-e-test-flows</loc>
+  <lastmod>2023-07-01T00:35:55.605Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/43/mantines-callback-with-remixs-action-function</loc>
+  <lastmod>2025-06-17T19:25:19.047Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/43/alfred-and-or-script-kit</loc>
+  <lastmod>2025-06-17T19:25:17.635Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/44/how-many-hours-do-you-spend-coding</loc>
+  <lastmod>2024-06-06T20:44:59.290Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/44/error-handling-in-remix</loc>
+  <lastmod>2023-07-01T00:36:00.928Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/44/full-stack-developers-why</loc>
+  <lastmod>2025-06-17T19:25:19.078Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/44/learning-gaps-and-cluelessness-as-a-developer</loc>
+  <lastmod>2025-06-17T19:25:17.664Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/45/test-cleanup-in-the-test-or-in-after-each</loc>
+  <lastmod>2024-06-18T13:33:17.047Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/45/how-to-approach-imposter-syndrome</loc>
+  <lastmod>2023-07-01T00:36:07.701Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/45/question-about-testing-a-reusable-component</loc>
+  <lastmod>2025-06-17T19:25:19.107Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/45/full-stack-framework-vs-front-end-with-saas</loc>
+  <lastmod>2025-06-17T19:25:17.690Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/46/react-components-vs-progressive-enhancement</loc>
+  <lastmod>2024-06-19T17:58:45.919Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/46/is-epic-stack-beneficial-for-new-developers</loc>
+  <lastmod>2023-07-01T00:36:13.868Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/46/how-do-you-automate-kcd</loc>
+  <lastmod>2025-06-17T19:25:19.136Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/46/versioning-and-dependency-management-for-libraries</loc>
+  <lastmod>2025-06-17T19:25:17.718Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/47/should-i-learn-graph-ql-or-just-stick-with-rest</loc>
+  <lastmod>2024-07-11T18:23:06.947Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/47/becoming-one-of-the-best-react-developer</loc>
+  <lastmod>2023-07-01T00:36:19.950Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/47/will-there-be-a-kcd-trilogy-yes</loc>
+  <lastmod>2025-06-17T19:25:19.165Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/47/isolating-tests</loc>
+  <lastmod>2025-06-17T19:25:17.745Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/48/good-open-source-projects-implementing-frontend-testing-strategy</loc>
+  <lastmod>2024-08-08T15:27:54.164Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/48/are-ai-tools-copilot-bad-for-the-learning-curve</loc>
+  <lastmod>2023-07-01T00:36:29.251Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/48/testing-a-graphical-component</loc>
+  <lastmod>2025-06-17T19:25:19.192Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/48/use-react-frameworks-remix-for-spas</loc>
+  <lastmod>2025-06-17T19:25:17.775Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/49/how-to-keep-type-safety-when-defering-data-from-a-remix-loader</loc>
+  <lastmod>2024-09-10T17:22:25.094Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/49/user-event-setup-vs-not-including-it-in-unit-tests</loc>
+  <lastmod>2023-07-01T00:36:34.591Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/49/remix-ways-around-window-undefined</loc>
+  <lastmod>2025-06-17T19:25:19.223Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/49/handling-difficult-co-workers-and-or-leadership</loc>
+  <lastmod>2025-06-17T19:25:17.804Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/04/50/i-m-a-react-dev-what-now</loc>
+  <lastmod>2024-12-05T17:03:36.507Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/03/50/minimum-skills-for-a-frontend-dev-job</loc>
+  <lastmod>2023-07-01T00:36:40.017Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/02/50/why-are-you-programming-in-v-scode</loc>
+  <lastmod>2025-06-17T19:25:19.256Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/calls/01/50/how-to-decide-among-advanced-react-patterns</loc>
+  <lastmod>2025-06-17T19:25:17.832Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.3</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/chats/01</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07</loc>
+  
+  
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/discord</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/talks</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/about</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/better</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/blog</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/contact</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/courses</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/credits</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/kody</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/resume</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/search</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/subscribe</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/testimonials</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/youtube</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/about-mcp</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/appearances</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/clubs</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/conduct</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/confs</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/info</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/live</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/office-hours</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/short-testimony</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/teams</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/testimony</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/transparency</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/uses</loc>
+  
+  
+  <priority>0.6</priority>
+</url><url>
+  <loc>https://kentcdodds.com/*</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/calls/record</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/action/kit</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/blog/list</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/cache/admin</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/oauth/authorize</loc>
+  
+  
+  
+</url><url>
+  <loc>https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/migrating-to-workspaces-and-nx</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/building-semantic-search-on-my-content</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/2025-in-review</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-next-chapter-epicai-pro</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/ai-is-taking-your-job</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-increased-my-visibility</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/2023-in-review</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/launching-epic-web</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/stop-being-a-junior</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/2022-in-review</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/my-car-accident</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/i-m-building-epicweb-dev</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/a-review-of-my-time-at-remix</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-help-you-build-better-websites</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-i-love-remix</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-state-initializer-pattern</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/building-an-awesome-image-loading-experience</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-use-react-context-effectively</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-remix</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-optimize-your-context-value</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/typescript-function-syntaxes</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/listify-a-java-script-array</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/using-fetch-with-type-script</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/define-function-overload-types-with-type-script</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/2020-in-review</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/business-and-engineering-alignment</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/useeffect-vs-uselayouteffect</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-firebase-functions</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-netlify-functions</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-css-variables</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/testing-implementation-details</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/use-ternaries-rather-than-and-and-in-jsx</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/application-state-management-with-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/use-react-error-boundary-to-handle-errors-in-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/javascript-to-know-for-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-structure-express-apps</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/what-open-source-project-should-i-contribute-to</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/when-i-follow-tdd</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/aha-programming</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-record-educational-videos</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/should-i-write-a-test-or-fix-a-bug</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/stop-mocking-fetch</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/intentional-career-building</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/improve-test-error-messages-of-your-abstractions</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/tracing-user-interactions-with-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/eliminate-an-entire-category-of-bugs-with-a-few-simple-tools</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/common-mistakes-with-react-testing-library</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/stop-using-client-side-route-redirects</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-state-reducer-pattern-with-react-hooks</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/function-forms</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/replace-axios-with-a-simple-custom-fetch-wrapper</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-test-custom-react-hooks</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-production-performance-monitoring</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/should-i-usestate-or-usereducer</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/stop-using-isloading-booleans</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/make-your-test-fail</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/make-your-own-dev-tools</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/automation</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-the-browser</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/implementing-a-simple-state-machine-library-in-javascript</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/2010s-decade-in-review</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-users-care-about-how-you-write-code</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-i-avoid-nesting-closures</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/dont-call-a-react-function-component</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-your-team-needs-testing-javascript-com</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/inversion-of-control</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/understanding-reacts-key-prop</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-enable-react-concurrent-mode</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-add-testing-to-an-existing-project</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/building-the-open-source-community-we-want</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/making-your-ui-tests-resilient-to-change</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/speed-up-your-app-with-web-workers</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/dont-sync-state-derive-it</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/state-colocation-will-make-your-react-app-faster</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/profile-a-react-app-for-performance</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/fix-the-slow-render-before-you-fix-the-re-render</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-implement-usestate-with-usereducer</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/write-fewer-longer-tests</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-get-experience-as-a-software-engineer</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-hooks-pitfalls</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/avoid-nesting-when-youre-testing</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/when-to-break-up-a-component-into-multiple-components</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/write-tests</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/props-vs-state</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-teach</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/optimize-react-re-renders</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/colocation</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/usememo-and-usecallback</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/avoid-the-test-user</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/authentication-in-react-applications</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-know-what-to-test</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/aha-testing</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-get-started-with-programming</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-strict-mode</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/goodbye-medium</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/compound-components-with-react-hooks</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/full-time-educator</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/please-stop-building-inaccessible-forms-and-how-to-fix-them</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/2018-in-review</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-hooks-array-destructuring-fundamentals</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-hooks-whats-going-to-happen-to-my-tests</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-hooks-whats-going-to-happen-to-react-context</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-hooks-whats-going-to-happen-to-render-props</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-gratitude-can-make-you-a-better-developer</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/introducing-a-new-course-simplify-react-apps-with-react-hooks-and-suspense</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/common-testing-mistakes</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/ui-testing-myths</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-merits-of-mocking</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-time-i-messed-up</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-is-an-implementation-detail</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-youve-been-bad-about-testing</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/demystifying-testing</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/confidently-shipping-code</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-jsx-as-a-server-side-templating-language</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-am-so-productive</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/getting-noticed-and-widening-your-reach</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/make-impossible-states-impossible</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-make-the-most-out-of-conferences</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-and-how-i-started-public-speaking</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/mdx-deck-slide-decks-powered-by-markdown-and-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/unpkg-an-open-source-cdn-for-npm</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/polyfill-as-needed-with-polyfill-service</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/what-is-a-polyfill</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-i-never-use-shallow-rendering</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/what-is-jsx</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/test-isolation-with-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/javascript-default-parameters</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/dealing-with-fomo</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/downshift-2-0-0-released</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/control-props-vs-state-reducers</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/write-your-own-code-transform</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/updated-advanced-react-component-patterns</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/react-devtools</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/prop-drilling</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-i-learn-an-open-source-codebase</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/mixing-component-patterns</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/pure-modules</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/migrating-to-reacts-new-context-api</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/compose-render-props</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/introducing-the-react-testing-library</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/when-to-not-use-render-props</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/but-really-what-is-a-javascript-mock</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/increase-your-marketability</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/solidifying-what-you-learn</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-state-reducer-pattern</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/answers-to-common-questions-about-render-props</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/reacts-new-context-api</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/concerning-toolkits</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/spelunking-in-node-modules</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/building-production-apps-100-in-the-browser</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/testing-components-using-render-props</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/but-really-what-is-a-javascript-test</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/merry-christmas</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/the-beginners-guide-to-reactjs</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/giving-good-demos</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/advanced-react-component-patterns</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/learn-react-fundamentals-and-advanced-patterns</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/becoming-an-open-source-project-maintainer</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/rendering-a-function-with-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/improving-the-usability-of-your-modules</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/effective-snapshot-testing</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/make-maintainable-workarounds-with-codegen</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-give-rendering-control-to-users-with-prop-getters</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/tools-without-config</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/introducing-downshift-for-react</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-writing-custom-babel-and-eslint-plugins-can-increase-productivity-and-improve-user-experience</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/classes-complexity-and-functional-programming</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/introducing-glamorous</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/tips-for-making-a-cli-based-tool-with-node</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/migrating-to-jest</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/sunsetting-javascript-air</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/kent-ooo-out-of-the-office</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/introducing-how-to-contribute-to-open-source</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/misunderstanding-es6-modules-upgrading-babel-tears-and-a-solution</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/semicolons-in-javascript-a-preference</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/please-dont-commit-commented-out-code</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/open-source-stamina</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/why-i-dont-commit-generated-files-to-master</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/how-to-write-a-javascript-library</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/first-timers-only</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/blog/newspaper-code-structure</loc>
+  
+  
+  <priority>0.7</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/14/lessons-learned-from-four-major-projects-with-shirley-wu</loc>
+  <lastmod>2021-08-19T17:02:31.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/13/getting-started-with-code-live-streaming-with-suz-hinton</loc>
+  <lastmod>2021-08-19T17:00:02.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/12/you-can-learn-a-lot-for-the-low-price-of-your-ego-with-shawn-wang</loc>
+  <lastmod>2021-08-18T19:13:41.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/11/become-intentional-with-your-time</loc>
+  <lastmod>2021-08-18T19:10:37.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/10/there-arent-any-shortcuts-to-expertise-with-sara-vieira</loc>
+  <lastmod>2021-08-18T19:06:24.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/09/a-few-excellent-reasons-for-why-should-give-graphql-a-try-with-peggy-rayzis</loc>
+  <lastmod>2021-08-18T16:55:17.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/08/the-state-of-webassembly-with-lin-clark-and-till-schneidereit</loc>
+  <lastmod>2021-08-18T16:52:59.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/07/funding-open-source-maintainers-using-ethical-advertising-with-eric-berry</loc>
+  <lastmod>2021-08-18T16:50:12.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/06/creating-successful-mentor-relationships-with-emma-bostian</loc>
+  <lastmod>2021-08-18T16:48:15.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/05/make-your-apps-resilient-finite-state-machines-with-david-khourshid</loc>
+  <lastmod>2021-08-18T16:19:40.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/04/a-rundown-of-whats-next-for-react-with-dan-abramov</loc>
+  <lastmod>2021-08-18T21:06:33.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/03/realigning-your-model-of-react-after-hooks-with-dan-abramov</loc>
+  <lastmod>2021-08-18T16:12:17.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/02/establishing-your-personal-brand-with-cassidy-williams</loc>
+  <lastmod>2021-08-19T17:04:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/01/01/growing-your-skills-and-career-through-teaching-with-ali-spittel</loc>
+  <lastmod>2021-07-14T05:32:33.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/12/laurie-barth-chats-with-kent-about-growing-outside-of-your-comfort-zone</loc>
+  <lastmod>2021-08-18T19:53:24.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/11/eve-porcello-chats-with-kent-about-sustainably-expanding-skills</loc>
+  <lastmod>2021-08-18T19:51:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/10/ken-wheeler-chats-with-kent-about-going-for-challenging-opportunities</loc>
+  <lastmod>2021-08-18T19:48:42.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/09/erik-rasmussen-chats-with-kent-about-maintaining-open-source-libraries</loc>
+  <lastmod>2021-08-18T19:45:18.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/08/angie-jones-chats-with-kent-about-automated-visual-testing</loc>
+  <lastmod>2021-08-18T19:42:20.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/07/nader-dabit-chats-with-kent-about-keeping-an-optimistic-mindset</loc>
+  <lastmod>2021-08-18T19:39:39.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/06/kelly-vaughn-chats-with-kent-about-personal-finance</loc>
+  <lastmod>2021-08-18T19:35:18.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/05/jen-luker-chats-with-kent-about-finding-inspiration-from-anywhere</loc>
+  <lastmod>2021-08-18T19:31:53.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/04/henry-zhu-chats-with-kent-about-the-responsibilities-of-a-maintainer</loc>
+  <lastmod>2021-08-18T19:29:04.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/03/jenn-creighton-chats-with-kent-about-avoiding-an-apropcolypse</loc>
+  <lastmod>2021-08-18T22:29:02.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/02/bianca-gandolfo-chats-with-kent-about-lifestyle-design</loc>
+  <lastmod>2021-08-18T19:23:44.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/02/01/lindsey-kopacz-chats-with-kent-about-a11y</loc>
+  <lastmod>2021-08-18T19:16:58.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/12/tanner-linsley-separates-ui-state-and-server-state</loc>
+  <lastmod>2021-08-18T21:05:00.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/11/serene-yew-provides-mentorship</loc>
+  <lastmod>2021-08-18T21:02:46.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/10/saron-yitbareks-path-into-tech</loc>
+  <lastmod>2021-07-10T13:30:32.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/09/preethi-kasireddy-reinvents-herself</loc>
+  <lastmod>2021-08-18T20:59:30.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/08/michael-chan-encapsulates-state</loc>
+  <lastmod>2021-08-18T20:57:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/07/michael-chan-teaches-you-how-to-break-into-the-industry</loc>
+  <lastmod>2021-08-18T20:54:21.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/06/justin-mcmurdie-breaks-apps-into-micro-services</loc>
+  <lastmod>2021-08-18T20:51:57.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/05/talia-nassi-on-testing-in-production</loc>
+  <lastmod>2021-08-18T20:49:05.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/04/dr-michaela-greiler-makes-code-reviews-your-teams-superpower</loc>
+  <lastmod>2021-08-18T20:47:45.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/03/courtney-mccleve-on-developing-empathy</loc>
+  <lastmod>2021-08-18T20:02:57.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/02/amelia-wattenberger-breaks-the-ux-mold</loc>
+  <lastmod>2021-08-18T19:59:27.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/03/01/alex-anderson-creates-web-based-spaceship-controls</loc>
+  <lastmod>2021-08-18T19:56:59.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/25/tiger-abrodi-chats-about-advancing-your-skills</loc>
+  <lastmod>2021-10-04T10:44:41.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/24/jhey-tompkins-chats-about-building-awesome-demos</loc>
+  <lastmod>2021-10-04T10:44:40.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/23/scott-moss-chats-about-time-management</loc>
+  <lastmod>2021-10-04T12:18:13.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/22/mark-dalgleish-chats-about-vanilla-extract</loc>
+  <lastmod>2021-10-04T15:42:34.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/21/josh-comeau-chats-about-gaining-a-reputation</loc>
+  <lastmod>2021-10-04T10:44:38.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/20/josh-comeau-chats-about-effective-learning</loc>
+  <lastmod>2021-10-04T10:44:37.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/19/stephan-meijer-chats-about-side-projects</loc>
+  <lastmod>2021-10-04T10:44:36.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/18/tracy-lee-chats-about-positivity</loc>
+  <lastmod>2021-10-04T10:44:36.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/17/sandrina-pereira-chats-about-accessibility</loc>
+  <lastmod>2021-10-04T20:28:46.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/16/ian-sutherland-chats-about-improving-developer-experience</loc>
+  <lastmod>2021-10-04T10:44:34.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/15/ian-sutherland-chats-about-getting-involved-in-open-source</loc>
+  <lastmod>2021-10-04T10:44:32.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/14/vlad-magdalin-chats-about-the-no-code-movement</loc>
+  <lastmod>2021-10-04T10:44:31.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/13/taylor-bell-chats-about-effective-teaching</loc>
+  <lastmod>2021-10-04T10:44:30.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/12/daria-caraway-chats-about-typescript</loc>
+  <lastmod>2021-10-04T10:44:29.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/11/daria-caraway-chats-about-having-a-generalist-skillset</loc>
+  <lastmod>2021-10-04T10:44:29.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/10/michael-jackson-chats-about-remix</loc>
+  <lastmod>2021-10-04T10:44:28.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/09/lydia-hallie-and-evan-bacon</loc>
+  <lastmod>2021-10-04T10:44:27.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/08/titus-wormer-chats-about-ecmascript-modules</loc>
+  <lastmod>2021-10-04T10:44:26.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/07/titus-wormer-chats-about-natural-language-processing-tools</loc>
+  <lastmod>2021-10-04T10:44:26.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/06/will-johnson-chats-about-landing-a-job-in-tech</loc>
+  <lastmod>2021-10-04T10:44:25.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/05/ryan-florence-chats-about-remix</loc>
+  <lastmod>2021-10-04T10:44:24.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/04/cher-scarlett-chats-about-the-consequences-of-modern-software</loc>
+  <lastmod>2021-10-04T10:44:24.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/03/joel-hooks-chats-about-standout-developer-portfolios</loc>
+  <lastmod>2021-10-04T10:44:23.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/02/maggie-appleton-chats-about-creating-effective-visual-metaphors</loc>
+  <lastmod>2021-10-04T10:44:22.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/04/01/michael-asks-kent-about-his-site-rewrite</loc>
+  <lastmod>2021-10-04T10:44:21.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/26/chats-with-kent-season-5-wrap-up</loc>
+  <lastmod>2024-04-05T10:50:00.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/25/navigating-growth-and-innovation-in-tech-with-dan-farrelly</loc>
+  <lastmod>2026-03-18T20:15:41.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/24/open-source-development-and-standards-with-zeno-rocha</loc>
+  <lastmod>2026-03-18T20:18:14.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/23/tailwind-css-in-modern-web-development-with-simon-vrachliotis</loc>
+  <lastmod>2026-03-18T20:18:26.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/22/maximizing-networking-opportunities-with-madison-kanna</loc>
+  <lastmod>2026-03-18T20:19:02.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/21/deep-in-databases-and-full-stack-dev-with-tyler-benfield</loc>
+  <lastmod>2026-03-18T20:19:51.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/20/harnessing-real-time-experiences-with-sunil-pai</loc>
+  <lastmod>2026-03-18T20:20:00.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/19/exploring-modern-web-development-and-ui-with-una-kravets</loc>
+  <lastmod>2026-03-18T20:20:08.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/18/the-limitations-and-potential-of-sqlite-with-glauber-costa</loc>
+  <lastmod>2026-03-18T20:21:00.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/17/the-web-and-design-systems-with-michael-chan</loc>
+  <lastmod>2026-03-18T20:21:07.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/16/user-experience-and-web-development-with-ryan-florence</loc>
+  <lastmod>2026-03-18T20:21:14.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/15/web-accessibility-and-the-future-of-remote-work-with-sandrina-pereira</loc>
+  <lastmod>2026-03-18T20:21:23.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/14/sparking-positive-energy-in-tech-and-beyond-with-mark-techson</loc>
+  <lastmod>2026-03-18T20:21:30.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/13/journey-of-web-development-with-jacob-paris</loc>
+  <lastmod>2026-03-18T20:21:39.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/12/building-community-and-innovation-in-web-development-with-kent-c-dodds</loc>
+  <lastmod>2026-03-18T20:21:49.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/11/balancing-tech-careers-and-personal-life-with-michelle-bakels</loc>
+  <lastmod>2026-03-18T20:22:04.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/10/harnessing-the-power-of-ai-in-web-development-with-barry-mcgee</loc>
+  <lastmod>2026-03-18T20:22:32.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/09/ai-in-web-development-with-scott-hanselman</loc>
+  <lastmod>2026-03-18T20:23:57.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/08/developer-empowerment-with-saron-yitbarek</loc>
+  <lastmod>2026-03-18T20:24:04.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/07/journey-into-web-development-and-remix-with-lina-mahrouch</loc>
+  <lastmod>2026-03-18T20:24:10.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/06/demystifying-divops-with-ben-ilegbodu</loc>
+  <lastmod>2026-03-18T20:24:17.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/05/lifelong-learning-in-web-development-with-mandy-hartman</loc>
+  <lastmod>2026-03-18T20:24:28.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/04/reinventing-api-design-testing-and-mocking-an-interview-with-artem-zakharchenko</loc>
+  <lastmod>2026-03-18T20:24:35.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/03/local-first-architecture-and-side-projects-with-alex-anderson</loc>
+  <lastmod>2026-03-18T20:24:43.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/02/exploring-the-power-of-css-custom-properties-with-adam-argyle</loc>
+  <lastmod>2026-03-18T20:24:50.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/05/01/introducing-season-5-of-chats-with-kent</loc>
+  <lastmod>2026-03-18T20:24:57.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/26/wrapping-up-season-6-of-chats-with-kent</loc>
+  <lastmod>2026-03-18T20:30:46.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/25/of-things-epic-the-principles-behind-great-decisions-with-kent-c-dodds</loc>
+  <lastmod>2026-03-18T20:30:39.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/24/epic-image-optimization-with-andre-landgraf</loc>
+  <lastmod>2026-03-18T20:30:32.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/23/building-learning-and-networking-with-jason-lengstorf-at-epic-web-conf</loc>
+  <lastmod>2026-03-18T20:30:25.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/22/remix-react-and-the-web-platform-with-ryan-florence</loc>
+  <lastmod>2026-03-18T20:30:17.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/21/javascript-the-origin-story-with-annie-sexton</loc>
+  <lastmod>2026-03-18T20:30:10.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/20/epic-federation-scaling-web-infrastructure-with-zackary-jackson</loc>
+  <lastmod>2026-03-18T20:30:04.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/19/epic-bets-practical-tips-for-betting-on-yourself-with-aaron-francis</loc>
+  <lastmod>2026-03-18T20:29:57.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/18/shipping-reusable-full-stack-components-with-fran-zekan</loc>
+  <lastmod>2026-03-18T20:29:50.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/17/learning-driven-development-with-josh-cirre</loc>
+  <lastmod>2026-03-18T20:29:42.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/16/demystifying-ai-building-an-ai-assistant-for-better-presentations-with-kira-corbett</loc>
+  <lastmod>2026-03-18T20:29:35.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/15/building-connections-and-community-at-epic-webconf-with-taylor-desseyn</loc>
+  <lastmod>2026-03-18T20:29:27.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/14/beyond-code-assist-driving-impact-as-a-next-gen-developer-with-mark-techson</loc>
+  <lastmod>2026-03-18T20:29:20.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/13/building-accessible-web-apps-with-shruti-kapoor</loc>
+  <lastmod>2026-03-18T20:29:15.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/12/building-bulletproof-design-systems-with-eva-ferreira</loc>
+  <lastmod>2026-03-18T20:29:09.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/11/building-ai-powered-presentations-with-eve-porcello</loc>
+  <lastmod>2026-03-18T20:29:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/10/demystifying-type-inference-with-jared-forsyth</loc>
+  <lastmod>2026-03-18T20:28:57.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/09/learn-out-loud-in-2025-with-madison-kanna</loc>
+  <lastmod>2026-03-18T20:28:52.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/08/networking-through-twitch-with-leah-thompson</loc>
+  <lastmod>2026-03-18T20:28:46.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/07/reclaiming-authentication-with-openauth-by-dax-raad</loc>
+  <lastmod>2026-03-18T20:28:40.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/06/what-react-19-means-for-react-router-with-brooks-lybrand</loc>
+  <lastmod>2026-03-18T20:28:33.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/05/exploring-the-weird-web-with-alex-anderson</loc>
+  <lastmod>2026-03-18T20:28:27.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/04/ai-powered-development-and-solopreneurship-with-devon-neill</loc>
+  <lastmod>2026-03-18T20:28:21.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/03/building-your-own-ai-minions-with-joel-hooks</loc>
+  <lastmod>2026-03-18T20:28:07.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/02/creativity-conferences-and-connection-with-bree-hall</loc>
+  <lastmod>2026-03-18T20:15:23.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/06/01/introducing-season-6-of-chats-with-kent</loc>
+  <lastmod>2026-03-18T20:27:52.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/11/season-7-finale-become-a-product-engineer-is-now-its-own-podcast</loc>
+  <lastmod>2026-05-27T11:00:02.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/10/primitives-agent-ux-and-executor-product-engineering-with-rhys-sullivan</loc>
+  <lastmod>2026-05-20T10:00:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/09/customer-research-desire-and-sales-safari-product-engineering-with-alex-hillman</loc>
+  <lastmod>2026-05-13T10:00:07.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/08/speed-prioritization-and-maintainability-product-engineering-with-julius-marminge</loc>
+  <lastmod>2026-05-06T10:00:05.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/07/stakeholder-empathy-ux-and-durable-product-skills-product-engineering-with-jamon-holmgren</loc>
+  <lastmod>2026-04-29T10:00:05.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/06/watch-users-fix-systems-and-design-for-humanity-product-engineering-with-don-norman</loc>
+  <lastmod>2026-04-22T10:00:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/05/human-factors-product-debt-and-industrial-design-product-engineering-with-will-king</loc>
+  <lastmod>2026-04-15T10:00:06.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/04/vertical-slices-solo-and-empathy-product-engineering-with-aaron-d-francis</loc>
+  <lastmod>2026-04-08T11:00:00.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/03/foundations-feedback-and-agents-dillon-mulroy-on-product-at-cloudflare</loc>
+  <lastmod>2026-04-02T14:02:18.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/02/the-right-thing-before-the-thing-right-product-engineering-with-wayne-allan</loc>
+  <lastmod>2026-04-02T14:01:37.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/01/product-sense-restraint-and-opencode-with-dax-raad</loc>
+  <lastmod>2026-04-15T15:21:20.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url><url>
+  <loc>https://kentcdodds.com/chats/07/00/become-a-product-engineer-introducing-season-7</loc>
+  <lastmod>2026-04-02T04:27:03.000Z</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.4</priority>
+</url>
+</urlset>

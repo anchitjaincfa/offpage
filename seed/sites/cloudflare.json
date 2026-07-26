@@ -1,0 +1,416 @@
+{
+  "slug": "cloudflare",
+  "domain": "blog.cloudflare.com",
+  "name": "The Cloudflare Blog",
+  "sizeClass": "high-authority enterprise blog",
+  "capturedAt": "2026-07-26T05:43:57Z",
+  "discovery": {
+    "method": "sitemap",
+    "sourceUrl": "https://blog.cloudflare.com/sitemap-posts.xml",
+    "robotsUrl": "https://blog.cloudflare.com/robots.txt",
+    "sitemapIndexUrl": "https://blog.cloudflare.com/sitemap.xml",
+    "note": "robots.txt -> sitemap.xml (index) -> sitemap-posts.xml (7633 urls, all sharing one synthetic lastmod). Localised /xx-xx/ variants skipped. Real publishedAt, wordCount and excerpt extracted per-post from article:published_time / <article> body / meta description. RSS (https://blog.cloudflare.com/rss/) only exposes 20 items so it was insufficient on its own."
+  },
+  "posts": [
+    {
+      "url": "https://blog.cloudflare.com/bgp-origin-attribute",
+      "title": "BGP ORIGIN attribute manipulation and its impact on the Internet",
+      "publishedAt": "2026-07-24T17:25:28Z",
+      "author": null,
+      "wordCount": 3522,
+      "excerpt": "By doing in-depth testing, we found nearly 70% of BGP paths experience ORIGIN attribute rewrites by transit providers seeking traffic advantages. We examine the global impact of this practice and argue for deprecating ORIGIN in route…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/introducing-cache-response-rules",
+      "title": "Introducing Cache Response Rules",
+      "publishedAt": "2026-07-23T18:40:38Z",
+      "author": null,
+      "wordCount": 3735,
+      "excerpt": "Perhaps you’ve seen something that should sail out of cache get dragged back to the origin. Cache Response Rules is the fix, applied at the right time."
+    },
+    {
+      "url": "https://blog.cloudflare.com/2026-world-cup-internet-traffic",
+      "title": "How the 2026 World Cup affected Internet traffic",
+      "publishedAt": "2026-07-21T12:59:40Z",
+      "author": null,
+      "wordCount": 3651,
+      "excerpt": "We analyzed global HTTP traffic to explore how kickoff times, streaming habits, and hydration breaks reshaped online activity worldwide. From late-night traffic surges to halftime browsing spikes, here is how the world connected during the…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
+      "title": "Why we cannot wait for better post-quantum signature algorithms",
+      "publishedAt": "2026-07-09T14:00:00Z",
+      "author": null,
+      "wordCount": 8168,
+      "excerpt": "NIST is advancing nine new post-quantum signature algorithms as potential candidates for future standardization. We take a closer look at all of them, and argue that while they are in the works and show great potential, we should use…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/oauth-for-all",
+      "title": "Unlocking the Cloudflare app ecosystem with OAuth for all",
+      "publishedAt": "2026-06-24T06:00:00Z",
+      "author": null,
+      "wordCount": 3073,
+      "excerpt": "Self-Managed OAuth is now available to all developers on Cloudflare. Here's how we executed a zero-downtime migration of our core OAuth engine to make it happen."
+    },
+    {
+      "url": "https://blog.cloudflare.com/optimizing-core-unit-boot-time",
+      "title": "How we reduced core unit boot time from hours to minutes",
+      "publishedAt": "2026-06-01T16:53:39Z",
+      "author": null,
+      "wordCount": 3061,
+      "excerpt": "We investigated why firmware updates were causing our core servers to take four hours to reboot. By diving into UEFI data structures and iPXE automation, we eliminated unnecessary timeouts and cut boot times back down to minutes."
+    },
+    {
+      "url": "https://blog.cloudflare.com/cyber-frontier-models",
+      "title": "Project Glasswing: what Mythos showed us",
+      "publishedAt": "2026-05-18T06:00:00Z",
+      "author": null,
+      "wordCount": 4059,
+      "excerpt": "In recent weeks, we pointed Mythos and other security-focused LLMs at live code across critical parts of our infrastructure. We share what we observed, the models’ strengths and weaknesses, and what the work around them needs to look like…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/q1-2026-internet-disruption-summary",
+      "title": "Shutdowns, power outages, and conflict: a review of Q1 2026 Internet disruptions",
+      "publishedAt": "2026-04-28T13:00:00Z",
+      "author": null,
+      "wordCount": 4260,
+      "excerpt": "The first quarter of 2026 saw a surge in Internet disruptions, from nationwide shutdowns in Uganda and Iran to unprecedented drone strikes on cloud infrastructure. We explore the data behind these events using Cloudflare Radar."
+    },
+    {
+      "url": "https://blog.cloudflare.com/email-for-agents",
+      "title": "Email for agents - Cloudflare Email Service now in public beta",
+      "publishedAt": "2026-04-16T06:00:00Z",
+      "author": null,
+      "wordCount": 3136,
+      "excerpt": "Agents are becoming multi-channel. That means making them available wherever your users already are — including the inbox. Today, Cloudflare Email Service enters public beta with the infrastructure layer to make that easy: send, receive,…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/browser-run-for-ai-agents",
+      "title": "Browser Run: give your agents a browser",
+      "publishedAt": "2026-04-15T13:00:00Z",
+      "author": null,
+      "wordCount": 3654,
+      "excerpt": "Browser Rendering is now Browser Run, with Live View, Human in the Loop, CDP access, session recordings, and 4x higher concurrency limits for AI agents"
+    },
+    {
+      "url": "https://blog.cloudflare.com/improved-developer-security",
+      "title": "Securing non-human identities: automated revocation, OAuth, and scoped permissions",
+      "publishedAt": "2026-04-14T13:00:10Z",
+      "author": null,
+      "wordCount": 3303,
+      "excerpt": "Cloudflare is introducing scannable API tokens, enhanced OAuth visibility, and GA for resource-scoped permissions. These tools help developers implement a true least-privilege architecture while protecting against credential leakage."
+    },
+    {
+      "url": "https://blog.cloudflare.com/organizations-beta",
+      "title": "How we built Organizations to help enterprises manage Cloudflare at scale",
+      "publishedAt": "2026-04-06T21:00:00Z",
+      "author": null,
+      "wordCount": 2405,
+      "excerpt": "Cloudflare Organizations is now in public beta, introducing a new management layer for enterprise customers with multiple accounts. Learn how we consolidated our authorization systems to enable org-wide management."
+    },
+    {
+      "url": "https://blog.cloudflare.com/emdash-wordpress",
+      "title": "Introducing EmDash — the spiritual successor to WordPress that solves plugin security",
+      "publishedAt": "2026-04-01T13:00:00Z",
+      "author": null,
+      "wordCount": 4179,
+      "excerpt": "Today we are launching the beta of EmDash, a full-stack serverless JavaScript CMS built on Astro 6.0. It combines the features of a traditional CMS with modern security, running plugins in sandboxed Worker isolates."
+    },
+    {
+      "url": "https://blog.cloudflare.com/workflow-diagrams",
+      "title": "How we use Abstract Syntax Trees (ASTs) to turn Workflows code into visual diagrams",
+      "publishedAt": "2026-03-27T13:00:00Z",
+      "author": null,
+      "wordCount": 4235,
+      "excerpt": "Workflows are now visualized via step diagrams in the dashboard. Here’s how we translate your TypeScript code into a visual representation of the workflow."
+    },
+    {
+      "url": "https://blog.cloudflare.com/dynamic-workers",
+      "title": "Sandboxing AI agents, 100x faster",
+      "publishedAt": "2026-03-24T13:00:00Z",
+      "author": null,
+      "wordCount": 4577,
+      "excerpt": "We’re introducing Dynamic Workers, which allow you to execute AI-generated code in secure, lightweight isolates. This approach is 100 times faster than traditional containers, enabling millisecond startup times for AI agent sandboxing."
+    },
+    {
+      "url": "https://blog.cloudflare.com/gen13-launch",
+      "title": "Launching Cloudflare’s Gen 13 servers- trading cache for cores for 2x edge compute performance",
+      "publishedAt": "2026-03-23T13:00:00Z",
+      "author": null,
+      "wordCount": 3054,
+      "excerpt": "Cloudflare’s Gen 13 servers double our compute throughput by rethinking the balance between cache and cores. Moving to high-core-count AMD EPYC ™ Turin CPUs, we traded large L3 cache for raw compute density. By running our new Rust-based…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/attack-surface-intelligence",
+      "title": "Translating risk insights into actionable protection: leveling up security posture with Cloudflare and Mastercard",
+      "publishedAt": "2026-03-10T05:05:00Z",
+      "author": null,
+      "wordCount": 2481,
+      "excerpt": "Cloudflare will be integrating Mastercard’s RiskRecon Attack Surface Intelligence capabilities to help you eliminate Internet-facing blind spots while continuously monitoring and closing security gaps."
+    },
+    {
+      "url": "https://blog.cloudflare.com/2026-threat-report",
+      "title": "Introducing the 2026 Cloudflare Threat Report",
+      "publishedAt": "2026-03-03T14:00:00Z",
+      "author": null,
+      "wordCount": 2738,
+      "excerpt": "There has been a fundamental shift toward industrialized cyber threats, highlighted by a record 31.4 Tbps DDoS attack and sophisticated session token theft. Our new report examines how nation-states and criminal actors have moved beyond…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/vinext",
+      "title": "How we rebuilt Next.js with AI in one week",
+      "publishedAt": "2026-02-24T20:00:00Z",
+      "author": null,
+      "wordCount": 4306,
+      "excerpt": "One engineer used AI to rebuild Next.js on Vite in a week. vinext builds up to 4x faster, produces 57% smaller bundles, and deploys to Cloudflare Workers with a single command."
+    },
+    {
+      "url": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026",
+      "title": "Cloudflare outage on February 20, 2026",
+      "publishedAt": "2026-02-21T00:00:00Z",
+      "author": null,
+      "wordCount": 4082,
+      "excerpt": "Cloudflare suffered a service outage on February 20, 2026. A subset of customers who use Cloudflare’s Bring Your Own IP (BYOIP) service saw their routes to the Internet withdrawn via Border Gateway Protocol (BGP)."
+    },
+    {
+      "url": "https://blog.cloudflare.com/uk-google-ai-crawler-policy",
+      "title": "Google’s AI advantage: why crawler separation is the only path to a fair Internet",
+      "publishedAt": "2026-01-30T17:01:04Z",
+      "author": null,
+      "wordCount": 3675,
+      "excerpt": "Google's dual-purpose crawler creates an unfair AI advantage. To protect publishers and foster competition, the UK’s Competition and Markets Authority must mandate crawler separation for search and AI."
+    },
+    {
+      "url": "https://blog.cloudflare.com/vertical-microfrontends",
+      "title": "Building vertical microfrontends on Cloudflare’s platform",
+      "publishedAt": "2026-01-30T14:00:00Z",
+      "author": null,
+      "wordCount": 3836,
+      "excerpt": "Deploy multiple Workers under a single domain with the ability to make them feel like single-page applications. We take a look at how service bindings enable URL path routing to multiple projects."
+    },
+    {
+      "url": "https://blog.cloudflare.com/serverless-matrix-homeserver-workers",
+      "title": "Building a serverless, post-quantum Matrix homeserver",
+      "publishedAt": "2026-01-27T14:00:00Z",
+      "author": null,
+      "wordCount": 3214,
+      "excerpt": "As a proof of concept, we built a Matrix homeserver to Cloudflare Workers — delivering encrypted messaging at the edge with automatic post-quantum cryptography."
+    },
+    {
+      "url": "https://blog.cloudflare.com/q4-2025-internet-disruption-summary",
+      "title": "Cable cuts, storms, and DNS: a look at Internet disruptions in Q4 2025",
+      "publishedAt": "2026-01-26T14:00:00Z",
+      "author": null,
+      "wordCount": 4408,
+      "excerpt": "The last quarter of 2025 brought several notable disruptions to Internet connectivity. Cloudflare Radar data reveals the impact of cable cuts, power outages, extreme weather, technical problems, and more."
+    },
+    {
+      "url": "https://blog.cloudflare.com/radar-2025-year-in-review-internet-services",
+      "title": "ChatGPT-s rivals, Kwai-s quiet rise- the top Internet services of 2025",
+      "publishedAt": "2025-12-15T14:00:00Z",
+      "author": null,
+      "wordCount": 7556,
+      "excerpt": "AI competition intensified in 2025 as ChatGPT gained strong challengers. Instagram climbed, X declined, and platforms like Shopee, Temu, and Kwai reshaped global Internet usage. Our 2025 DNS data shows how Internet patterns evolved."
+    },
+    {
+      "url": "https://blog.cloudflare.com/private-rate-limiting",
+      "title": "Anonymous credentials- rate-limiting bots and agents without compromising privacy",
+      "publishedAt": "2025-10-30T13:00:00Z",
+      "author": null,
+      "wordCount": 7398,
+      "excerpt": "As AI agents change how the Internet is used, they create a challenge for security. We explore how Anonymous Credentials can rate limit agent traffic and block abuse without tracking users or compromising their privacy."
+    },
+    {
+      "url": "https://blog.cloudflare.com/workers-tracing-now-in-open-beta",
+      "title": "Announcing Workers automatic tracing --  now in open beta",
+      "publishedAt": "2025-10-28T12:00:00Z",
+      "author": null,
+      "wordCount": 2822,
+      "excerpt": "Cloudflare Workers' support for automatic tracing is now in open beta! Export traces to any OpenTelemetry-compatible provider for deeper application observability -- no code changes required"
+    },
+    {
+      "url": "https://blog.cloudflare.com/payload-cms-workers",
+      "title": "Payload on Workers: a full-fledged CMS, running entirely on Cloudflare’s stack",
+      "publishedAt": "2025-09-30T15:50:00Z",
+      "author": null,
+      "wordCount": 3258,
+      "excerpt": "We demonstrate how the open-source Payload CMS was ported to run entirely on Cloudflare's developer platform. This post details the technical work required, including building custom database and storage adapters for D1 and R2, and how…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/cloudflare-developer-platform-keeps-getting-better-faster-and-more-powerful",
+      "title": "Cloudflare's developer platform keeps getting better, faster, and more powerful. Here's everything that's new.",
+      "publishedAt": "2025-09-25T14:00:00Z",
+      "author": null,
+      "wordCount": 3603,
+      "excerpt": "We're making it easier for developers to build amazing things, by introducing major upgrades like external model support in AI Search (previously AutoRAG), updates to Node.js compatibility, support for larger and more concurrent container…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/nodejs-workers-2025",
+      "title": "A year of improving Node.js compatibility in Cloudflare Workers",
+      "publishedAt": "2025-09-25T13:00:00Z",
+      "author": null,
+      "wordCount": 6013,
+      "excerpt": "Over the year we have greatly expanded Node.js compatibility. There are hundreds of new Node.js APIs now available that make it easier to run existing Node.js code on our platform. This has been a major initiative for us, and we are…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/bringing-node-js-http-servers-to-cloudflare-workers",
+      "title": "Bringing Node.js HTTP servers to Cloudflare Workers",
+      "publishedAt": "2025-09-08T13:00:00Z",
+      "author": null,
+      "wordCount": 2587,
+      "excerpt": "We've implemented the node:http client and server APIs in Cloudflare Workers, allowing developers to migrate existing Node.js applications with minimal code changes. This post explains how we built a bridge between the Workers serverless…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/confidence-score-rubric",
+      "title": "Introducing Cloudflare Application Confidence Score For AI Applications",
+      "publishedAt": "2025-08-26T14:00:00Z",
+      "author": null,
+      "wordCount": 4041,
+      "excerpt": "Cloudflare will provide confidence scores within our application library for Gen AI applications, allowing customers to assess their risk for employees using shadow IT."
+    },
+    {
+      "url": "https://blog.cloudflare.com/serverless-atproto",
+      "title": "Serverless Statusphere: a walk through building serverless ATProto applications on Cloudflare’s Developer Platform",
+      "publishedAt": "2025-07-24T13:00:00Z",
+      "author": null,
+      "wordCount": 3516,
+      "excerpt": "Build and deploy real-time, decentralized Authenticated Transfer Protocol (ATProto) apps on Cloudflare Workers."
+    },
+    {
+      "url": "https://blog.cloudflare.com/q2-2025-internet-disruption-summary",
+      "title": "Shutdown season- the Q2 2025 Internet disruption summary",
+      "publishedAt": "2025-07-22T13:00:00Z",
+      "author": null,
+      "wordCount": 5160,
+      "excerpt": "In Q2 2025, we observed Internet disruptions around the world resulting from government-directed shutdowns, power outages, cable damage, a cyberattack, and technical problems, as well as several with unexplained causes."
+    },
+    {
+      "url": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025",
+      "title": "From Googlebot to GPTBot: Who’s crawling your site in 2025",
+      "publishedAt": "2025-07-01T10:00:00Z",
+      "author": null,
+      "wordCount": 3867,
+      "excerpt": "From May 2024 to May 2025, crawler traffic rose 18%, with GPTBot growing 305% and Googlebot 96%. This blog post explores crawling activity focused on AI and search web crawlers, and how 14% of top domains now use robots.txt rules to manage…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/nist-sp-1300-85",
+      "title": "Everything you need to know about NIST’s new guidance in “SP 1800-35: Implementing a Zero Trust Architecture”",
+      "publishedAt": "2025-06-19T13:00:00Z",
+      "author": null,
+      "wordCount": 4302,
+      "excerpt": "We read NIST’s new guidance on “Implementing a Zero-Trust Architecture” so that you don’t have to. Read this to get the key points on the newly-released NIST Special Publication 1800-35."
+    },
+    {
+      "url": "https://blog.cloudflare.com/connect-any-react-application-to-an-mcp-server-in-three-lines-of-code",
+      "title": "Connect any React application to an MCP server in three lines of code",
+      "publishedAt": "2025-06-18T13:00:00Z",
+      "author": null,
+      "wordCount": 2889,
+      "excerpt": "We're open-sourcing use-mcp, a React library that connects to any MCP server in just 3 lines of code, as well as our AI Playground, a complete chat interface that can connect to remote MCP servers."
+    },
+    {
+      "url": "https://blog.cloudflare.com/thirteen-new-mcp-servers-from-cloudflare",
+      "title": "Thirteen new MCP servers from Cloudflare you can use today",
+      "publishedAt": "2025-05-01T13:01:19Z",
+      "author": null,
+      "wordCount": 3651,
+      "excerpt": "You can now connect to Cloudflare's first publicly available remote Model Context Protocol (MCP) servers from any MCP client that supports remote servers."
+    },
+    {
+      "url": "https://blog.cloudflare.com/mcp-demo-day",
+      "title": "MCP Demo Day: How 10 leading AI companies built MCP servers on Cloudflare",
+      "publishedAt": "2025-05-01T13:00:21Z",
+      "author": null,
+      "wordCount": 3999,
+      "excerpt": "We’re teaming up with Anthropic, Asana, Atlassian, Block, Intercom, Linear, PayPal, Sentry, Stripe, and Webflow to launch new remote MCP servers, built on Cloudflare, to enable Claude users to manage"
+    },
+    {
+      "url": "https://blog.cloudflare.com/q1-2025-internet-disruption-summary",
+      "title": "New year, no shutdowns: the Q1 2025 Internet disruption summary",
+      "publishedAt": "2025-04-22T13:00:00Z",
+      "author": null,
+      "wordCount": 4156,
+      "excerpt": "In Q1 2025, we observed Internet disruptions around the world caused by cable damage, power outages, natural disasters, fire, a cyberattack, and technical problems. Interestingly, no government-directed shutdowns were observed during the…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/full-stack-development-on-cloudflare-workers",
+      "title": "Your frontend, backend, and database — now in one Cloudflare Worker",
+      "publishedAt": "2025-04-08T14:05:00Z",
+      "author": null,
+      "wordCount": 4444,
+      "excerpt": "You can now deploy static sites and full-stack applications on Cloudflare Workers – the primitives are all here. Framework support for React Router v7, Astro, Vue, and more are generally available today, as is the Cloudflare Vite plugin.…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/workflows-ga-production-ready-durable-execution",
+      "title": "Cloudflare Workflows is now GA: production-ready durable execution",
+      "publishedAt": "2025-04-07T14:00:00Z",
+      "author": null,
+      "wordCount": 3264,
+      "excerpt": "Workflows — a durable execution engine built directly on top of Workers — is now Generally Available. We’ve landed new human-in-the-loop capabilities, more scale, and more metrics: just what you need for a production-ready service."
+    },
+    {
+      "url": "https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects",
+      "title": "Piecing together the Agent puzzle: MCP, authentication & authorization, and Durable Objects free tier",
+      "publishedAt": "2025-04-07T13:10:00Z",
+      "author": null,
+      "wordCount": 4028,
+      "excerpt": "Cloudflare delivers the toolkit for AI agents with new Agents SDK support for MCP (Model Context Protocol) clients, authentication/authorization/hibernation for MCP servers, and Durable Objects free tier."
+    },
+    {
+      "url": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025",
+      "title": "Cloudflare incident on March 21, 2025",
+      "publishedAt": "2025-03-25T01:40:38Z",
+      "author": null,
+      "wordCount": 3357,
+      "excerpt": "On March 21, 2025, multiple Cloudflare services, including R2 object storage experienced an elevated rate of error responses. Here’s what caused the incident, the impact, and how we are making sure it doesn’t happen again."
+    },
+    {
+      "url": "https://blog.cloudflare.com/global-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks",
+      "title": "Global expansion in Generative AI: a year of growth, newcomers, and attacks",
+      "publishedAt": "2025-03-10T14:00:00Z",
+      "author": null,
+      "wordCount": 4164,
+      "excerpt": "This post examines which Generative AI services are more popular, new entrants into the space, how these services have grown in traffic, where that traffic originates, and the evolution of cyberattacks targeting these services."
+    },
+    {
+      "url": "https://blog.cloudflare.com/offline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior",
+      "title": "Offline celebrations: how Christmas, NYE, and Lunar New Year festivities shape online behavior",
+      "publishedAt": "2025-02-11T14:00:00Z",
+      "author": null,
+      "wordCount": 5416,
+      "excerpt": "This blog examines how diverse cultural celebrations — from Western Christmas to Orthodox and Lunar New Year festivities — shape global Internet traffic, revealing consistent offline patterns, and compares these trends with those observed…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/q4-2024-internet-disruption-summary",
+      "title": "A diversity of downtime: the Q4 2024 Internet disruption summary",
+      "publishedAt": "2025-01-28T14:00:00Z",
+      "author": null,
+      "wordCount": 4392,
+      "excerpt": "After a rather busy third quarter, the fourth quarter of 2024 saw significantly fewer Internet disruptions. This quarter, notable outages were caused by cable cuts, power outages, natural disasters, military action, maintenance, and…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/how-we-make-sense-of-too-much-data",
+      "title": "Over 700 million events/second: How we make sense of too much data",
+      "publishedAt": "2025-01-27T14:00:00Z",
+      "author": null,
+      "wordCount": 4211,
+      "excerpt": "Here we explain how we made our data pipeline scale to 700 million events per second while becoming more resilient than ever before. We share some math behind our approach and some of the designs of our systems, as well as issues that we…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/q3-2024-internet-disruption-summary",
+      "title": "Forced offline: the Q3 2024 Internet disruption summary",
+      "publishedAt": "2024-10-29T13:05:00Z",
+      "author": null,
+      "wordCount": 7114,
+      "excerpt": "The third quarter of 2024 was particularly active, with quite a few significant Internet disruptions. Underlying causes included government-directed shutdowns, power outages, hurricane damage, terrestrial and submarine cable cuts, military…"
+    },
+    {
+      "url": "https://blog.cloudflare.com/cj-desai-why-i-joined-cloudflare",
+      "title": "CJ Desai: Why I joined Cloudflare as President of Product and Engineering",
+      "publishedAt": "2024-10-10T13:00:00Z",
+      "author": null,
+      "wordCount": 1830,
+      "excerpt": "I am thrilled to embark on this journey to run Product and Engineering at Cloudflare, driving forward the mission of helping build a better Internet."
+    }
+  ]
+}

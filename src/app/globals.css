@@ -1,0 +1,363 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+ * Offpage design tokens
+ *
+ * Aesthetic: a serious analytics instrument. Ink-dark surfaces, one confident
+ * violet accent, and a fixed semantic ladder for the audit verdicts
+ * (earned / faint / invisible / unknown) that is used *identically* everywhere
+ * — badges, table cells, chart series, KPI tiles.
+ *
+ * Theming works two ways at once:
+ *   - `prefers-color-scheme: dark` by default
+ *   - an explicit `data-theme="light" | "dark"` on <html> always wins
+ * ------------------------------------------------------------------------- */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --background: oklch(0.985 0.003 264);
+  --surface: oklch(1 0 0);
+  --surface-muted: oklch(0.968 0.005 264);
+  --surface-inset: oklch(0.955 0.006 264);
+  --overlay: oklch(0.22 0.02 268 / 0.45);
+
+  /* Text */
+  --foreground: oklch(0.19 0.02 268);
+  --muted: oklch(0.958 0.005 264);
+  --muted-foreground: oklch(0.505 0.02 266);
+  --subtle-foreground: oklch(0.63 0.017 266);
+
+  /* Lines */
+  --border: oklch(0.905 0.007 264);
+  --border-strong: oklch(0.845 0.01 264);
+  --input: oklch(0.9 0.008 264);
+  --ring: oklch(0.55 0.19 285);
+
+  /* Accent */
+  --primary: oklch(0.53 0.2 285);
+  --primary-hover: oklch(0.47 0.2 285);
+  --primary-foreground: oklch(0.99 0.005 285);
+  --primary-soft: oklch(0.955 0.03 285);
+  --primary-soft-foreground: oklch(0.42 0.17 285);
+
+  --secondary: oklch(0.958 0.005 264);
+  --secondary-foreground: oklch(0.25 0.02 268);
+
+  --destructive: oklch(0.55 0.21 25);
+  --destructive-hover: oklch(0.49 0.21 25);
+  --destructive-foreground: oklch(0.99 0.01 25);
+  --destructive-soft: oklch(0.958 0.03 25);
+
+  /* Verdict ladder */
+  --earned: oklch(0.6 0.15 155);
+  --earned-soft: oklch(0.955 0.04 155);
+  --earned-foreground: oklch(0.42 0.13 155);
+
+  --faint: oklch(0.75 0.15 78);
+  --faint-soft: oklch(0.96 0.05 82);
+  --faint-foreground: oklch(0.5 0.12 70);
+
+  --invisible: oklch(0.58 0.2 22);
+  --invisible-soft: oklch(0.96 0.035 22);
+  --invisible-foreground: oklch(0.47 0.18 22);
+
+  --unknown: oklch(0.6 0.02 264);
+  --unknown-soft: oklch(0.95 0.006 264);
+  --unknown-foreground: oklch(0.45 0.02 264);
+
+  /* Chart series — deliberately distinct from the verdict ladder */
+  --chart-1: oklch(0.53 0.2 285);
+  --chart-2: oklch(0.62 0.15 205);
+  --chart-3: oklch(0.6 0.15 155);
+  --chart-4: oklch(0.72 0.15 78);
+  --chart-5: oklch(0.58 0.2 22);
+  --chart-6: oklch(0.55 0.16 330);
+  --chart-grid: oklch(0.91 0.006 264);
+
+  /* Elevation */
+  --elev-1: 0 1px 2px 0 oklch(0.2 0.02 268 / 0.06),
+    0 1px 3px 0 oklch(0.2 0.02 268 / 0.06);
+  --elev-2: 0 2px 4px -1px oklch(0.2 0.02 268 / 0.07),
+    0 8px 20px -6px oklch(0.2 0.02 268 / 0.12);
+  --elev-3: 0 10px 30px -10px oklch(0.2 0.02 268 / 0.22),
+    0 4px 8px -4px oklch(0.2 0.02 268 / 0.1);
+
+  /* Geometry */
+  --radius: 0.625rem;
+}
+
+/* Dark palette — applied by system preference unless light is forced. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --background: oklch(0.16 0.012 274);
+    --surface: oklch(0.202 0.014 274);
+    --surface-muted: oklch(0.243 0.015 274);
+    --surface-inset: oklch(0.183 0.013 274);
+    --overlay: oklch(0.1 0.01 274 / 0.65);
+
+    --foreground: oklch(0.965 0.004 274);
+    --muted: oklch(0.243 0.015 274);
+    --muted-foreground: oklch(0.712 0.017 274);
+    --subtle-foreground: oklch(0.6 0.017 274);
+
+    --border: oklch(0.3 0.015 274);
+    --border-strong: oklch(0.38 0.018 274);
+    --input: oklch(0.32 0.016 274);
+    --ring: oklch(0.68 0.17 285);
+
+    --primary: oklch(0.63 0.19 285);
+    --primary-hover: oklch(0.69 0.18 285);
+    --primary-foreground: oklch(0.145 0.02 285);
+    --primary-soft: oklch(0.3 0.08 285);
+    --primary-soft-foreground: oklch(0.87 0.08 285);
+
+    --secondary: oklch(0.26 0.015 274);
+    --secondary-foreground: oklch(0.94 0.006 274);
+
+    --destructive: oklch(0.62 0.2 25);
+    --destructive-hover: oklch(0.67 0.19 25);
+    --destructive-foreground: oklch(0.16 0.02 25);
+    --destructive-soft: oklch(0.31 0.09 25);
+
+    --earned: oklch(0.72 0.16 155);
+    --earned-soft: oklch(0.28 0.07 155);
+    --earned-foreground: oklch(0.86 0.13 155);
+
+    --faint: oklch(0.8 0.15 82);
+    --faint-soft: oklch(0.31 0.07 78);
+    --faint-foreground: oklch(0.89 0.13 85);
+
+    --invisible: oklch(0.66 0.19 22);
+    --invisible-soft: oklch(0.3 0.09 22);
+    --invisible-foreground: oklch(0.86 0.11 22);
+
+    --unknown: oklch(0.66 0.02 274);
+    --unknown-soft: oklch(0.28 0.014 274);
+    --unknown-foreground: oklch(0.8 0.015 274);
+
+    --chart-1: oklch(0.66 0.19 285);
+    --chart-2: oklch(0.7 0.14 205);
+    --chart-3: oklch(0.72 0.16 155);
+    --chart-4: oklch(0.8 0.15 82);
+    --chart-5: oklch(0.66 0.19 22);
+    --chart-6: oklch(0.68 0.16 330);
+    --chart-grid: oklch(0.3 0.015 274);
+
+    --elev-1: 0 1px 2px 0 oklch(0 0 0 / 0.4);
+    --elev-2: 0 2px 6px -2px oklch(0 0 0 / 0.5), 0 10px 24px -8px oklch(0 0 0 / 0.5);
+    --elev-3: 0 12px 36px -12px oklch(0 0 0 / 0.65), 0 4px 10px -4px oklch(0 0 0 / 0.5);
+  }
+}
+
+/* Explicit dark override — wins regardless of system preference. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: oklch(0.16 0.012 274);
+  --surface: oklch(0.202 0.014 274);
+  --surface-muted: oklch(0.243 0.015 274);
+  --surface-inset: oklch(0.183 0.013 274);
+  --overlay: oklch(0.1 0.01 274 / 0.65);
+
+  --foreground: oklch(0.965 0.004 274);
+  --muted: oklch(0.243 0.015 274);
+  --muted-foreground: oklch(0.712 0.017 274);
+  --subtle-foreground: oklch(0.6 0.017 274);
+
+  --border: oklch(0.3 0.015 274);
+  --border-strong: oklch(0.38 0.018 274);
+  --input: oklch(0.32 0.016 274);
+  --ring: oklch(0.68 0.17 285);
+
+  --primary: oklch(0.63 0.19 285);
+  --primary-hover: oklch(0.69 0.18 285);
+  --primary-foreground: oklch(0.145 0.02 285);
+  --primary-soft: oklch(0.3 0.08 285);
+  --primary-soft-foreground: oklch(0.87 0.08 285);
+
+  --secondary: oklch(0.26 0.015 274);
+  --secondary-foreground: oklch(0.94 0.006 274);
+
+  --destructive: oklch(0.62 0.2 25);
+  --destructive-hover: oklch(0.67 0.19 25);
+  --destructive-foreground: oklch(0.16 0.02 25);
+  --destructive-soft: oklch(0.31 0.09 25);
+
+  --earned: oklch(0.72 0.16 155);
+  --earned-soft: oklch(0.28 0.07 155);
+  --earned-foreground: oklch(0.86 0.13 155);
+
+  --faint: oklch(0.8 0.15 82);
+  --faint-soft: oklch(0.31 0.07 78);
+  --faint-foreground: oklch(0.89 0.13 85);
+
+  --invisible: oklch(0.66 0.19 22);
+  --invisible-soft: oklch(0.3 0.09 22);
+  --invisible-foreground: oklch(0.86 0.11 22);
+
+  --unknown: oklch(0.66 0.02 274);
+  --unknown-soft: oklch(0.28 0.014 274);
+  --unknown-foreground: oklch(0.8 0.015 274);
+
+  --chart-1: oklch(0.66 0.19 285);
+  --chart-2: oklch(0.7 0.14 205);
+  --chart-3: oklch(0.72 0.16 155);
+  --chart-4: oklch(0.8 0.15 82);
+  --chart-5: oklch(0.66 0.19 22);
+  --chart-6: oklch(0.68 0.16 330);
+  --chart-grid: oklch(0.3 0.015 274);
+
+  --elev-1: 0 1px 2px 0 oklch(0 0 0 / 0.4);
+  --elev-2: 0 2px 6px -2px oklch(0 0 0 / 0.5), 0 10px 24px -8px oklch(0 0 0 / 0.5);
+  --elev-3: 0 12px 36px -12px oklch(0 0 0 / 0.65), 0 4px 10px -4px oklch(0 0 0 / 0.5);
+}
+
+/* ---------------------------------------------------------------------------
+ * Theme mapping. `inline` keeps the generated utilities pointing at the live
+ * custom properties above, so a theme switch needs no class churn.
+ * ------------------------------------------------------------------------- */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-inset: var(--surface-inset);
+  --color-overlay: var(--overlay);
+
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-subtle-foreground: var(--subtle-foreground);
+
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-foreground: var(--primary-soft-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-hover: var(--destructive-hover);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-soft: var(--destructive-soft);
+
+  --color-earned: var(--earned);
+  --color-earned-soft: var(--earned-soft);
+  --color-earned-foreground: var(--earned-foreground);
+
+  --color-faint: var(--faint);
+  --color-faint-soft: var(--faint-soft);
+  --color-faint-foreground: var(--faint-foreground);
+
+  --color-invisible: var(--invisible);
+  --color-invisible-soft: var(--invisible-soft);
+  --color-invisible-foreground: var(--invisible-foreground);
+
+  --color-unknown: var(--unknown);
+  --color-unknown-soft: var(--unknown-soft);
+  --color-unknown-foreground: var(--unknown-foreground);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-chart-grid: var(--chart-grid);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 10px);
+
+  --shadow-card: var(--elev-1);
+  --shadow-raised: var(--elev-2);
+  --shadow-pop: var(--elev-3);
+}
+
+@theme {
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  --font-mono:
+    ui-monospace, "SF Mono", SFMono-Regular, "JetBrains Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  /* Tight, data-dense heading scale */
+  --text-display: 3.25rem;
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.03em;
+}
+
+/* ------------------------------------------------------------------------- */
+
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--border);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--primary-soft);
+    color: var(--primary-soft-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  /* Faint hairline grid used behind hero / empty-state panels. */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, var(--border) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse at center, black 20%, transparent 72%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

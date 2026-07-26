@@ -1,0 +1,496 @@
+{
+  "slug": "posthog",
+  "domain": "posthog.com",
+  "name": "PostHog Blog",
+  "sizeClass": "mid-size B2B SaaS blog",
+  "capturedAt": "2026-07-26T05:43:53Z",
+  "discovery": {
+    "method": "rss",
+    "sourceUrl": "https://posthog.com/rss.xml",
+    "robotsUrl": "https://posthog.com/robots.txt",
+    "sitemapUrl": "https://posthog.com/sitemap/sitemap-index.xml",
+    "note": "robots.txt advertises sitemap-index.xml; RSS used because it carries real pubDate + full content:encoded for word counts. 273 items in feed, newest 60 kept."
+  },
+  "posts": [
+    {
+      "url": "https://posthog.com/blog/repositioning-posthog",
+      "title": "Repositioning PostHog",
+      "publishedAt": "2026-07-23T00:00:00Z",
+      "author": "Charles Cook",
+      "wordCount": 1138,
+      "excerpt": "As PostHog enters its next chapter , we have spent the last 6 weeks going all in repositioning as the company that makes your product self-driving…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-log-monitoring-tools",
+      "title": "The best log monitoring tools for developers, compared",
+      "publishedAt": "2026-07-21T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 2989,
+      "excerpt": "Every log monitoring tool does three things: collect, search, alert. If that were the whole job, this article would be one sentence long. It isn't…"
+    },
+    {
+      "url": "https://posthog.com/blog/what-is-a-context-warehouse",
+      "title": "What is a context warehouse?",
+      "publishedAt": "2026-07-21T00:00:00Z",
+      "author": "Lizzie Epton",
+      "wordCount": 1464,
+      "excerpt": "Data warehouses are optimized for analytics, business intelligence (BI), and data engineers. What would they look like if they optimized for AI agents…"
+    },
+    {
+      "url": "https://posthog.com/blog/traces-beta",
+      "title": "The clues were there all along. Tracing is now in beta",
+      "publishedAt": "2026-07-16T00:00:00Z",
+      "author": "Sara Miteva",
+      "wordCount": 647,
+      "excerpt": "Distributed tracing is now in beta. If you've been using PostHog Logs , you probably saw this coming. PostHog starts with your user data and…"
+    },
+    {
+      "url": "https://posthog.com/blog/session-replays-opening-pull-requests",
+      "title": "Our session replays are opening their own pull requests",
+      "publishedAt": "2026-07-10T00:00:00Z",
+      "author": "Sara Miteva",
+      "wordCount": 857,
+      "excerpt": "Errors are the easiest data to act on in our product improvement pipeline . They arrive with a stack trace that's groupable and says exactly what…"
+    },
+    {
+      "url": "https://posthog.com/blog/embedded-analytics-provisioning-api",
+      "title": "How to build a PostHog integration with the provisioning API",
+      "publishedAt": "2026-07-07T00:00:00Z",
+      "author": "Matt Brooker",
+      "wordCount": 1570,
+      "excerpt": "I live on a little farm and recently built a website to sell shares of hogs. My fellow farmers are better versed in the subtle arts of soil, plants…"
+    },
+    {
+      "url": "https://posthog.com/blog/why-we-rebuilt-our-data-warehouse",
+      "title": "Why we rebuilt our data warehouse on DuckDB over ClickHouse",
+      "publishedAt": "2026-06-29T00:00:00Z",
+      "author": "Eric Duong",
+      "wordCount": 1131,
+      "excerpt": "PostHog's original data warehouse had a single goal: delay the moment a company needs to hire their first data engineer. It did that job for a 2…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-ai-observability-tools",
+      "title": "The best AI observability tools for developers, compared",
+      "publishedAt": "2026-06-26T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 3678,
+      "excerpt": "Picture a kitchen you can't see into. Orders go in, plates come out, and when a customer sends a dish back, you're stuck guessing what went wrong…"
+    },
+    {
+      "url": "https://posthog.com/blog/what-is-a-scout",
+      "title": "What is a Scout? A technical deep dive",
+      "publishedAt": "2026-06-23T00:00:00Z",
+      "author": "Andy Maguire",
+      "wordCount": 5437,
+      "excerpt": "A scout is a small agent (don't overthink that word) that looks at, wrangles, and makes sense of any data available in PostHog. It's a core component…"
+    },
+    {
+      "url": "https://posthog.com/blog/what-if-your-product-built-itself",
+      "title": "What if your product built itself?",
+      "publishedAt": "2026-06-22T00:00:00Z",
+      "author": "Josh Snyder",
+      "wordCount": 1435,
+      "excerpt": "PostHog collects an enormous amount of data about your product ( analytics , session replay , web analytics , error tracking , experiments ) and…"
+    },
+    {
+      "url": "https://posthog.com/blog/cheapest-ai-observability-tools",
+      "title": "Cheapest AI observability tools for developers, compared",
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "author": "Rishi Raj Jain",
+      "wordCount": 3071,
+      "excerpt": "Teams shipping AI features run into the same blind spots: latency, token costs, and model failures don't show up until a user runs into them. AI…"
+    },
+    {
+      "url": "https://posthog.com/blog/everything-is-build-mode",
+      "title": "Everything (and everyone) is build mode now",
+      "publishedAt": "2026-06-15T00:00:00Z",
+      "author": "Cleo Lant",
+      "wordCount": 1639,
+      "excerpt": "There's a future version of you who isn't boxed into one job function. Someone who has an idea in the morning and the means to ship it the same…"
+    },
+    {
+      "url": "https://posthog.com/blog/social-media-metrics-are-all-bad",
+      "title": "All social media metrics are bad",
+      "publishedAt": "2026-06-09T00:00:00Z",
+      "author": "Liam Graham",
+      "wordCount": 1582,
+      "excerpt": "Picture this: your company's social media team excitedly informs you that stonks are up this month. You can see the screenshots. They're green. Holy…"
+    },
+    {
+      "url": "https://posthog.com/blog/joe-os-analytics",
+      "title": "I didn't understand the OS I built with AI until the MCP gave it analytics",
+      "publishedAt": "2026-06-08T00:00:00Z",
+      "author": "Joe Martin",
+      "wordCount": 1253,
+      "excerpt": "For my birthday this year I got a Pimoroni Presto — a little developer gadget with a 240×240 touchscreen and not much else. I also got an…"
+    },
+    {
+      "url": "https://posthog.com/blog/what-is-ai-observability",
+      "title": "What is AI observability, how it works, and which tools to use",
+      "publishedAt": "2026-06-04T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 3421,
+      "excerpt": "The problems with AI agents and apps often don't show up in normal monitoring tools: The code works, the API calls succeed, but the outputs are off…"
+    },
+    {
+      "url": "https://posthog.com/blog/duckdb-vs-postgres",
+      "title": "In-depth: DuckDB vs Postgres",
+      "publishedAt": "2026-06-02T00:00:00Z",
+      "author": "Mathew Pregasen",
+      "wordCount": 2489,
+      "excerpt": "We've made some apples to oranges comparisons over the years. None have been so diametrically opposing than Postgres and DuckDB. However, that also…"
+    },
+    {
+      "url": "https://posthog.com/blog/slack-app-beta",
+      "title": "We put PostHog in Slack and now everyone's an engineer",
+      "publishedAt": "2026-06-02T00:00:00Z",
+      "author": "Cleo Lant",
+      "wordCount": 1564,
+      "excerpt": "Today, we're releasing the PostHog Slack app into beta. We built it for those times when a colleague flags an annoying UI quirk, or a customer…"
+    },
+    {
+      "url": "https://posthog.com/blog/duckdb-vs-sqlite",
+      "title": "In-depth: DuckDB vs SQLite",
+      "publishedAt": "2026-06-02T00:00:00Z",
+      "author": "Mathew Pregasen",
+      "wordCount": 1627,
+      "excerpt": "DuckDB has often been called the \"SQLite of OLAP\". Is it an apt comparison? DuckDB and SQLite are databases with similar design principles. Both are…"
+    },
+    {
+      "url": "https://posthog.com/blog/ai-observability-for-mvps",
+      "title": "Minimum viable AI observability: what to set up after shipping your first AI feature",
+      "publishedAt": "2026-06-01T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 2870,
+      "excerpt": "A lot of \"LLM observability\" content out there is written for teams running production AI at scale: enterprise governance, fancy eval pipelines…"
+    },
+    {
+      "url": "https://posthog.com/blog/karpathy-autoresearch-query-engine-bug",
+      "title": "Karpathy's Autoresearch found a 3-year-old bug in our query engine (and improved performance by 11%)",
+      "publishedAt": "2026-06-01T00:00:00Z",
+      "author": "Robbie Coomber",
+      "wordCount": 1581,
+      "excerpt": "A few weeks ago at a team offsite in Lisbon, we pointed an AI agent at our query engine, fed it slow queries from production, and let it run overnight…"
+    },
+    {
+      "url": "https://posthog.com/blog/pm-pmm-collaboration",
+      "title": "Collaboration sucks, but PMs and PMMs need each other",
+      "publishedAt": "2026-05-28T00:00:00Z",
+      "author": "Sara Miteva",
+      "wordCount": 1697,
+      "excerpt": "When I joined PostHog, most product teams had never worked with a product marketer. Marketing was something separate products got when someone had…"
+    },
+    {
+      "url": "https://posthog.com/blog/customer-facing-analytics-examples",
+      "title": "The 5 best customer-facing analytics examples (and what to steal from each)",
+      "publishedAt": "2026-05-27T00:00:00Z",
+      "author": "Lizzie Epton",
+      "wordCount": 1133,
+      "excerpt": "Customer-facing analytics are the stats you show your users, not your internal team. A users' usage dashboard, a \"23 people are viewing this right now…"
+    },
+    {
+      "url": "https://posthog.com/blog/training-ai-models",
+      "title": "Training our own AI models",
+      "publishedAt": "2026-05-27T00:00:00Z",
+      "author": "James Hawkins",
+      "wordCount": 808,
+      "excerpt": "I really think we're on the verge of some of our best work through the next six months. Over the past year, we've started building more AI-powered…"
+    },
+    {
+      "url": "https://posthog.com/blog/local-flag-evals-rust",
+      "title": "From 270GB RAM to 5GB: Moving local flag evaluation from Django to Rust",
+      "publishedAt": "2026-05-25T00:00:00Z",
+      "author": "Patricio Tarantino",
+      "wordCount": 947,
+      "excerpt": "I reloaded Grafana three times before I trusted the numbers. p50 latency: 40ms to 4ms. CPU usage: a fraction of before. Memory: barely there. We'd…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-analytics-stack-for-vibe-coded-apps",
+      "title": "The best analytics tool stack for vibe-coded apps",
+      "publishedAt": "2026-05-20T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 3331,
+      "excerpt": "If you're vibe coding your way to a product, the temptation is to defer analytics until \"later.\" Don't. There's no point in shipping fast if you don't…"
+    },
+    {
+      "url": "https://posthog.com/blog/minimum-viable-product-marketing",
+      "title": "The do's and don'ts of minimum viable product marketing",
+      "publishedAt": "2026-05-18T00:00:00Z",
+      "author": "Joe Martin",
+      "wordCount": 1184,
+      "excerpt": "PostHog is a much bigger company than when I joined in 2021 as the first product marketer – but while we've more than 10xed since then, the product…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-mcp-servers-for-startups",
+      "title": "The best MCP servers for developers at startups",
+      "publishedAt": "2026-05-08T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 2531,
+      "excerpt": "There are tens of thousands of MCP servers in the wild as of writing this article – Glama lists over 22,000, PulseMCP tracks 14,000+, and mcp.so…"
+    },
+    {
+      "url": "https://posthog.com/blog/agents-closed-4063-errors",
+      "title": "4,063 errors closed without a human opening PostHog – here's what we learned",
+      "publishedAt": "2026-05-07T00:00:00Z",
+      "author": "Sara Miteva",
+      "wordCount": 1129,
+      "excerpt": "Last month, our customers deployed AI agents to PostHog projects to try and solve 6,124 errors in their products. They resolved 4,063 issues. They…"
+    },
+    {
+      "url": "https://posthog.com/blog/self-driving-product",
+      "title": "PostHog Code and the self-driving product",
+      "publishedAt": "2026-05-05T00:00:00Z",
+      "author": "Cleo Lant",
+      "wordCount": 898,
+      "excerpt": "Today, PostHog Code enters beta. It's a desktop app that runs coding agents on top of your product data. The obvious stuff ships itself. The tricky…"
+    },
+    {
+      "url": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+      "title": "Why attacking your competitors online is dumb",
+      "publishedAt": "2026-05-02T00:00:00Z",
+      "author": "Charles Cook",
+      "wordCount": 763,
+      "excerpt": "Let's say a competitor copies your feature. They lift your positioning , write a misleading comparison post, or just take a cheap shot at you on X…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-real-time-analytics-platforms",
+      "title": "The 5 best real-time analytics platforms for developers, compared",
+      "publishedAt": "2026-05-01T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 2750,
+      "excerpt": "\"How many people are on my site right now? What are they up to?\" A real-time analytics platform lets you watch your product as it's being used – users…"
+    },
+    {
+      "url": "https://posthog.com/blog/duckdb-vs-clickhouse",
+      "title": "DuckDB vs ClickHouse: Why we use both at PostHog",
+      "publishedAt": "2026-05-01T00:00:00Z",
+      "author": "Mathew Pregasen",
+      "wordCount": 1993,
+      "excerpt": "ClickHouse and DuckDB are two heavyweights in the OLAP category. This makes them appear as direct competitors. In a few respects they are, but they…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthogs-next-chapter",
+      "title": "PostHog's next chapter",
+      "publishedAt": "2026-05-01T00:00:00Z",
+      "author": "James Hawkins",
+      "wordCount": 1496,
+      "excerpt": "Building PostHog has been living the dream. We got into YC. We pivoted a bunch. We found product-market fit, onboarded hundreds of thousands of…"
+    },
+    {
+      "url": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+      "title": "Making Claude Cowork actually useful",
+      "publishedAt": "2026-04-24T00:00:00Z",
+      "author": "Charles Cook",
+      "wordCount": 3907,
+      "excerpt": "Every article I read about \"AI agents for work\" tells me the same things. Clean up my inbox. Summarize my meetings. Draft my emails. Turn rough notes…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthog-vs-matomo",
+      "title": "In-depth: PostHog vs Matomo",
+      "publishedAt": "2026-04-20T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 1720,
+      "excerpt": "PostHog and Matomo help you understand how your users are using your site and product, but they're very different tools below the surface: Matomo is…"
+    },
+    {
+      "url": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+      "title": "You're doing lifecycle emails wrong",
+      "publishedAt": "2026-04-14T00:00:00Z",
+      "author": "Sara Miteva",
+      "wordCount": 1370,
+      "excerpt": "Messaging tools like Customer.io and ActiveCampaign were built for a specific job: broadcast email with some segmentation on top. You upload a list…"
+    },
+    {
+      "url": "https://posthog.com/blog/untangling-rayon-and-tokio",
+      "title": "Untangling Tokio and Rayon in production: From 2s latency spikes to 94ms flat",
+      "publishedAt": "2026-04-08T00:00:00Z",
+      "author": "Matheus Batista",
+      "wordCount": 2220,
+      "excerpt": "Tokio, Rayon, and a Kubernetes pod walk into a bar. Nobody gets served. Even though Rust is known for its performance and safety, overlooking its…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+      "title": "The best HIPAA-compliant A/B testing tools",
+      "publishedAt": "2026-04-03T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 1307,
+      "excerpt": "A lot of popular A/B testing tools aren't HIPAA-compliant, and if you work in healthcare, the last thing you want is to realize too late that the tool…"
+    },
+    {
+      "url": "https://posthog.com/blog/testing-ai-agents",
+      "title": "A beginner's guide to testing AI agents",
+      "publishedAt": "2026-04-03T00:00:00Z",
+      "author": "Radu Raicea",
+      "wordCount": 2154,
+      "excerpt": "Software testing used to be relatively straightforward. You wrote business logic, defined expected outputs, and verified them with unit, integration…"
+    },
+    {
+      "url": "https://posthog.com/blog/standup-bot-revenge",
+      "title": "I hate the standup bot (so I built an agent to do it for me)",
+      "publishedAt": "2026-04-01T00:00:00Z",
+      "author": "Andy Maguire",
+      "wordCount": 2909,
+      "excerpt": "There it is. Staring at me. Sitting there. Goading me. The day is nearly done. I've reviewed PRs, fixed bugs, hopped on quick calls, commanded my…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+      "title": "The best customer data platforms (CDPs) for developers, compared",
+      "publishedAt": "2026-03-30T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 3251,
+      "excerpt": "The promise of a Customer Data Platform (CDP) is simple: collect data from everywhere, unify it into coherent customer profiles, and pipe it wherever…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-error-tracking-tools",
+      "title": "The best error tracking tools for developers, compared",
+      "publishedAt": "2026-03-30T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 1885,
+      "excerpt": "Every developer has shipped a bug that slipped through tests: no one is perfect. What matters is how quickly you find out, understand the cause, and…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-feature-flag-software-for-developers",
+      "title": "The best feature flag software for developers, compared",
+      "publishedAt": "2026-03-30T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 3002,
+      "excerpt": "There's \"ready\" and then there's \"ready for everyone\"; if you've ever scrambled to revert a deploy, you know the difference. Maybe an edge case breaks…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+      "title": "7 best session replay tools for mobile apps",
+      "publishedAt": "2026-03-27T00:00:00Z",
+      "author": "Lior Neu-ner",
+      "wordCount": 3793,
+      "excerpt": "There are plenty of session replay tools out there, but not all of them support mobile, and those that do vary significantly in depth, platform…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+      "title": "7 best free open source business intelligence tools right now",
+      "publishedAt": "2026-03-24T00:00:00Z",
+      "author": "Ian Vanagas",
+      "wordCount": 3318,
+      "excerpt": "Not everyone has money to dish out for an enterprise Tableau contract, and not everyone wants to send their data to Looker (Google) either. Free and…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+      "title": "7 best free open source LLM observability tools right now",
+      "publishedAt": "2026-03-19T00:00:00Z",
+      "author": "Ian Vanagas",
+      "wordCount": 1949,
+      "excerpt": "To build LLM-powered apps, developers need to know how users are using their app. LLM observability tools help them do this by capturing LLM provider…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthog-vs-logrocket",
+      "title": "In-depth: PostHog vs LogRocket",
+      "publishedAt": "2026-03-19T00:00:00Z",
+      "author": "Joe Martin",
+      "wordCount": 1643,
+      "excerpt": "Want to know how PostHog and LogRocket compare? If you remember nothing else, remember these two things: LogRocket is a frontend monitoring tool that…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthog-alternatives",
+      "title": "The most popular PostHog alternatives, compared",
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 4557,
+      "excerpt": "PostHog is a developer platform that combines product analytics , web analytics , session replay , feature flags , experiments , error tracking…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-open-source-session-replay-tools",
+      "title": "Open source (and self-hosted) session replay tools",
+      "publishedAt": "2026-03-13T00:00:00Z",
+      "author": "Hanna Crombie",
+      "wordCount": 2676,
+      "excerpt": "Open-source analytics is great when you need hard numbers, but hard numbers don't give you the full picture. What else do you need to do? Talk to…"
+    },
+    {
+      "url": "https://posthog.com/blog/ga4-alternatives",
+      "title": "The 9 best GA4 alternatives for apps and websites",
+      "publishedAt": "2026-03-13T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 6044,
+      "excerpt": "Google Analytics 4 is one of the most widely deployed analytics tools in the world – and one of the most complained about too. The transition from…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthog-vs-ga4",
+      "title": "In-depth: PostHog vs Google Analytics 4",
+      "publishedAt": "2026-03-13T00:00:00Z",
+      "author": "Lior Neu-ner",
+      "wordCount": 1901,
+      "excerpt": "PostHog and Google Analytics 4 (GA4) are both popular tools for understanding how users interact with your website or app – but they're built with…"
+    },
+    {
+      "url": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+      "title": "How we built automatic clustering for LLM traces",
+      "publishedAt": "2026-03-11T00:00:00Z",
+      "author": "Andy Maguire",
+      "wordCount": 3148,
+      "excerpt": "Traditional clickstream product analytics (like button clicks and page views) is one of the most important datasets for anyone trying to build a…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-open-source-analytics-tools",
+      "title": "8 best open source analytics tools you can self-host",
+      "publishedAt": "2026-03-10T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 3514,
+      "excerpt": "This guide only includes open-source analytics tools that: Have built-in analysis views. This includes end-to-end analytics, and dashboard tools that…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+      "title": "The 7 best HIPAA-compliant analytics tools",
+      "publishedAt": "2026-03-10T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 1734,
+      "excerpt": "If you're building a healthcare app or handling protected health information (PHI), your analytics tool is more than just a product decision – it's a…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+      "title": "The best product analytics tools for startups, compared",
+      "publishedAt": "2026-03-04T00:00:00Z",
+      "author": "Natalia Amorim",
+      "wordCount": 5424,
+      "excerpt": "A tale as old as time: a founding team ships their MVP, installs Google Analytics , watches pageview numbers go up, and feels good about themselves…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthog-vs-fullstory",
+      "title": "In-depth: PostHog vs FullStory",
+      "publishedAt": "2026-03-03T00:00:00Z",
+      "author": "Joe Martin",
+      "wordCount": 1990,
+      "excerpt": "PostHog and FullStory are both popular tools for understanding user behavior, but how are they different? Here's the short answer. PostHog is an…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+      "title": "The 7 best mobile app analytics tools",
+      "publishedAt": "2026-02-26T00:00:00Z",
+      "author": "Lior Neu-ner",
+      "wordCount": 3812,
+      "excerpt": "Mobile app analytics tools help you understand how users interact with your app, but the right tool depends on what you're trying to do. Debugging…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-inapp-survey-tools",
+      "title": "The best in-app survey tools for product teams, compared",
+      "publishedAt": "2026-02-26T00:00:00Z",
+      "author": "Jina Yoon",
+      "wordCount": 1964,
+      "excerpt": "Most in-app survey tools look roughly the same on paper: a basic NPS widget here, a few question types there, some targeting options. But when you…"
+    },
+    {
+      "url": "https://posthog.com/blog/posthog-vs-hotjar",
+      "title": "In-depth: PostHog vs Hotjar",
+      "publishedAt": "2026-02-20T00:00:00Z",
+      "author": "Lior Neu-ner",
+      "wordCount": 3240,
+      "excerpt": "PostHog and Hotjar both help you understand how users interact with your product through session replay, heatmaps, and user surveys. They're…"
+    },
+    {
+      "url": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+      "title": "The 8 best free and open-source feature flag services",
+      "publishedAt": "2026-02-18T00:00:00Z",
+      "author": "Andy Vandervell",
+      "wordCount": 2390,
+      "excerpt": "The benefits of feature flags are numerous. They help you mitigate risk, test changes in production , manage access, and most important of all…"
+    }
+  ]
+}
