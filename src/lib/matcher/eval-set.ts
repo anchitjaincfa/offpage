@@ -34,11 +34,25 @@
  * German show, one French show, five shows that have been dormant for over 18 months and
  * several with no lexical hook at all, because a real catalogue is mostly noise.
  *
- * MEASURED RESULT at the time of writing, `unjudgedPolicy: "ignore"`:
- * macro precision@5 = 0.567, recall@10 = 0.467, MRR = 0.700.
- * Under the harsher `"negative"` policy: precision@5 = 0.280, recall@10 = 0.467.
- * With five posts these numbers carry error bars of roughly ±0.2 — they are a regression
- * baseline and a way to catch a change that makes things worse, not a benchmark score.
+ * MEASURED RESULT, `unjudgedPolicy: "ignore"`:
+ *
+ *   matcher-bm25f-v1   precision@5 = 0.567, recall@10 = 0.467, MRR = 0.700
+ *   matcher-bm25f-v2   precision@5 = 0.667, recall@10 = 0.467, MRR = 0.800
+ *
+ * Under the harsher `"negative"` policy: v1 precision@5 = 0.280, v2 = 0.417; recall@10 is
+ * 0.467 for both. The gain is the dormancy gate (`DORMANT_AFTER_DAYS` in `./match`)
+ * enforcing rule 1 below, which four labels were written specifically to test; the v2
+ * ceiling recalibration cannot move these numbers at all, because the BM25F ceiling is
+ * per-query and identical across candidates, so it rescales a ranking without permuting
+ * it. With five posts these numbers carry error bars of roughly ±0.2 — they are a
+ * regression baseline and a way to catch a change that makes things worse, not a
+ * benchmark score.
+ *
+ * SCORES HERE ARE NOT PRODUCTION SCORES. idf and average field lengths are corpus-wide,
+ * so a 22-document pool does not produce the numbers a 419-document catalogue does:
+ * devtools.fm against the Cloudflare-sandboxes post scores 41 in this pool and 24 in the
+ * shipped catalogue. Use this file to measure ORDERING; `MIN_PITCHABLE_SCORE` is
+ * calibrated against the full catalogue, where all 22 of these opportunities also exist.
  *
  * Judged pairs: see `EVAL_LABELS`. Unjudged pairs are handled by the harness's
  * `unjudgedPolicy` (default: excluded from the ranked list, TREC-style condensed lists).

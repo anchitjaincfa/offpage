@@ -334,8 +334,26 @@ export const auditScores = offpage.table(
     postsWeak: integer("posts_weak").notNull(),
     postsNoEvidence: integer("posts_no_evidence").notNull(),
     postsIncomplete: integer("posts_incomplete").notNull(),
-    /** 0-100 share of posts with no observed external distribution. */
-    invisibilityScore: smallint("invisibility_score").notNull(),
+    /**
+     * 0-100 share of DETERMINATE posts for which every completed verdict-bearing probe
+     * came back empty.
+     *
+     * NULLABLE, deliberately. `invisibilityScore()` in `@/lib/scoring/score` returns
+     * `number | null` and the null is load-bearing: when no post reached a determinate
+     * verdict — every post INCOMPLETE, which is exactly what happens when a site's probe
+     * file is missing or the probe budget ran out — there is no share to report. Storing
+     * 0 there would render as "0% invisible", i.e. "nothing is invisible", which is the
+     * strongest possible claim from the weakest possible evidence and the one thing
+     * `score.ts` opens by forbidding.
+     *
+     * The alternative — skipping the row — was rejected: every other column in it is
+     * still true and useful (the verdict counts, `evidence_confidence`, the changepoint
+     * and cadence fields), and an absent row cannot be distinguished from "this audit has
+     * not been scored yet", which the job queue needs to tell apart. A null in one column
+     * says precisely what happened; a missing row destroys the rest of the measurement to
+     * avoid admitting one unknown.
+     */
+    invisibilityScore: smallint("invisibility_score"),
     /** 0-100 — how much of the intended probe matrix actually completed. */
     evidenceConfidence: smallint("evidence_confidence").notNull(),
     invisibleSpendCents: integer("invisible_spend_cents"),

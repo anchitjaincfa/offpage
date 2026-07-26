@@ -14,6 +14,7 @@ import {
   VERDICT_BEARING_PROBES,
   formatReceipt,
 } from "@/contracts/probes";
+import { MIN_MATCH_SCORE } from "@/lib/pitch/guardrails";
 import { Badge, VerdictBadge } from "@/components/ui/badge";
 import {
   Card,
@@ -315,7 +316,9 @@ export default function MethodologyPage() {
         <ul className="mt-6 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2">
           {[
             "Human approval before every first send",
-            "Minimum match score of 75/100",
+            // Never a literal: this page is the public statement of the enforced rule,
+            // so it must read the constant the engine actually blocks on.
+            `Minimum match score of ${MIN_MATCH_SCORE}/100`,
             "At most 10 new pitches per sender per business day",
             "At most 1 pitch per outlet every 30 days",
             "At most 1 pitch per contact every 90 days",

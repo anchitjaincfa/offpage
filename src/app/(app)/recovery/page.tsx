@@ -115,7 +115,11 @@ export default async function RecoveryPage({
             value={formatPercent(headline.invisibilityScore)}
             tone="NO_EVIDENCE_FOUND"
             higherIsBetter={false}
-            hint="Share of audited posts with no observed external distribution"
+            hint={
+              headline.invisibilityScore === null
+                ? "No post reached a determinate verdict, so there is no share to report"
+                : `Share of the ${headline.determinatePosts} posts with a determinate verdict where every completed probe came back empty — posts we could not check are excluded`
+            }
             className="rounded-none border-0 shadow-none"
           />
 

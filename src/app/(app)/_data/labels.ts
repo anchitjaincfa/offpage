@@ -9,9 +9,20 @@
 import type { OpportunityKind } from "@/db/schema/growth";
 import type { Verdict } from "@/contracts/audit";
 import type { ContactSourceKind } from "@/contracts/views";
+// Type-only namespace import: fully erased at compile time, so the matcher and its BM25F
+// index never reach a client bundle. It exists purely to type-check the literal below.
+import type * as Matcher from "@/lib/matcher/match";
 
-/** Guardrail literal from PLAN v2. A match below this is never pitchable. */
-export const MIN_MATCH_SCORE = 75;
+/**
+ * A match below this is never pitchable.
+ *
+ * The value is owned by `MIN_PITCHABLE_SCORE` in `@/lib/matcher/match`, which carries the
+ * measured distribution and precision curve behind it. It is repeated as a literal here
+ * because this module is imported by client components and must stay free of runtime
+ * dependencies — but the annotation pins it to the matcher's literal type, so the two
+ * cannot drift: change one without the other and this line stops compiling.
+ */
+export const MIN_MATCH_SCORE: typeof Matcher.MIN_PITCHABLE_SCORE = 35;
 
 /** Opportunity cards rendered per selected post on the Recovery Plan. */
 export const OPPORTUNITIES_PER_POST = 5;

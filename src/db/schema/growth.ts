@@ -181,12 +181,30 @@ export const matches = offpage.table(
     postId: uuid("post_id").notNull(),
     workspaceOpportunityId: uuid("workspace_opportunity_id").notNull(),
     matcherVersion: text("matcher_version").notNull(),
-    /** 0-100 composite. Below 75 the guardrail engine refuses to pitch. */
+    /**
+     * 0-100 composite. Below `MIN_PITCHABLE_SCORE` the guardrail engine refuses to
+     * pitch. Only comparable within one `matcherVersion` — the v2 scale is not the
+     * v1 scale, which is why the unique key below includes the version.
+     */
     score: smallint("score").notNull(),
+    /** Always produced: the hard gate guarantees a real lexical match. */
     lexicalScore: numeric("lexical_score", { precision: 7, scale: 4 }).notNull(),
-    taxonomyScore: numeric("taxonomy_score", { precision: 7, scale: 4 }).notNull(),
-    guestScore: numeric("guest_score", { precision: 7, scale: 4 }).notNull(),
-    freshnessScore: numeric("freshness_score", { precision: 7, scale: 4 }).notNull(),
+    /**
+     * NULL means NOT APPLICABLE, never 0. The matcher returns null when neither side
+     * offers a discriminative taxonomy token, and null when the opportunity does not
+     * take a guest pitch or nothing is known about whether it books guests. Writing 0
+     * for those would record "measured, and it was nothing", which is a different and
+     * false claim — and, when it was the shipped behaviour, the reason no pairing could
+     * clear the pitch floor. See `MatchComponents` in `@/lib/matcher/match`.
+     */
+    taxonomyScore: numeric("taxonomy_score", { precision: 7, scale: 4 }),
+    guestScore: numeric("guest_score", { precision: 7, scale: 4 }),
+    /**
+     * Days since the outlet's last item; null when it publishes no dates. Recency is
+     * NOT a scoring component — dormancy is a gate (`DORMANT_AFTER_DAYS`) — so this is
+     * recorded as the observation it is rather than as a 0-1 "freshness score".
+     */
+    daysSinceLastItem: numeric("days_since_last_item", { precision: 8, scale: 2 }),
     /** Plain-English "why this matches", assembled from the matched terms. */
     rationale: text("rationale").notNull(),
     matchedTerms: jsonb("matched_terms").$type<string[]>().notNull().default([]),

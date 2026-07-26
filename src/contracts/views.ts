@@ -43,8 +43,19 @@ export interface DerivedAuditScores {
   readonly postsWeak: number;
   readonly postsNoEvidence: number;
   readonly postsIncomplete: number;
-  /** 0–100 share of posts with no observed external distribution. */
-  readonly invisibilityScore: number;
+  /**
+   * 0–100 share of DETERMINATE posts for which every completed verdict-bearing probe
+   * came back empty.
+   *
+   * NULL when no post reached a determinate verdict, which is what happens when a site
+   * has no probe results at all. Null is not zero: 0 renders as "0% invisible", i.e.
+   * "nothing is invisible", which is the strongest claim available made on no evidence.
+   * The UI must render null as "—". INCOMPLETE posts are excluded from the denominator
+   * — `determinatePosts` is the denominator that was actually used.
+   */
+  readonly invisibilityScore: number | null;
+  /** Posts the score was computed over: OBSERVED + WEAK + NO_EVIDENCE_FOUND. */
+  readonly determinatePosts: number;
   /** 0–100 — how much of the intended probe matrix actually completed. */
   readonly evidenceConfidence: number;
 }
@@ -144,6 +155,14 @@ export interface DerivedPostVerdict {
   readonly publishedAt: string | null;
   readonly wordCount: number | null;
   readonly excerpt: string | null;
+  /**
+   * Byline exactly as the captured feed carried it, or null when it carried none.
+   *
+   * Load-bearing for the Approval Outbox: a pitch has to say "Why this person?",
+   * and the only person Offpage can name without inventing one is the author the
+   * source itself published. A post with no byline yields no pitch.
+   */
+  readonly author: string | null;
   readonly verdict: Verdict;
   /**
    * Verdict-bearing probes that returned at least one piece of evidence.
@@ -218,11 +237,89 @@ export interface DerivedOpportunity {
 export interface DerivedMatch {
   readonly id: string;
   readonly postUrl: string;
-  /** 0–100 composite. The guardrail engine refuses to pitch below 75. */
+  /**
+   * 0–100 composite relevance. The guardrail engine refuses to pitch below
+   * `MIN_PITCHABLE_SCORE`; scores are only comparable within one matcher version.
+   */
   readonly score: number;
   readonly rationale: string;
   readonly matchedTerms: readonly string[];
   readonly opportunity: DerivedOpportunity;
+}
+
+/**
+ * How many of a site's captured posts carry a byline.
+ *
+ * The Approval Outbox needs this before it does anything else: a pitch must show
+ * "Why this person?", the only person Offpage may name is the author the source
+ * itself published, and a feed that carries no bylines therefore yields no
+ * drafts. Cheap to compute (no matcher pass), so the Outbox can use it to pick a
+ * sensible default site instead of landing the buyer on an empty queue.
+ */
+export interface DerivedBylineCoverage {
+  readonly slug: string;
+  readonly postsTotal: number;
+  readonly postsWithByline: number;
+}
+
+/* ========================================================================== */
+/* Evidence ledger — the individual signals behind a verdict                  */
+/* ========================================================================== */
+
+/**
+ * The raw capture status of one probe run. Uppercase, mirroring the corpus, and
+ * deliberately distinct from the lowercase presentation `ProbeCellStatus`.
+ */
+export type CorpusRunStatus = "HIT" | "MISS" | "ERROR" | "BLOCKED";
+
+/**
+ * One inspectable piece of evidence, flattened out of the `post × probe` matrix.
+ *
+ * `DerivedProbeCell` carries a hit COUNT, which is enough for the heatmap but not
+ * for a report that has to name the referring domain and link to the record. This
+ * is the same evidence, one row per item, with the two disqualifiers
+ * (`selfCreated`, `synthesized`) kept as separate flags rather than filtered out —
+ * a report that silently dropped self-created signals could not explain why a post
+ * with visible hits is still not OBSERVED.
+ */
+export interface DerivedEvidenceItem {
+  readonly postUrl: string;
+  readonly postTitle: string;
+  readonly probeId: ProbeId;
+  /** A URL a human can open to check the claim. Always present. */
+  readonly sourceUrl: string;
+  readonly label: string | null;
+  readonly referringUrl: string | null;
+  /** eTLD+1 of the referrer, when one could be resolved. */
+  readonly referringDomain: string | null;
+  /** The referrer is the audited site itself — not outside pickup. */
+  readonly selfCreated: boolean;
+  /** The source claimed a match but returned no inspectable record. */
+  readonly synthesized: boolean;
+  readonly verdictBearing: boolean;
+  readonly confidenceTier: "high" | "low";
+}
+
+/**
+ * A probe that was queried once for the whole domain rather than per post.
+ *
+ * Reported separately, and never folded into a per-post receipt: a Hacker News hit
+ * on the domain says somebody linked the site, not that they linked post #37.
+ */
+export interface DerivedDomainSignal {
+  readonly probeId: ProbeId;
+  readonly target: string;
+  readonly status: CorpusRunStatus;
+  readonly queryUrl: string;
+  readonly evidenceCount: number;
+  readonly referringDomains: readonly string[];
+  /** Up to five inspectable records, so the report can link to real ones. */
+  readonly sampleUrls: readonly string[];
+}
+
+export interface DerivedEvidenceLedger {
+  readonly postEvidence: readonly DerivedEvidenceItem[];
+  readonly domainSignals: readonly DerivedDomainSignal[];
 }
 
 export interface DerivedCorpusFile {

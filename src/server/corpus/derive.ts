@@ -4,11 +4,27 @@
  * Pure functions over the values `./read.ts` produced. No I/O, no `server-only`
  * — `./seed-db.ts` runs this under `tsx`, outside the Next.js bundler.
  *
- * The verdict rules live here and nowhere else, and they are driven entirely by
- * `PROBE_SET_V1`'s `verdictBearing` / `confidenceTier` / `requiresCredential`
- * flags. No probe id is ever named in a branch: adding a probe to the contract
- * changes behaviour here without a code change, which is the whole point of the
- * frozen set.
+ * THE VERDICT RULES ARE NOT HERE. They live in `@/lib/scoring/verdict` and nowhere
+ * else. This module used to carry an independently written second copy of them,
+ * which is how the product's most important rule ends up with two answers; it now
+ * only TRANSLATES the corpus vocabulary into that policy's inputs:
+ *
+ *   - uppercase `HIT`/`MISS`/`ERROR`/`BLOCKED` + the corpus-only `NOT_RUN`
+ *     → the probe contract's lowercase statuses (see `toProbeStatus`), with
+ *       NOT_RUN expressed as the ABSENCE of an outcome
+ *   - per-site probe applicability (see `siteApplicableProbeIds`)
+ *     → `intendedProbeIds`
+ *   - `DerivedEvidence.selfCreated` / `.synthesized`
+ *     → the two flags `VerdictEvidence` reads
+ *
+ * and reads every count back off the returned `VerdictReceipt`. The only thing
+ * still assembled locally is the buyer-facing rationale text, which branches on the
+ * verdict the policy chose and therefore cannot contradict it.
+ *
+ * Everything is still driven entirely by `PROBE_SET_V1`'s `verdictBearing` /
+ * `confidenceTier` / `requiresCredential` flags. No probe id is ever named in a
+ * branch: adding a probe to the contract changes behaviour without a code change,
+ * which is the whole point of the frozen set.
  */
 
 import { getDomain } from "tldts";
@@ -32,9 +48,13 @@ import {
 } from "@/contracts/probes";
 import type {
   DerivedAudit,
+  DerivedBylineCoverage,
   DerivedCadenceBucket,
   DerivedCorpusFile,
   DerivedCorpusHealth,
+  DerivedDomainSignal,
+  DerivedEvidenceItem,
+  DerivedEvidenceLedger,
   DerivedMatch,
   DerivedOpportunity,
   DerivedPostVerdict,
@@ -49,8 +69,19 @@ import {
   rankOpportunities,
   type MatchOpportunity,
 } from "@/lib/matcher/match";
-import { triagePost, type ScorablePost } from "@/lib/scoring/score";
+import {
+  evidenceConfidence,
+  invisibilityScore,
+  tallyVerdicts,
+  triagePost,
+  type ScorablePost,
+} from "@/lib/scoring/score";
 import { detectChangepoint } from "@/lib/scoring/changepoint";
+import {
+  computeVerdict,
+  type PostProbeOutcome,
+  type VerdictReceipt,
+} from "@/lib/scoring/verdict";
 
 import {
   readCorpusCached,
@@ -148,8 +179,15 @@ export interface SiteAudit {
   readonly probesCapturedAt: string | null;
   readonly posts: readonly PostAudit[];
   readonly verdictCounts: Readonly<Record<Verdict, number>>;
-  /** 0-100 share of posts with no OBSERVED outside pickup. */
-  readonly invisibilityScore: number;
+  /**
+   * 0-100 share of DETERMINATE posts for which every completed verdict-bearing
+   * probe came back empty, from `invisibilityScore()`. NULL when no post reached a
+   * determinate verdict — the audit established nothing, and 0 would read as
+   * "nothing is invisible".
+   */
+  readonly invisibilityScore: number | null;
+  /** Posts the score was computed over: OBSERVED + WEAK + NO_EVIDENCE_FOUND. */
+  readonly determinatePosts: number;
   /** 0-100 share of the intended verdict-bearing matrix that completed. */
   readonly evidenceConfidence: number;
   /**
@@ -414,121 +452,145 @@ function buildCell(
   };
 }
 
-interface VerdictOutcome {
-  readonly verdict: Verdict;
-  readonly selfCreatedOnly: boolean;
-  readonly rationale: readonly string[];
+/**
+ * Corpus capture status → the probe-contract status the verdict policy speaks.
+ *
+ * Three mappings carry the corpus's extra vocabulary, and each is load-bearing:
+ *
+ *  - BLOCKED → `error`, NOT `unsupported`. `computeVerdict()` treats `unsupported` as
+ *    "the probe declined this subject" and drops it from the denominator entirely. A
+ *    source that refused our request is nothing like a probe that had no credential:
+ *    it was applicable, it just never answered, which is precisely INCOMPLETE.
+ *  - NOT_RUN → no outcome at all (see `toVerdictOutcomes`). A probe listed as intended
+ *    with no outcome is applicable-but-not-completed, which is the behaviour the
+ *    per-site applicability rule depends on: a post outside the probed subset keeps the
+ *    site's denominator and reads INCOMPLETE rather than shrinking its own denominator
+ *    to zero and claiming NO_EVIDENCE_FOUND.
+ *  - HIT/MISS → `hit`/`miss`, the only two statuses that establish anything.
+ */
+function toProbeStatus(status: CorpusProbeRun["status"]): "hit" | "miss" | "error" {
+  switch (status) {
+    case "HIT":
+      return "hit";
+    case "MISS":
+      return "miss";
+    default:
+      return "error";
+  }
 }
 
 /**
- * The four rules, in the only order that is self-consistent:
+ * The cells this post's verdict is computed from, in the shape `computeVerdict()` reads.
  *
- *  1. a high-confidence, third-party, verdict-bearing HIT  → OBSERVED
- *  2. any other verdict-bearing evidence (low tier, self-created, or
- *     record-less)                                        → WEAK
- *  3. no evidence and something did not complete          → INCOMPLETE
- *  4. no evidence and everything applicable completed     → NO_EVIDENCE_FOUND
- *
- * 3 precedes 4 because NO_EVIDENCE_FOUND is a claim about absence, and absence
- * is only established when every applicable probe actually finished.
+ * NOT_RUN cells are omitted rather than reported, so an applicable probe with no result
+ * lands in `incompleteProbeIds` via the intended set. Non-applicable verdict-bearing
+ * cells are dropped outright: `computeVerdict()` unions intended with reported, and this
+ * module's whole point is that applicability is decided per SITE, so a stray reported
+ * result must not quietly re-enter a denominator the site-level rule excluded it from.
  */
-function resolveVerdict(cells: readonly ProbeCell[]): VerdictOutcome {
-  const verdictCells = cells.filter(
-    (cell) => cell.verdictBearing && cell.applicable,
-  );
-
-  // Zero applicable probes must never read as NO_EVIDENCE_FOUND. An empty
-  // denominator is the absence of an audit, not the absence of a link.
-  if (verdictCells.length === 0) {
-    return {
-      verdict: "INCOMPLETE",
-      selfCreatedOnly: false,
-      rationale: [
-        "No verdict-bearing probe ran against this post, so nothing about its outside pickup was established.",
-      ],
-    };
+function toVerdictOutcomes(
+  cells: readonly ProbeCell[],
+): readonly PostProbeOutcome[] {
+  const outcomes: PostProbeOutcome[] = [];
+  for (const cell of cells) {
+    const status: CorpusCellStatus = cell.status;
+    if (status === "NOT_RUN") continue;
+    if (cell.verdictBearing && !cell.applicable) continue;
+    outcomes.push({
+      probeId: cell.probeId,
+      result: {
+        status: toProbeStatus(status),
+        // `DerivedEvidence` already carries `selfCreated` and `synthesized`, which are
+        // the only two fields the policy reads.
+        evidence: cell.evidence,
+      },
+    });
   }
+  return outcomes;
+}
 
-  const evidence = verdictCells.flatMap((cell) =>
-    cell.evidence.map((item) => ({ cell, item })),
-  );
-
-  const strong = evidence.filter(
-    ({ cell, item }) =>
-      cell.confidenceTier === "high" && !item.selfCreated && !item.synthesized,
-  );
-
-  if (strong.length > 0) {
-    const domains = [
-      ...new Set(
-        strong
-          .map(({ item }) => item.referringDomain)
-          .filter((domain): domain is string => typeof domain === "string"),
-      ),
-    ];
-    return {
-      verdict: "OBSERVED",
-      selfCreatedOnly: false,
-      rationale: [
-        `${strong.length} independent ${strong.length === 1 ? "signal" : "signals"} from ${
-          new Set(strong.map(({ cell }) => cell.descriptor.displayName)).size
-        } high-confidence ${strong.length === 1 ? "source" : "sources"}.`,
+/**
+ * Buyer-facing "why this verdict", assembled from the receipt the policy returned.
+ *
+ * PRESENTATION ONLY. It re-derives no rules: every branch is keyed off
+ * `receipt.verdict`, so this cannot disagree with the policy the way a second
+ * implementation of the rules could. It exists because the receipt's one-line `reason`
+ * is written for a log and this text is shown to a customer — it names referring
+ * domains, and it says out loud that NO_EVIDENCE_FOUND is not proof of absence.
+ */
+function describeVerdict(
+  receipt: VerdictReceipt,
+  verdictCells: readonly ProbeCell[],
+): readonly string[] {
+  switch (receipt.verdict) {
+    case "OBSERVED": {
+      const strong = verdictCells.flatMap((cell) =>
+        cell.confidenceTier === "high"
+          ? cell.evidence
+              .filter((item) => !item.selfCreated && !item.synthesized)
+              .map((item) => ({ cell, item }))
+          : [],
+      );
+      const domains = [
+        ...new Set(
+          strong
+            .map(({ item }) => item.referringDomain)
+            .filter((domain): domain is string => typeof domain === "string"),
+        ),
+      ];
+      const sources = new Set(strong.map(({ cell }) => cell.descriptor.displayName)).size;
+      return [
+        `${strong.length} independent ${strong.length === 1 ? "signal" : "signals"} from ${sources} high-confidence ${strong.length === 1 ? "source" : "sources"}.`,
         ...(domains.length > 0
           ? [`Referring domains: ${domains.slice(0, 5).join(", ")}.`]
           : []),
-      ],
-    };
-  }
-
-  if (evidence.length > 0) {
-    const selfCreatedOnly = evidence.every(({ item }) => item.selfCreated);
-    const reasons: string[] = [];
-    if (selfCreatedOnly) {
-      reasons.push(
-        "Every signal found points back at this site's own domain, so it cannot be counted as outside pickup.",
-      );
+      ];
     }
-    if (evidence.some(({ cell }) => cell.confidenceTier === "low")) {
-      reasons.push(
-        "The only sources that matched are low-confidence and cannot on their own support an OBSERVED verdict.",
-      );
+    case "WEAK": {
+      const reasons: string[] = [];
+      if (receipt.independentEvidenceCount === 0) {
+        reasons.push(
+          "Every signal found points back at this site's own domain, so it cannot be counted as outside pickup.",
+        );
+      }
+      if (
+        verdictCells.some(
+          (cell) => cell.confidenceTier === "low" && cell.evidence.length > 0,
+        )
+      ) {
+        reasons.push(
+          "The only sources that matched are low-confidence and cannot on their own support an OBSERVED verdict.",
+        );
+      }
+      if (verdictCells.some((cell) => cell.evidence.some((item) => item.synthesized))) {
+        reasons.push(
+          "A source reported a match but returned no inspectable record, so the match could not be verified.",
+        );
+      }
+      return reasons;
     }
-    if (evidence.some(({ item }) => item.synthesized)) {
-      reasons.push(
-        "A source reported a match but returned no inspectable record, so the match could not be verified.",
-      );
-    }
-    return {
-      verdict: "WEAK",
-      selfCreatedOnly,
-      rationale: reasons,
-    };
-  }
-
-  const incomplete = verdictCells.filter((cell) => !cell.completed);
-  if (incomplete.length > 0) {
-    return {
-      verdict: "INCOMPLETE",
-      selfCreatedOnly: false,
-      rationale: [
-        `${incomplete.length} verdict-bearing ${
-          incomplete.length === 1 ? "probe" : "probes"
-        } did not complete (${incomplete
+    case "NO_EVIDENCE_FOUND":
+      return [
+        `All ${receipt.verdictBearingCompleted} verdict-bearing ${
+          receipt.verdictBearingCompleted === 1 ? "probe" : "probes"
+        } completed and returned nothing. This is not proof that no link exists.`,
+      ];
+    default: {
+      if (receipt.verdictBearingApplicable === 0) {
+        return [
+          "No verdict-bearing probe ran against this post, so nothing about its outside pickup was established.",
+        ];
+      }
+      const blocked = verdictCells.filter((cell) => !cell.completed);
+      return [
+        `${blocked.length} verdict-bearing ${
+          blocked.length === 1 ? "probe" : "probes"
+        } did not complete (${blocked
           .map((cell) => `${cell.descriptor.displayName}: ${cell.status}`)
           .join(", ")}), so absence of coverage was never established.`,
-      ],
-    };
+      ];
+    }
   }
-
-  return {
-    verdict: "NO_EVIDENCE_FOUND",
-    selfCreatedOnly: false,
-    rationale: [
-      `All ${verdictCells.length} verdict-bearing ${
-        verdictCells.length === 1 ? "probe" : "probes"
-      } completed and returned nothing. This is not proof that no link exists.`,
-    ],
-  };
 }
 
 /* -------------------------------------------------------------------------- */
@@ -562,46 +624,40 @@ export function derivePostAudit(args: {
     (cell) => cell.applicable || cell.status !== "NOT_RUN",
   );
 
-  const outcome = resolveVerdict(cells);
-
   const verdictCells = cells.filter(
     (cell) => cell.verdictBearing && cell.applicable,
   );
 
-  // PROBE-level, not evidence-level. The receipt renders as
-  // "N hits / M verdict-bearing probes", so a numerator that can exceed its
-  // denominator reads as a bug. Raw volume is `evidenceCount`.
-  const hitCount = verdictCells.filter(
-    (cell) => cell.evidence.length > 0,
-  ).length;
-  const evidenceCount = verdictCells.reduce(
-    (total, cell) => total + cell.evidence.length,
-    0,
-  );
-  const verdictBearingCompleted = verdictCells.filter(
-    (cell) => cell.completed,
-  ).length;
-  const contextualCompleted = cells.filter(
-    (cell) => !cell.verdictBearing && cell.completed,
-  ).length;
+  // ONE implementation of the verdict rules, in `@/lib/scoring/verdict`. This module
+  // only translates: corpus statuses become probe-contract statuses, per-site
+  // applicability becomes the intended probe set, and everything below is read back off
+  // the receipt rather than recounted. `intendedProbeIds` is passed explicitly — the
+  // inferred fallback is the optimistic reading, and a post outside the probed subset
+  // is exactly the case it gets wrong.
+  const receipt = computeVerdict({
+    outcomes: toVerdictOutcomes(cells),
+    intendedProbeIds: [...args.applicableProbeIds],
+  });
 
   return {
     siteSlug: args.siteSlug,
     post: args.post,
-    verdict: outcome.verdict,
-    receipt: formatReceipt({
-      hits: hitCount,
-      verdictBearingCompleted,
-      contextualCompleted,
-    }),
+    verdict: receipt.verdict,
+    receipt: formatReceipt(receipt),
     cells,
-    hitCount,
-    evidenceCount,
-    verdictBearingCompleted,
-    verdictBearingApplicable: verdictCells.length,
-    contextualCompleted,
-    selfCreatedOnly: outcome.selfCreatedOnly,
-    rationale: outcome.rationale,
+    // PROBE-level, not evidence-level. The receipt renders as
+    // "N hits / M verdict-bearing probes", so a numerator that can exceed its
+    // denominator reads as a bug. Raw volume is `evidenceCount`.
+    hitCount: receipt.hits,
+    evidenceCount: receipt.evidenceCount,
+    verdictBearingCompleted: receipt.verdictBearingCompleted,
+    verdictBearingApplicable: receipt.verdictBearingApplicable,
+    contextualCompleted: receipt.contextualCompleted,
+    // "Some evidence exists and none of it is independent" — read off the receipt so it
+    // cannot disagree with the WEAK branch that produced it.
+    selfCreatedOnly:
+      receipt.evidenceCount > 0 && receipt.independentEvidenceCount === 0,
+    rationale: describeVerdict(receipt, verdictCells),
   };
 }
 
@@ -611,12 +667,6 @@ const EMPTY_VERDICT_COUNTS: Readonly<Record<Verdict, number>> = {
   NO_EVIDENCE_FOUND: 0,
   INCOMPLETE: 0,
 };
-
-/** Percentage, rounded, clamped to 0-100. Zero denominators yield 0. */
-function percent(numerator: number, denominator: number): number {
-  if (denominator <= 0) return 0;
-  return Math.max(0, Math.min(100, Math.round((numerator / denominator) * 100)));
-}
 
 export function deriveSiteAudit(
   site: LoadedSite,
@@ -646,14 +696,22 @@ export function deriveSiteAudit(
   const verdictCounts: Record<Verdict, number> = { ...EMPTY_VERDICT_COUNTS };
   for (const post of posts) verdictCounts[post.verdict] += 1;
 
-  const intended = posts.reduce(
-    (total, post) => total + post.verdictBearingApplicable,
-    0,
+  // Same convergence as the verdict rules: `@/lib/scoring/score` owns both of these
+  // formulas, and this module supplies the counts. The local copy that used to live
+  // here computed `(posts - OBSERVED) / posts`, which counted WEAK posts as invisible
+  // and — worse — put INCOMPLETE posts in the denominator, the exact inflation
+  // `score.ts` opens by forbidding. A site whose probe file never shipped reported a
+  // confident 100% invisible off zero measurements.
+  const invisibility = invisibilityScore(
+    tallyVerdicts(posts.map((post) => post.verdict)),
   );
-  const completed = posts.reduce(
-    (total, post) => total + post.verdictBearingCompleted,
-    0,
-  );
+  const confidence = evidenceConfidence({
+    perPostVerdictBearingCompleted: posts.map(
+      (post) => post.verdictBearingCompleted,
+    ),
+    // Applicability is decided per site, so every post shares one intended count.
+    intendedPerPost: posts[0]?.verdictBearingApplicable ?? 0,
+  });
 
   const warnings: string[] = [];
   if (!probeFile) {
@@ -713,11 +771,9 @@ export function deriveSiteAudit(
     probesCapturedAt: probeFile?.capturedAt ?? null,
     posts,
     verdictCounts,
-    invisibilityScore: percent(
-      posts.length - verdictCounts.OBSERVED,
-      posts.length,
-    ),
-    evidenceConfidence: percent(completed, intended),
+    invisibilityScore: invisibility.score,
+    determinatePosts: invisibility.determinate,
+    evidenceConfidence: confidence,
     domainSignals,
     probeSetVersion: PROBE_SET_VERSION,
     scoringPolicyVersion: SCORING_POLICY_VERSION,
@@ -971,6 +1027,7 @@ export async function getAuditForSite(
       postsNoEvidence: audit.verdictCounts.NO_EVIDENCE_FOUND,
       postsIncomplete: audit.verdictCounts.INCOMPLETE,
       invisibilityScore: audit.invisibilityScore,
+      determinatePosts: audit.determinatePosts,
       evidenceConfidence: audit.evidenceConfidence,
     },
     // `now` is the snapshot capture time, not wall clock, so the fallback
@@ -1066,6 +1123,9 @@ export async function getPostsWithVerdicts(
       publishedAt: post.post.publishedAt,
       wordCount: post.post.wordCount ?? null,
       excerpt: post.post.excerpt ?? null,
+      // Straight through from the captured feed. Never synthesised from the
+      // domain or the site name: the outbox uses this to name a real person.
+      author: post.post.author ?? null,
       verdict: post.verdict,
       hitCount: post.hitCount,
       evidenceCount: post.evidenceCount,
@@ -1085,6 +1145,99 @@ export async function getPostsWithVerdicts(
       cells: toDerivedCells(post, audit.probesCapturedAt),
     };
   });
+}
+
+/**
+ * Byline coverage per site, straight off the crawl.
+ *
+ * Deliberately does NOT go through `siteAudits()` or the matcher: this is a plain
+ * count over the inventory, and the Outbox calls it for every site before it
+ * decides which queue to show.
+ */
+export async function getBylineCoverage(): Promise<
+  readonly DerivedBylineCoverage[]
+> {
+  const snapshot = await readCorpusCached();
+  return snapshot.sites.map((site) => ({
+    slug: site.slug,
+    postsTotal: site.posts.length,
+    postsWithByline: site.posts.filter((post) =>
+      Boolean(post.author && post.author.trim().length > 0),
+    ).length,
+  }));
+}
+
+/* -------------------------------------------------------------------------- */
+/* Evidence ledger                                                             */
+/* -------------------------------------------------------------------------- */
+
+/** Inspectable records only. Five is enough to prove the signal is real. */
+const DOMAIN_SIGNAL_SAMPLE = 5;
+
+/**
+ * Every individual signal behind this site's verdicts, flattened.
+ *
+ * `getPostsWithVerdicts()` returns hit COUNTS, which drive the heatmap. The audit
+ * report has to go one level deeper: name the referring domain, link the record,
+ * and — crucially — show the signals that exist but were DISQUALIFIED, because
+ * "this post has three hits and is still not OBSERVED" is otherwise unexplainable.
+ * So `selfCreated` and `synthesized` items are returned with their flags rather
+ * than filtered out here.
+ *
+ * Domain-scoped runs come back separately. Folding a whole-domain Hacker News hit
+ * into a post's evidence would be the exact overstatement the receipt format
+ * exists to prevent.
+ */
+export async function getEvidenceLedgerForSite(
+  slug: string,
+): Promise<DerivedEvidenceLedger> {
+  const audits = await siteAudits();
+  const audit = audits.get(slug);
+  if (!audit) return { postEvidence: [], domainSignals: [] };
+
+  const postEvidence: DerivedEvidenceItem[] = [];
+  for (const post of audit.posts) {
+    for (const cell of post.cells) {
+      for (const item of cell.evidence) {
+        postEvidence.push({
+          postUrl: post.post.url,
+          postTitle: post.post.title,
+          probeId: cell.probeId,
+          sourceUrl: item.sourceUrl,
+          label: item.label ?? null,
+          referringUrl: item.referringUrl ?? null,
+          referringDomain: item.referringDomain ?? null,
+          selfCreated: item.selfCreated,
+          synthesized: item.synthesized,
+          verdictBearing: cell.verdictBearing,
+          confidenceTier: cell.confidenceTier,
+        });
+      }
+    }
+  }
+
+  const domainSignals: DerivedDomainSignal[] = audit.domainSignals.map(
+    (signal) => ({
+      probeId: signal.probeId,
+      target: signal.target,
+      status: signal.status,
+      queryUrl: signal.queryUrl,
+      evidenceCount: signal.evidence.length,
+      referringDomains: [
+        ...new Set(
+          signal.evidence
+            .map((item) => item.referringDomain)
+            .filter((domain): domain is string => typeof domain === "string"),
+        ),
+      ],
+      sampleUrls: signal.evidence
+        .filter((item) => !item.synthesized)
+        .slice(0, DOMAIN_SIGNAL_SAMPLE)
+        .map((item) => item.sourceUrl),
+    }),
+  );
+
+  return { postEvidence, domainSignals };
 }
 
 /* -------------------------------------------------------------------------- */
@@ -1220,10 +1373,18 @@ export async function getOpportunities(): Promise<
 
 /**
  * Relevance floor for a returned match. Below this the pairing is noise; the
- * guardrail for actually pitching is much higher (`MIN_PITCHABLE_SCORE` = 75)
- * and the UI renders that distinction itself.
+ * guardrail for actually PITCHING is higher (`MIN_PITCHABLE_SCORE`) and the UI
+ * renders that distinction itself via `meetsGuardrail`.
+ *
+ * It was 40, which was ABOVE the pitch guardrail once that was recalibrated —
+ * the screen would have hidden pairings the guardrail was willing to pitch.
+ * Re-derived from the same measured corpus distribution (2,852 eligible pairs):
+ * 25 sits at p80, so the bottom four fifths of pairings never reach the screen.
+ * Measured result: a median of 2 matches shown per post, 4 at p75, 9 at p90, and
+ * 123 of 170 posts showing at least one — enough to fill the Recovery Plan's five
+ * opportunity cards for the posts that deserve them and nothing for the rest.
  */
-const MATCH_RELEVANCE_FLOOR = 40;
+const MATCH_RELEVANCE_FLOOR = 25;
 
 /** Ranked matches kept per post. The Recovery screen shows the top 5 of these. */
 const MATCHES_PER_POST = 25;

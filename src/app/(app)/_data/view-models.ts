@@ -298,7 +298,13 @@ export function describeChangepoint(result: ChangepointResult): string {
 export interface RecoveryHeadline {
   readonly postsTotal: number;
   readonly postsUnverified: number;
-  readonly invisibilityScore: number;
+  /**
+   * `null` when no post reached a determinate verdict — there is no share to report,
+   * and 0 would read as "nothing is invisible". Render it as "—", not as a number.
+   */
+  readonly invisibilityScore: number | null;
+  /** Denominator behind `invisibilityScore`; INCOMPLETE posts are excluded from it. */
+  readonly determinatePosts: number;
   readonly evidenceConfidence: number;
   /**
    * Buyer-supplied. `null` means the buyer has not entered one, and in that case
@@ -405,6 +411,7 @@ export async function getRecoveryPlanData(
       postsTotal: audit.scores.postsTotal,
       postsUnverified,
       invisibilityScore: audit.scores.invisibilityScore,
+      determinatePosts: audit.scores.determinatePosts,
       evidenceConfidence: audit.scores.evidenceConfidence,
       costPerPostCents,
       invisibleSpendCents:

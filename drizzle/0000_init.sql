@@ -460,8 +460,17 @@ CREATE TABLE offpage.audit_scores (
   posts_weak             integer       NOT NULL,
   posts_no_evidence      integer       NOT NULL,
   posts_incomplete       integer       NOT NULL,
-  -- 0-100 share of posts with no observed external distribution.
-  invisibility_score     smallint      NOT NULL,
+  -- 0-100 share of DETERMINATE posts for which every completed verdict-bearing
+  -- probe came back empty.
+  --
+  -- NULLABLE on purpose. invisibilityScore() returns number | null and the null is
+  -- load-bearing: with no determinate post there is no share to report, and storing
+  -- 0 would render as "0% invisible" -- nothing is invisible -- which is the
+  -- strongest claim from the weakest evidence. Skipping the row instead would throw
+  -- away the verdict counts, evidence_confidence, changepoint and cadence values that
+  -- ARE known, and would make "scored, nothing determinate" indistinguishable from
+  -- "not scored yet".
+  invisibility_score     smallint,
   -- 0-100 — how much of the intended probe matrix actually completed.
   evidence_confidence    smallint      NOT NULL,
   invisible_spend_cents  integer,
@@ -659,12 +668,21 @@ CREATE TABLE offpage.matches (
   post_id                   uuid          NOT NULL,
   workspace_opportunity_id  uuid          NOT NULL,
   matcher_version           text          NOT NULL,
-  -- 0-100 composite. Below 75 the guardrail engine refuses to pitch.
+  -- 0-100 composite. Below MIN_PITCHABLE_SCORE the guardrail engine refuses to
+  -- pitch. Only comparable within one matcher_version.
   score                     smallint      NOT NULL,
+  -- Always produced: the hard gate guarantees a real lexical match.
   lexical_score             numeric(7, 4) NOT NULL,
-  taxonomy_score            numeric(7, 4) NOT NULL,
-  guest_score               numeric(7, 4) NOT NULL,
-  freshness_score           numeric(7, 4) NOT NULL,
+  -- NULLABLE, and NULL means NOT APPLICABLE rather than 0. Taxonomy is null when
+  -- neither side offers a discriminative token; guest is null for outlets that take
+  -- no guest pitch, and for podcasts with no guest evidence. Writing 0 there would
+  -- assert "we measured, and it was nothing".
+  taxonomy_score            numeric(7, 4),
+  guest_score               numeric(7, 4),
+  -- Days since the outlet's last item; NULL when it publishes no dates. Recency is
+  -- not a scoring component -- dormancy is a gate -- so this records the observation,
+  -- not a 0-1 "freshness score".
+  days_since_last_item      numeric(8, 2),
   -- Plain-English "why this matches", assembled from the matched terms.
   rationale                 text          NOT NULL,
   matched_terms             jsonb         NOT NULL DEFAULT '[]'::jsonb,

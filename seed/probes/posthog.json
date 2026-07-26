@@ -33,15 +33,15 @@
   "synthetic": false,
   "summary": {
     "hn-algolia": {
-      "HIT": 4,
-      "MISS": 22
+      "HIT": 6,
+      "MISS": 55
     },
     "wikipedia-exturlusage": {
       "MISS": 61
     },
     "wayback-cdx": {
-      "HIT": 24,
-      "MISS": 1
+      "HIT": 58,
+      "MISS": 2
     },
     "commoncrawl-referrals": {
       "HIT": 8,
@@ -1069,6 +1069,20 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/agents-closed-4063-errors",
+      "target": "https://posthog.com/blog/agents-closed-4063-errors",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fagents-closed-4063-errors&tags=story",
+      "latencyMs": 306,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/ai-observability-for-mvps",
       "target": "https://posthog.com/blog/ai-observability-for-mvps",
       "status": "MISS",
@@ -1108,6 +1122,90 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+      "target": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-customer-data-platforms-for-developers&tags=story",
+      "latencyMs": 296,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-error-tracking-tools",
+      "target": "https://posthog.com/blog/best-error-tracking-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-error-tracking-tools&tags=story",
+      "latencyMs": 277,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-feature-flag-software-for-developers",
+      "target": "https://posthog.com/blog/best-feature-flag-software-for-developers",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-feature-flag-software-for-developers&tags=story",
+      "latencyMs": 307,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+      "target": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-hipaa-compliant-ab-testing-tools&tags=story",
+      "latencyMs": 279,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+      "target": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-hipaa-compliant-analytics-tools&tags=story",
+      "latencyMs": 511,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-inapp-survey-tools",
+      "target": "https://posthog.com/blog/best-inapp-survey-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-inapp-survey-tools&tags=story",
+      "latencyMs": 304,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/best-log-monitoring-tools",
       "target": "https://posthog.com/blog/best-log-monitoring-tools",
       "status": "MISS",
@@ -1117,6 +1215,146 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-log-monitoring-tools&tags=story",
       "latencyMs": 276,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-mcp-servers-for-startups",
+      "target": "https://posthog.com/blog/best-mcp-servers-for-startups",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mcp-servers-for-startups&tags=story",
+      "latencyMs": 309,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+      "target": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mobile-app-analytics-tools&tags=story",
+      "latencyMs": 293,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+      "target": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mobile-app-session-replay-tools&tags=story",
+      "latencyMs": 275,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+      "target": "https://posthog.com/blog/best-open-source-analytics-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-analytics-tools&tags=story",
+      "latencyMs": 563,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+      "target": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-business-intelligence-tools&tags=story",
+      "latencyMs": 289,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+      "target": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-feature-flag-tools&tags=story",
+      "latencyMs": 282,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+      "target": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-llm-observability-tools&tags=story",
+      "latencyMs": 290,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+      "target": "https://posthog.com/blog/best-open-source-session-replay-tools",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-session-replay-tools&tags=story",
+      "latencyMs": 307,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+      "target": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-product-analytics-tools-for-startups&tags=story",
+      "latencyMs": 296,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-real-time-analytics-platforms",
+      "target": "https://posthog.com/blog/best-real-time-analytics-platforms",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-real-time-analytics-platforms&tags=story",
+      "latencyMs": 323,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1143,6 +1381,20 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fcustomer-facing-analytics-examples&tags=story",
       "latencyMs": 328,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/duckdb-vs-clickhouse",
+      "target": "https://posthog.com/blog/duckdb-vs-clickhouse",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fduckdb-vs-clickhouse&tags=story",
+      "latencyMs": 286,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1199,6 +1451,20 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/ga4-alternatives",
+      "target": "https://posthog.com/blog/ga4-alternatives",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fga4-alternatives&tags=story",
+      "latencyMs": 322,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/joe-os-analytics",
       "target": "https://posthog.com/blog/joe-os-analytics",
       "status": "MISS",
@@ -1225,6 +1491,20 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+      "target": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fllm-analytics-clustering-how-it-works&tags=story",
+      "latencyMs": 604,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/local-flag-evals-rust",
       "target": "https://posthog.com/blog/local-flag-evals-rust",
       "status": "MISS",
@@ -1234,6 +1514,46 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Flocal-flag-evals-rust&tags=story",
       "latencyMs": 402,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+      "target": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fmaking-claude-cowork-actually-useful&tags=story",
+      "latencyMs": 310,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/minimum-viable-product-marketing",
+      "target": "https://posthog.com/blog/minimum-viable-product-marketing",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "48190733",
+          "title": "Minimum Viable Product Marketing",
+          "url": "https://posthog.com/blog/minimum-viable-product-marketing",
+          "points": 2,
+          "num_comments": 0,
+          "author": "radnessforhire",
+          "created_at": "2026-05-19T08:32:10Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=48190733"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fminimum-viable-product-marketing&tags=story",
+      "latencyMs": 278,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1251,6 +1571,104 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-alternatives",
+      "target": "https://posthog.com/blog/posthog-alternatives",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-alternatives&tags=story",
+      "latencyMs": 265,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+      "target": "https://posthog.com/blog/posthog-vs-fullstory",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-fullstory&tags=story",
+      "latencyMs": 288,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-ga4",
+      "target": "https://posthog.com/blog/posthog-vs-ga4",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-ga4&tags=story",
+      "latencyMs": 292,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+      "target": "https://posthog.com/blog/posthog-vs-hotjar",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-hotjar&tags=story",
+      "latencyMs": 296,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+      "target": "https://posthog.com/blog/posthog-vs-logrocket",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-logrocket&tags=story",
+      "latencyMs": 266,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-matomo",
+      "target": "https://posthog.com/blog/posthog-vs-matomo",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-matomo&tags=story",
+      "latencyMs": 280,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthogs-next-chapter",
+      "target": "https://posthog.com/blog/posthogs-next-chapter",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fposthogs-next-chapter&tags=story",
+      "latencyMs": 291,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/repositioning-posthog",
       "target": "https://posthog.com/blog/repositioning-posthog",
       "status": "MISS",
@@ -1260,6 +1678,20 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Frepositioning-posthog&tags=story",
       "latencyMs": 327,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/self-driving-product",
+      "target": "https://posthog.com/blog/self-driving-product",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fself-driving-product&tags=story",
+      "latencyMs": 305,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1303,6 +1735,34 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/standup-bot-revenge",
+      "target": "https://posthog.com/blog/standup-bot-revenge",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fstandup-bot-revenge&tags=story",
+      "latencyMs": 280,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/testing-ai-agents",
+      "target": "https://posthog.com/blog/testing-ai-agents",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Ftesting-ai-agents&tags=story",
+      "latencyMs": 265,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/traces-beta",
       "target": "https://posthog.com/blog/traces-beta",
       "status": "MISS",
@@ -1337,6 +1797,20 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Ftraining-ai-models&tags=story",
       "latencyMs": 318,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+      "target": "https://posthog.com/blog/untangling-rayon-and-tokio",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Funtangling-rayon-and-tokio&tags=story",
+      "latencyMs": 272,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1405,6 +1879,43 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+      "target": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "48055479",
+          "title": "Attacking your competitors online is dumb",
+          "url": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+          "points": 4,
+          "num_comments": 0,
+          "author": "herbertl",
+          "created_at": "2026-05-07T21:40:43Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=48055479"
+        },
+        {
+          "objectID": "48561183",
+          "title": "Why attacking your competitors online is dumb",
+          "url": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+          "points": 2,
+          "num_comments": 0,
+          "author": "mmarian",
+          "created_at": "2026-06-16T20:03:48Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=48561183"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fwhy-attacking-competitors-is-dumb&tags=story",
+      "latencyMs": 310,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/why-we-rebuilt-our-data-warehouse",
       "target": "https://posthog.com/blog/why-we-rebuilt-our-data-warehouse",
       "status": "HIT",
@@ -1437,6 +1948,20 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fwhy-we-rebuilt-our-data-warehouse&tags=story",
       "latencyMs": 285,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+      "target": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fposthog.com%2Fblog%2Fyour-lifecycle-emails-are-wrong&tags=story",
+      "latencyMs": 495,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wikipedia-exturlusage",
@@ -2295,6 +2820,42 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/agents-closed-4063-errors",
+      "target": "https://posthog.com/blog/agents-closed-4063-errors",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-10T06:09:03Z",
+      "lastSeen": "2026-05-19T08:45:06Z",
+      "firstSeenRaw": "20260510060903",
+      "lastSeenRaw": "20260519084506",
+      "hits": [
+        {
+          "timestamp": "20260510060903",
+          "originalUrl": "https://posthog.com/blog/agents-closed-4063-errors",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LBRZ7OHO3Q3QCQJAFZ3DJUKHT22VJ4UU",
+          "sourceUrl": "https://web.archive.org/web/20260510060903/https://posthog.com/blog/agents-closed-4063-errors"
+        },
+        {
+          "timestamp": "20260519084506",
+          "originalUrl": "https://posthog.com/blog/agents-closed-4063-errors",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "NGV7HO7JVAN25OZUBNECTIILAKKY7GDT",
+          "sourceUrl": "https://web.archive.org/web/20260519084506/https://posthog.com/blog/agents-closed-4063-errors"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fagents-closed-4063-errors&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fagents-closed-4063-errors&output=json&limit=-1",
+      "latencyMs": 4360,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/ai-observability-for-mvps",
       "target": "https://posthog.com/blog/ai-observability-for-mvps",
       "status": "HIT",
@@ -2391,6 +2952,278 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+      "target": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-02-08T21:09:42Z",
+      "lastSeen": "2026-05-21T20:26:18Z",
+      "firstSeenRaw": "20260208210942",
+      "lastSeenRaw": "20260521202618",
+      "hits": [
+        {
+          "timestamp": "20260208210942",
+          "originalUrl": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VYW2PIZTF6QDIYXN4NHXPLVNJZJZCHNO",
+          "sourceUrl": "https://web.archive.org/web/20260208210942/https://posthog.com/blog/best-customer-data-platforms-for-developers"
+        },
+        {
+          "timestamp": "20260521202618",
+          "originalUrl": "https://posthog.com/blog/best-customer-data-platforms-for-developers",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JQCRVTL7IWRCNOW4QH2KYCQPDE5WG23T",
+          "sourceUrl": "https://web.archive.org/web/20260521202618/https://posthog.com/blog/best-customer-data-platforms-for-developers"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-customer-data-platforms-for-developers&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-customer-data-platforms-for-developers&output=json&limit=-1",
+      "latencyMs": 35856,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-error-tracking-tools",
+      "target": "https://posthog.com/blog/best-error-tracking-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2025-11-07T01:53:44Z",
+      "lastSeen": "2026-05-25T18:18:25Z",
+      "firstSeenRaw": "20251107015344",
+      "lastSeenRaw": "20260525181825",
+      "hits": [
+        {
+          "timestamp": "20251107015344",
+          "originalUrl": "https://posthog.com/blog/best-error-tracking-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "U2EYNSDZKCIWTHOMNQJ6PLQCMGDBJTPZ",
+          "sourceUrl": "https://web.archive.org/web/20251107015344/https://posthog.com/blog/best-error-tracking-tools"
+        },
+        {
+          "timestamp": "20251113031952",
+          "originalUrl": "https://posthog.com/blog/best-error-tracking-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "332K4VWPO7YSNSGM5KG74HJIUHIX3WB7",
+          "sourceUrl": "https://web.archive.org/web/20251113031952/https://posthog.com/blog/best-error-tracking-tools"
+        },
+        {
+          "timestamp": "20251118195620",
+          "originalUrl": "https://posthog.com/blog/best-error-tracking-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ADJK5H3IDOY63BVXMH3GOFGSAVY7U4M2",
+          "sourceUrl": "https://web.archive.org/web/20251118195620/https://posthog.com/blog/best-error-tracking-tools"
+        },
+        {
+          "timestamp": "20260208000509",
+          "originalUrl": "https://posthog.com/blog/best-error-tracking-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "S2I6V2HKLIG75UX46VFIZ6MXVLAHTHS3",
+          "sourceUrl": "https://web.archive.org/web/20260208000509/https://posthog.com/blog/best-error-tracking-tools"
+        },
+        {
+          "timestamp": "20260314103052",
+          "originalUrl": "https://posthog.com/blog/best-error-tracking-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FOT64ZIVNXOGA3Q6W5LSKUUCWD3KXQN4",
+          "sourceUrl": "https://web.archive.org/web/20260314103052/https://posthog.com/blog/best-error-tracking-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-error-tracking-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-error-tracking-tools&output=json&limit=-1",
+      "latencyMs": 18507,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-feature-flag-software-for-developers",
+      "target": "https://posthog.com/blog/best-feature-flag-software-for-developers",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-10T22:49:27Z",
+      "lastSeen": "2026-03-10T22:49:27Z",
+      "firstSeenRaw": "20260310224927",
+      "lastSeenRaw": "20260310224927",
+      "hits": [
+        {
+          "timestamp": "20260310224927",
+          "originalUrl": "https://posthog.com/blog/best-feature-flag-software-for-developers",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ULEU4MZJBAILY2SGXWTTRVUCSUSIZL2A",
+          "sourceUrl": "https://web.archive.org/web/20260310224927/https://posthog.com/blog/best-feature-flag-software-for-developers"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-feature-flag-software-for-developers&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-feature-flag-software-for-developers&output=json&limit=-1",
+      "latencyMs": 31580,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+      "target": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-03-25T07:59:54Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20230325075954",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20230325075954",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UOLDFSFIK3L6EIG5GEUP3BRL6FOBTLQN",
+          "sourceUrl": "https://web.archive.org/web/20230325075954/https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools"
+        },
+        {
+          "timestamp": "20231128230711",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZKBUPVPQYVK7ARPLS6F6FUFEXJHR2RFV",
+          "sourceUrl": "https://web.archive.org/web/20231128230711/https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools"
+        },
+        {
+          "timestamp": "20240507185710",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6FD3WM2UXBBW4XV65YCIMRALF23KFKUO",
+          "sourceUrl": "https://web.archive.org/web/20240507185710/https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools"
+        },
+        {
+          "timestamp": "20250118040047",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QBK3MRK3EX6HHF632UB3RWKIEBBISCIF",
+          "sourceUrl": "https://web.archive.org/web/20250118040047/https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools"
+        },
+        {
+          "timestamp": "20250715230819",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QGHMUQXJLI5DHWTWG656Q776ROO4LF7G",
+          "sourceUrl": "https://web.archive.org/web/20250715230819/https://posthog.com/blog/best-hipaa-compliant-ab-testing-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-hipaa-compliant-ab-testing-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-hipaa-compliant-ab-testing-tools&output=json&limit=-1",
+      "latencyMs": 101777,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+      "target": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-08-16T10:27:21Z",
+      "lastSeen": "2026-04-14T03:13:48Z",
+      "firstSeenRaw": "20220816102721",
+      "lastSeenRaw": "20260414031348",
+      "hits": [
+        {
+          "timestamp": "20220816102721",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CFEKYVBKS6AVW6YONMXYHQYVUIPL3CKT",
+          "sourceUrl": "https://web.archive.org/web/20220816102721/https://posthog.com/blog/best-hipaa-compliant-analytics-tools"
+        },
+        {
+          "timestamp": "20221129110756",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2YFDNTAHQD26VD3ONHYEO7KFRYZDZIVP",
+          "sourceUrl": "https://web.archive.org/web/20221129110756/https://posthog.com/blog/best-hipaa-compliant-analytics-tools"
+        },
+        {
+          "timestamp": "20230402030501",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VAAQPXKTOY4KAZPX5IEWVH2RGGG6WTZD",
+          "sourceUrl": "https://web.archive.org/web/20230402030501/https://posthog.com/blog/best-hipaa-compliant-analytics-tools"
+        },
+        {
+          "timestamp": "20230802225545",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6JW2TIXDKND5LW5WTI435SJ4HNB6AEQL",
+          "sourceUrl": "https://web.archive.org/web/20230802225545/https://posthog.com/blog/best-hipaa-compliant-analytics-tools"
+        },
+        {
+          "timestamp": "20240414113027",
+          "originalUrl": "https://posthog.com/blog/best-hipaa-compliant-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XSOPRTJ63GGWBZK7BVG55ENKHWS5FHNK",
+          "sourceUrl": "https://web.archive.org/web/20240414113027/https://posthog.com/blog/best-hipaa-compliant-analytics-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-hipaa-compliant-analytics-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-hipaa-compliant-analytics-tools&output=json&limit=-1",
+      "latencyMs": 22076,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 2,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-inapp-survey-tools",
+      "target": "https://posthog.com/blog/best-inapp-survey-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-05T10:37:48Z",
+      "lastSeen": "2026-03-05T10:37:48Z",
+      "firstSeenRaw": "20260305103748",
+      "lastSeenRaw": "20260305103748",
+      "hits": [
+        {
+          "timestamp": "20260305103748",
+          "originalUrl": "https://posthog.com/blog/best-inapp-survey-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "PDSE7Y3FOUU7GBS2PTC6CLXOLSVB44HA",
+          "sourceUrl": "https://web.archive.org/web/20260305103748/https://posthog.com/blog/best-inapp-survey-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-inapp-survey-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-inapp-survey-tools&output=json&limit=-1",
+      "latencyMs": 11058,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/best-log-monitoring-tools",
       "target": "https://posthog.com/blog/best-log-monitoring-tools",
       "status": "MISS",
@@ -2404,6 +3237,509 @@
       "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-log-monitoring-tools&output=json&limit=-1",
       "latencyMs": 29326,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-mcp-servers-for-startups",
+      "target": "https://posthog.com/blog/best-mcp-servers-for-startups",
+      "status": "MISS",
+      "httpStatus": "200",
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstSeenRaw": null,
+      "lastSeenRaw": null,
+      "hits": [],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mcp-servers-for-startups&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mcp-servers-for-startups&output=json&limit=-1",
+      "latencyMs": 13815,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+      "target": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2024-10-05T04:33:59Z",
+      "lastSeen": "2026-05-20T22:16:38Z",
+      "firstSeenRaw": "20241005043359",
+      "lastSeenRaw": "20260520221638",
+      "hits": [
+        {
+          "timestamp": "20241005043359",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5EIDAYEXV2V4ZRH6F6PWBBW2ATUM2F3P",
+          "sourceUrl": "https://web.archive.org/web/20241005043359/https://posthog.com/blog/best-mobile-app-analytics-tools"
+        },
+        {
+          "timestamp": "20250119072226",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QPP2MMMWF7EYYB5UIUWJAEHAM6A5VV5L",
+          "sourceUrl": "https://web.archive.org/web/20250119072226/https://posthog.com/blog/best-mobile-app-analytics-tools"
+        },
+        {
+          "timestamp": "20250120111806",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KCHT3P5Q6MM65O6E5ZXJUVMO627CU477",
+          "sourceUrl": "https://web.archive.org/web/20250120111806/https://posthog.com/blog/best-mobile-app-analytics-tools"
+        },
+        {
+          "timestamp": "20250219222155",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4YU7L2VNR6D2MK5QW54PBG3AO3MWJ63A",
+          "sourceUrl": "https://web.archive.org/web/20250219222155/https://posthog.com/blog/best-mobile-app-analytics-tools"
+        },
+        {
+          "timestamp": "20250516052532",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TYYV3KFYOOX5OJA6WTA6AWHDQYM3SVFE",
+          "sourceUrl": "https://web.archive.org/web/20250516052532/https://posthog.com/blog/best-mobile-app-analytics-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mobile-app-analytics-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mobile-app-analytics-tools&output=json&limit=-1",
+      "latencyMs": 46770,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+      "target": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2024-11-18T05:27:12Z",
+      "lastSeen": "2026-05-11T22:42:47Z",
+      "firstSeenRaw": "20241118052712",
+      "lastSeenRaw": "20260511224247",
+      "hits": [
+        {
+          "timestamp": "20241118052712",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZBLXX6VF23WPN7JKP6ETNOSF7FPO2E4X",
+          "sourceUrl": "https://web.archive.org/web/20241118052712/https://posthog.com/blog/best-mobile-app-session-replay-tools"
+        },
+        {
+          "timestamp": "20250119063405",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5BA3OTJ4XBMSQXRSFJZQJVV7DHVHLXZF",
+          "sourceUrl": "https://web.archive.org/web/20250119063405/https://posthog.com/blog/best-mobile-app-session-replay-tools"
+        },
+        {
+          "timestamp": "20250617075501",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "DYIQ5CLCGN65RKJC267NFMAZACQU7F26",
+          "sourceUrl": "https://web.archive.org/web/20250617075501/https://posthog.com/blog/best-mobile-app-session-replay-tools"
+        },
+        {
+          "timestamp": "20250722180202",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "RELPSKZQQ74ZUS7LE5OGQQ5YWURN2ZP3",
+          "sourceUrl": "https://web.archive.org/web/20250722180202/https://posthog.com/blog/best-mobile-app-session-replay-tools"
+        },
+        {
+          "timestamp": "20251013044636",
+          "originalUrl": "https://posthog.com/blog/best-mobile-app-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SNWM54OKVY3RJMQSHDDGTFVVDN5NZMDL",
+          "sourceUrl": "https://web.archive.org/web/20251013044636/https://posthog.com/blog/best-mobile-app-session-replay-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mobile-app-session-replay-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-mobile-app-session-replay-tools&output=json&limit=-1",
+      "latencyMs": 61501,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+      "target": "https://posthog.com/blog/best-open-source-analytics-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-11-06T09:23:38Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20211106092338",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20211106092338",
+          "originalUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "EMIYKK4DOEMDTVDH5XJNSUUVIFSK7S2B",
+          "sourceUrl": "https://web.archive.org/web/20211106092338/https://posthog.com/blog/best-open-source-analytics-tools"
+        },
+        {
+          "timestamp": "20211205015745",
+          "originalUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "3TFVZKZ4XNREWTRKRQQQTK65U72HMI7Y",
+          "sourceUrl": "https://web.archive.org/web/20211205015745/https://posthog.com/blog/best-open-source-analytics-tools"
+        },
+        {
+          "timestamp": "20220223131854",
+          "originalUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VAPVVNDLNWD2WTGABN5LBS4LU4SCL35M",
+          "sourceUrl": "https://web.archive.org/web/20220223131854/https://posthog.com/blog/best-open-source-analytics-tools"
+        },
+        {
+          "timestamp": "20220627122245",
+          "originalUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZSIB5GW7OJ4Z6RJCRYWYR2YLGZWAVEV4",
+          "sourceUrl": "https://web.archive.org/web/20220627122245/https://posthog.com/blog/best-open-source-analytics-tools"
+        },
+        {
+          "timestamp": "20220704121515",
+          "originalUrl": "https://posthog.com/blog/best-open-source-analytics-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "W2W23P33ENRS37K7WMQ2MKQNP52OYLQD",
+          "sourceUrl": "https://web.archive.org/web/20220704121515/https://posthog.com/blog/best-open-source-analytics-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-analytics-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-analytics-tools&output=json&limit=-1",
+      "latencyMs": 67282,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+      "target": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2025-09-20T05:13:42Z",
+      "lastSeen": "2026-07-12T20:09:03Z",
+      "firstSeenRaw": "20250920051342",
+      "lastSeenRaw": "20260712200903",
+      "hits": [
+        {
+          "timestamp": "20250920051342",
+          "originalUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ED3URS737IMZLWRUCC22TXXWSX6B5U44",
+          "sourceUrl": "https://web.archive.org/web/20250920051342/https://posthog.com/blog/best-open-source-business-intelligence-tools"
+        },
+        {
+          "timestamp": "20251015014012",
+          "originalUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "V7U2OVVO4MUIT7Z64LS7HBTLHPCPHTGI",
+          "sourceUrl": "https://web.archive.org/web/20251015014012/https://posthog.com/blog/best-open-source-business-intelligence-tools"
+        },
+        {
+          "timestamp": "20251121150615",
+          "originalUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HFCJYIXCF6EKZYCTZY5YC55FFAPXWA2O",
+          "sourceUrl": "https://web.archive.org/web/20251121150615/https://posthog.com/blog/best-open-source-business-intelligence-tools"
+        },
+        {
+          "timestamp": "20260308131430",
+          "originalUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FPYRJ55WDVSFU7CKLJ7257DZWCDLXV75",
+          "sourceUrl": "https://web.archive.org/web/20260308131430/https://posthog.com/blog/best-open-source-business-intelligence-tools"
+        },
+        {
+          "timestamp": "20260408191924",
+          "originalUrl": "https://posthog.com/blog/best-open-source-business-intelligence-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IWKX4PRMF52M64OWUW7BFEBK5ERD47KZ",
+          "sourceUrl": "https://web.archive.org/web/20260408191924/https://posthog.com/blog/best-open-source-business-intelligence-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-business-intelligence-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-business-intelligence-tools&output=json&limit=-1",
+      "latencyMs": 46526,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+      "target": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-08-13T23:48:41Z",
+      "lastSeen": "2026-04-30T23:14:52Z",
+      "firstSeenRaw": "20220813234841",
+      "lastSeenRaw": "20260430231452",
+      "hits": [
+        {
+          "timestamp": "20220813234841",
+          "originalUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GUY5FKAQDXEHZPBMGXZYTKCEY7NSZJNW",
+          "sourceUrl": "https://web.archive.org/web/20220813234841/https://posthog.com/blog/best-open-source-feature-flag-tools"
+        },
+        {
+          "timestamp": "20221115125707",
+          "originalUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UOHW3SHG3SXTSFUOLVRBJHJYGZA2ULW4",
+          "sourceUrl": "https://web.archive.org/web/20221115125707/https://posthog.com/blog/best-open-source-feature-flag-tools"
+        },
+        {
+          "timestamp": "20230326143406",
+          "originalUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "S26DFCZBRBKGIFFATKXHVO6QXTQUNKC2",
+          "sourceUrl": "https://web.archive.org/web/20230326143406/https://posthog.com/blog/best-open-source-feature-flag-tools"
+        },
+        {
+          "timestamp": "20230618134444",
+          "originalUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "NGPSI7F5FSX75VPOK3ZQKVP7MMFL7WNZ",
+          "sourceUrl": "https://web.archive.org/web/20230618134444/https://posthog.com/blog/best-open-source-feature-flag-tools"
+        },
+        {
+          "timestamp": "20230913184218",
+          "originalUrl": "https://posthog.com/blog/best-open-source-feature-flag-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VJNUAYFPGWKJF2TM62FNRPYLA4UKXHDC",
+          "sourceUrl": "https://web.archive.org/web/20230913184218/https://posthog.com/blog/best-open-source-feature-flag-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-feature-flag-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-feature-flag-tools&output=json&limit=-1",
+      "latencyMs": 73561,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+      "target": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2025-04-18T13:14:17Z",
+      "lastSeen": "2026-06-02T00:00:06Z",
+      "firstSeenRaw": "20250418131417",
+      "lastSeenRaw": "20260602000006",
+      "hits": [
+        {
+          "timestamp": "20250418131417",
+          "originalUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VGFJJUGUHMLV6RILAAN3FMYOJJT6TDLL",
+          "sourceUrl": "https://web.archive.org/web/20250418131417/https://posthog.com/blog/best-open-source-llm-observability-tools"
+        },
+        {
+          "timestamp": "20250420114739",
+          "originalUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VGFJJUGUHMLV6RILAAN3FMYOJJT6TDLL",
+          "sourceUrl": "https://web.archive.org/web/20250420114739/https://posthog.com/blog/best-open-source-llm-observability-tools"
+        },
+        {
+          "timestamp": "20250528213634",
+          "originalUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "YH7LL4JTTGJW72CDBZAGKICNBUMORQMJ",
+          "sourceUrl": "https://web.archive.org/web/20250528213634/https://posthog.com/blog/best-open-source-llm-observability-tools"
+        },
+        {
+          "timestamp": "20250714153739",
+          "originalUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VJR73H6G6KAU4XP6H4ZUKC6Q5LQT7WM2",
+          "sourceUrl": "https://web.archive.org/web/20250714153739/https://posthog.com/blog/best-open-source-llm-observability-tools"
+        },
+        {
+          "timestamp": "20250723004041",
+          "originalUrl": "https://posthog.com/blog/best-open-source-llm-observability-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6PN2YR7DDDLLCXBI4JSRFV75FQHSVK44",
+          "sourceUrl": "https://web.archive.org/web/20250723004041/https://posthog.com/blog/best-open-source-llm-observability-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-llm-observability-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-llm-observability-tools&output=json&limit=-1",
+      "latencyMs": 29573,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+      "target": "https://posthog.com/blog/best-open-source-session-replay-tools",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-06-28T17:10:20Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20220628171020",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20220628171020",
+          "originalUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KC426E6NWHOJ5VIQK4QBIOP5QCYLFJQS",
+          "sourceUrl": "https://web.archive.org/web/20220628171020/https://posthog.com/blog/best-open-source-session-replay-tools"
+        },
+        {
+          "timestamp": "20220816095655",
+          "originalUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UN6JBIOU3N4IWLL3OPKSELUFQRZX6ANO",
+          "sourceUrl": "https://web.archive.org/web/20220816095655/https://posthog.com/blog/best-open-source-session-replay-tools"
+        },
+        {
+          "timestamp": "20221129110038",
+          "originalUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OLC2ZU2Z2FOFR6HUHJA3OMO3M6KI7FT6",
+          "sourceUrl": "https://web.archive.org/web/20221129110038/https://posthog.com/blog/best-open-source-session-replay-tools"
+        },
+        {
+          "timestamp": "20230402023148",
+          "originalUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "J5HFXN3DCDTHWJBSMV36G7POZVD6MOWM",
+          "sourceUrl": "https://web.archive.org/web/20230402023148/https://posthog.com/blog/best-open-source-session-replay-tools"
+        },
+        {
+          "timestamp": "20230508091554",
+          "originalUrl": "https://posthog.com/blog/best-open-source-session-replay-tools",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "764YVA243ZFB3MAMXE4LFNOTWXG6S7QP",
+          "sourceUrl": "https://web.archive.org/web/20230508091554/https://posthog.com/blog/best-open-source-session-replay-tools"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-session-replay-tools&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-open-source-session-replay-tools&output=json&limit=-1",
+      "latencyMs": 66751,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+      "target": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-22T15:31:31Z",
+      "lastSeen": "2026-04-30T23:14:52Z",
+      "firstSeenRaw": "20260422153131",
+      "lastSeenRaw": "20260430231452",
+      "hits": [
+        {
+          "timestamp": "20260422153131",
+          "originalUrl": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "3BWQZFTKS6726IGGRUJ4VO54BBJDQEG7",
+          "sourceUrl": "https://web.archive.org/web/20260422153131/https://posthog.com/blog/best-product-analytics-tools-for-startups"
+        },
+        {
+          "timestamp": "20260430231452",
+          "originalUrl": "https://posthog.com/blog/best-product-analytics-tools-for-startups",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SVSPLS3K337LIDC3RSFQQKXDVBBL3FRP",
+          "sourceUrl": "https://web.archive.org/web/20260430231452/https://posthog.com/blog/best-product-analytics-tools-for-startups"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-product-analytics-tools-for-startups&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-product-analytics-tools-for-startups&output=json&limit=-1",
+      "latencyMs": 72693,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/best-real-time-analytics-platforms",
+      "target": "https://posthog.com/blog/best-real-time-analytics-platforms",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-11T23:28:56Z",
+      "lastSeen": "2026-05-11T23:28:56Z",
+      "firstSeenRaw": "20260511232856",
+      "lastSeenRaw": "20260511232856",
+      "hits": [
+        {
+          "timestamp": "20260511232856",
+          "originalUrl": "https://posthog.com/blog/best-real-time-analytics-platforms",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "RQZBD7VJAXGZU663MKZUIFYDX7ZITC3A",
+          "sourceUrl": "https://web.archive.org/web/20260511232856/https://posthog.com/blog/best-real-time-analytics-platforms"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-real-time-analytics-platforms&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fbest-real-time-analytics-platforms&output=json&limit=-1",
+      "latencyMs": 35201,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -2468,6 +3804,50 @@
       "ranAt": "2026-07-26T06:17:00Z",
       "repairedAt": "2026-07-26T06:17:00Z",
       "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/duckdb-vs-clickhouse",
+      "target": "https://posthog.com/blog/duckdb-vs-clickhouse",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-10T04:40:35Z",
+      "lastSeen": "2026-07-03T10:11:24Z",
+      "firstSeenRaw": "20260510044035",
+      "lastSeenRaw": "20260703101124",
+      "hits": [
+        {
+          "timestamp": "20260510044035",
+          "originalUrl": "https://posthog.com/blog/duckdb-vs-clickhouse",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ALR36WKQCYE4R3SSE46JAG25J5JI7LM3",
+          "sourceUrl": "https://web.archive.org/web/20260510044035/https://posthog.com/blog/duckdb-vs-clickhouse"
+        },
+        {
+          "timestamp": "20260511224247",
+          "originalUrl": "https://posthog.com/blog/duckdb-vs-clickhouse",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TOKRQGYRXEXPB25HX66DSFBDTRBH3ZS7",
+          "sourceUrl": "https://web.archive.org/web/20260511224247/https://posthog.com/blog/duckdb-vs-clickhouse"
+        },
+        {
+          "timestamp": "20260703101124",
+          "originalUrl": "https://posthog.com/blog/duckdb-vs-clickhouse",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "J3XYLAHUEDXJMFSDNGC3JSPT3YLBZ5MQ",
+          "sourceUrl": "https://web.archive.org/web/20260703101124/https://posthog.com/blog/duckdb-vs-clickhouse"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fduckdb-vs-clickhouse&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fduckdb-vs-clickhouse&output=json&limit=-1",
+      "latencyMs": 12407,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -2628,6 +4008,66 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/ga4-alternatives",
+      "target": "https://posthog.com/blog/ga4-alternatives",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-10-27T21:25:56Z",
+      "lastSeen": "2026-02-07T08:28:47Z",
+      "firstSeenRaw": "20221027212556",
+      "lastSeenRaw": "20260207082847",
+      "hits": [
+        {
+          "timestamp": "20221027212556",
+          "originalUrl": "https://posthog.com/blog/ga4-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "7NMKUZ3DX5G3RYTPU32T5OCG63BAMSBG",
+          "sourceUrl": "https://web.archive.org/web/20221027212556/https://posthog.com/blog/ga4-alternatives"
+        },
+        {
+          "timestamp": "20230325083911",
+          "originalUrl": "https://posthog.com/blog/ga4-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "G2LN5TUMY4VG3WE6DJA73CH5TPHN3VFO",
+          "sourceUrl": "https://web.archive.org/web/20230325083911/https://posthog.com/blog/ga4-alternatives"
+        },
+        {
+          "timestamp": "20231128235259",
+          "originalUrl": "https://posthog.com/blog/ga4-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "I4VF5VV3CVC6G772J7KPGYCOORJP2ASW",
+          "sourceUrl": "https://web.archive.org/web/20231128235259/https://posthog.com/blog/ga4-alternatives"
+        },
+        {
+          "timestamp": "20240419131247",
+          "originalUrl": "https://posthog.com/blog/ga4-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4YGIV2ZXQJ2LHIFSRPBBVYDXK3VQ7W2O",
+          "sourceUrl": "https://web.archive.org/web/20240419131247/https://posthog.com/blog/ga4-alternatives"
+        },
+        {
+          "timestamp": "20240803233940",
+          "originalUrl": "https://posthog.com/blog/ga4-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "X2HYB5JECZN7JYPY6ZNIBQVRFQUHW62C",
+          "sourceUrl": "https://web.archive.org/web/20240803233940/https://posthog.com/blog/ga4-alternatives"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fga4-alternatives&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fga4-alternatives&output=json&limit=-1",
+      "latencyMs": 23320,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/joe-os-analytics",
       "target": "https://posthog.com/blog/joe-os-analytics",
       "status": "HIT",
@@ -2724,6 +4164,50 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+      "target": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-13T11:48:37Z",
+      "lastSeen": "2026-04-30T23:14:52Z",
+      "firstSeenRaw": "20260313114837",
+      "lastSeenRaw": "20260430231452",
+      "hits": [
+        {
+          "timestamp": "20260313114837",
+          "originalUrl": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MF4F5VEKFM7FIMNLH6EE2AFJBKS4NS4A",
+          "sourceUrl": "https://web.archive.org/web/20260313114837/https://posthog.com/blog/llm-analytics-clustering-how-it-works"
+        },
+        {
+          "timestamp": "20260416040721",
+          "originalUrl": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5WBBNMWYW5N4EE3RHEOSZ7WMRQWYL6HT",
+          "sourceUrl": "https://web.archive.org/web/20260416040721/https://posthog.com/blog/llm-analytics-clustering-how-it-works"
+        },
+        {
+          "timestamp": "20260430231452",
+          "originalUrl": "https://posthog.com/blog/llm-analytics-clustering-how-it-works",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TVLO7PNDZNO66EUBRD2DIYDPCEPV4YGJ",
+          "sourceUrl": "https://web.archive.org/web/20260430231452/https://posthog.com/blog/llm-analytics-clustering-how-it-works"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fllm-analytics-clustering-how-it-works&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fllm-analytics-clustering-how-it-works&output=json&limit=-1",
+      "latencyMs": 56935,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/local-flag-evals-rust",
       "target": "https://posthog.com/blog/local-flag-evals-rust",
       "status": "HIT",
@@ -2754,6 +4238,102 @@
       "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Flocal-flag-evals-rust&output=json&limit=-1",
       "latencyMs": 36914,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+      "target": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-26T10:32:23Z",
+      "lastSeen": "2026-06-07T16:26:55Z",
+      "firstSeenRaw": "20260426103223",
+      "lastSeenRaw": "20260607162655",
+      "hits": [
+        {
+          "timestamp": "20260426103223",
+          "originalUrl": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WDK7QEQ7CNGFD6JESOKYD5F24QNXNEQQ",
+          "sourceUrl": "https://web.archive.org/web/20260426103223/https://posthog.com/blog/making-claude-cowork-actually-useful"
+        },
+        {
+          "timestamp": "20260510051401",
+          "originalUrl": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "H7XQXHGMNLXYWPOQIOGUVQZLM63ZINOV",
+          "sourceUrl": "https://web.archive.org/web/20260510051401/https://posthog.com/blog/making-claude-cowork-actually-useful"
+        },
+        {
+          "timestamp": "20260527171242",
+          "originalUrl": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZWT2HW57BRZNC4ZD27OVXFYCVQS7JDFU",
+          "sourceUrl": "https://web.archive.org/web/20260527171242/https://posthog.com/blog/making-claude-cowork-actually-useful"
+        },
+        {
+          "timestamp": "20260607162655",
+          "originalUrl": "https://posthog.com/blog/making-claude-cowork-actually-useful",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CDT3WQOZF2RYYK272ZHAF2KJ7BJJTFV7",
+          "sourceUrl": "https://web.archive.org/web/20260607162655/https://posthog.com/blog/making-claude-cowork-actually-useful"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fmaking-claude-cowork-actually-useful&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fmaking-claude-cowork-actually-useful&output=json&limit=-1",
+      "latencyMs": 25342,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 2,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/minimum-viable-product-marketing",
+      "target": "https://posthog.com/blog/minimum-viable-product-marketing",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-19T08:44:54Z",
+      "lastSeen": "2026-06-06T13:09:00Z",
+      "firstSeenRaw": "20260519084454",
+      "lastSeenRaw": "20260606130900",
+      "hits": [
+        {
+          "timestamp": "20260519084454",
+          "originalUrl": "https://posthog.com/blog/minimum-viable-product-marketing",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ASMXW6OZHOZ5RN4JKEULJDWZ5M4UH7XM",
+          "sourceUrl": "https://web.archive.org/web/20260519084454/https://posthog.com/blog/minimum-viable-product-marketing"
+        },
+        {
+          "timestamp": "20260527171242",
+          "originalUrl": "https://posthog.com/blog/minimum-viable-product-marketing",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "G3IYDDUZGMAL7GMB4JK66M2IDELHTSMW",
+          "sourceUrl": "https://web.archive.org/web/20260527171242/https://posthog.com/blog/minimum-viable-product-marketing"
+        },
+        {
+          "timestamp": "20260606130900",
+          "originalUrl": "https://posthog.com/blog/minimum-viable-product-marketing",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JROJ65GYUMUJ2EBRXWFGLVI677XCKBYO",
+          "sourceUrl": "https://web.archive.org/web/20260606130900/https://posthog.com/blog/minimum-viable-product-marketing"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fminimum-viable-product-marketing&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fminimum-viable-product-marketing&output=json&limit=-1",
+      "latencyMs": 7672,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -2794,6 +4374,410 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-alternatives",
+      "target": "https://posthog.com/blog/posthog-alternatives",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-08-02T19:32:34Z",
+      "lastSeen": "2026-01-22T04:02:36Z",
+      "firstSeenRaw": "20230802193234",
+      "lastSeenRaw": "20260122040236",
+      "hits": [
+        {
+          "timestamp": "20230802193234",
+          "originalUrl": "https://posthog.com/blog/posthog-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GS6ZI5ZEDTDPIXUBKNPXHA6F3E7NHB2L",
+          "sourceUrl": "https://web.archive.org/web/20230802193234/https://posthog.com/blog/posthog-alternatives"
+        },
+        {
+          "timestamp": "20230930005531",
+          "originalUrl": "https://posthog.com/blog/posthog-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5LA7SFFIFWU4D6PGC6TN4ZJID7N2JJ5J",
+          "sourceUrl": "https://web.archive.org/web/20230930005531/https://posthog.com/blog/posthog-alternatives"
+        },
+        {
+          "timestamp": "20231004230151",
+          "originalUrl": "https://posthog.com/blog/posthog-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4DDOYJS7KDU4CRLTIGY2DQENW2XXD2HI",
+          "sourceUrl": "https://web.archive.org/web/20231004230151/https://posthog.com/blog/posthog-alternatives"
+        },
+        {
+          "timestamp": "20231226233030",
+          "originalUrl": "https://posthog.com/blog/posthog-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "J7YLJED2MHJVME6ABIRIHCTOAIM2CIXM",
+          "sourceUrl": "https://web.archive.org/web/20231226233030/https://posthog.com/blog/posthog-alternatives"
+        },
+        {
+          "timestamp": "20240301071912",
+          "originalUrl": "https://posthog.com/blog/posthog-alternatives",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "BVJXIRZAARGM6D43UJJC6BQV5T34W7MZ",
+          "sourceUrl": "https://web.archive.org/web/20240301071912/https://posthog.com/blog/posthog-alternatives"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-alternatives&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-alternatives&output=json&limit=-1",
+      "latencyMs": 32046,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+      "target": "https://posthog.com/blog/posthog-vs-fullstory",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-08-02T21:30:42Z",
+      "lastSeen": "2026-07-16T21:09:21Z",
+      "firstSeenRaw": "20230802213042",
+      "lastSeenRaw": "20260716210921",
+      "hits": [
+        {
+          "timestamp": "20230802213042",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "Y3UDJIYJCLZZ53P5O6PFZ7XFV3VNNTZR",
+          "sourceUrl": "https://web.archive.org/web/20230802213042/https://posthog.com/blog/posthog-vs-fullstory"
+        },
+        {
+          "timestamp": "20231004230034",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "37V5EKJ6N6F6RUSAPGOBAYMHR2QGXFAX",
+          "sourceUrl": "https://web.archive.org/web/20231004230034/https://posthog.com/blog/posthog-vs-fullstory"
+        },
+        {
+          "timestamp": "20240302031138",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5LTMFGAV2ZNEHWQORCFYH5Y7MQFICZQV",
+          "sourceUrl": "https://web.archive.org/web/20240302031138/https://posthog.com/blog/posthog-vs-fullstory"
+        },
+        {
+          "timestamp": "20241001163354",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WYDPN4MPBKISNI5CARKD6AOA56RYMZTV",
+          "sourceUrl": "https://web.archive.org/web/20241001163354/https://posthog.com/blog/posthog-vs-fullstory"
+        },
+        {
+          "timestamp": "20241203142905",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-fullstory",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LMIB4C6RMTWHC5CI7WFOAZR5MIGNQBKT",
+          "sourceUrl": "https://web.archive.org/web/20241203142905/https://posthog.com/blog/posthog-vs-fullstory"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-fullstory&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-fullstory&output=json&limit=-1",
+      "latencyMs": 34623,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-ga4",
+      "target": "https://posthog.com/blog/posthog-vs-ga4",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-11-27T16:06:44Z",
+      "lastSeen": "2026-03-11T11:28:46Z",
+      "firstSeenRaw": "20231127160644",
+      "lastSeenRaw": "20260311112846",
+      "hits": [
+        {
+          "timestamp": "20231127160644",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-ga4",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "T5MGZYWYDNCGVDJL5C2ZGOAKIJZUOCQT",
+          "sourceUrl": "https://web.archive.org/web/20231127160644/https://posthog.com/blog/posthog-vs-ga4"
+        },
+        {
+          "timestamp": "20240414120130",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-ga4",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "YMGJKOE7TQTKXWGFOFB7RHS4XCCCL5U5",
+          "sourceUrl": "https://web.archive.org/web/20240414120130/https://posthog.com/blog/posthog-vs-ga4"
+        },
+        {
+          "timestamp": "20240506052221",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-ga4",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FXRWZ2ED3XOMZ46DKTYS65LNI6C5RFDJ",
+          "sourceUrl": "https://web.archive.org/web/20240506052221/https://posthog.com/blog/posthog-vs-ga4"
+        },
+        {
+          "timestamp": "20240803013446",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-ga4",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SLM2Q5MOCKKHK4YMD2EPKTGT6KECS3MQ",
+          "sourceUrl": "https://web.archive.org/web/20240803013446/https://posthog.com/blog/posthog-vs-ga4"
+        },
+        {
+          "timestamp": "20240917142437",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-ga4",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6L4SM2JF6LS5BGXG4SSCSHQ6A7EJRCIK",
+          "sourceUrl": "https://web.archive.org/web/20240917142437/https://posthog.com/blog/posthog-vs-ga4"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-ga4&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-ga4&output=json&limit=-1",
+      "latencyMs": 69990,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+      "target": "https://posthog.com/blog/posthog-vs-hotjar",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-08-02T20:40:12Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20230802204012",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20230802204012",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "RGEH6CSLAAHUWHUNUUNIG4NAFYS7MP5V",
+          "sourceUrl": "https://web.archive.org/web/20230802204012/https://posthog.com/blog/posthog-vs-hotjar"
+        },
+        {
+          "timestamp": "20230930005512",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MS3UABWTDFX5G5N7JHZLSFIJJHBMJEJE",
+          "sourceUrl": "https://web.archive.org/web/20230930005512/https://posthog.com/blog/posthog-vs-hotjar"
+        },
+        {
+          "timestamp": "20231004235157",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "76P2B3VKFVK6XWOFKISM7V4RXOVUVVW4",
+          "sourceUrl": "https://web.archive.org/web/20231004235157/https://posthog.com/blog/posthog-vs-hotjar"
+        },
+        {
+          "timestamp": "20240419125521",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "YZ4L3KQRZ7GOV7PGJMS6AYNG62LJH2RI",
+          "sourceUrl": "https://web.archive.org/web/20240419125521/https://posthog.com/blog/posthog-vs-hotjar"
+        },
+        {
+          "timestamp": "20240803011342",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-hotjar",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ESF7MKA7GYUJCX5H52UYJUL4CXBHV3RX",
+          "sourceUrl": "https://web.archive.org/web/20240803011342/https://posthog.com/blog/posthog-vs-hotjar"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-hotjar&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-hotjar&output=json&limit=-1",
+      "latencyMs": 111556,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+      "target": "https://posthog.com/blog/posthog-vs-logrocket",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-03-25T07:47:05Z",
+      "lastSeen": "2026-03-13T14:02:14Z",
+      "firstSeenRaw": "20230325074705",
+      "lastSeenRaw": "20260313140214",
+      "hits": [
+        {
+          "timestamp": "20230325074705",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5MJXTOXK35R3F75TR32Z2EC4N6QAAY5X",
+          "sourceUrl": "https://web.archive.org/web/20230325074705/https://posthog.com/blog/posthog-vs-logrocket"
+        },
+        {
+          "timestamp": "20230803000113",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "I4DNZ54IKG6QOXU4XR4T4MCQZHPZ67HD",
+          "sourceUrl": "https://web.archive.org/web/20230803000113/https://posthog.com/blog/posthog-vs-logrocket"
+        },
+        {
+          "timestamp": "20230927114644",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GDMW3KRUAPJECKBWAN7MH5CZGZNOF3WZ",
+          "sourceUrl": "https://web.archive.org/web/20230927114644/https://posthog.com/blog/posthog-vs-logrocket"
+        },
+        {
+          "timestamp": "20240419120932",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UCYD6PZOYW5KUTAJGG3G4CUFITS4ROK6",
+          "sourceUrl": "https://web.archive.org/web/20240419120932/https://posthog.com/blog/posthog-vs-logrocket"
+        },
+        {
+          "timestamp": "20240828063518",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-logrocket",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AAW66L3BGM4BFTXFA5NQLB555AQSVZNK",
+          "sourceUrl": "https://web.archive.org/web/20240828063518/https://posthog.com/blog/posthog-vs-logrocket"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-logrocket&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-logrocket&output=json&limit=-1",
+      "latencyMs": 22161,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 2,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthog-vs-matomo",
+      "target": "https://posthog.com/blog/posthog-vs-matomo",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-07-23T12:54:46Z",
+      "lastSeen": "2026-05-17T09:52:49Z",
+      "firstSeenRaw": "20220723125446",
+      "lastSeenRaw": "20260517095249",
+      "hits": [
+        {
+          "timestamp": "20220723125446",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-matomo",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6TXX7YTZ4VFSSSUXUF57SC5ELAAEYNLP",
+          "sourceUrl": "https://web.archive.org/web/20220723125446/https://posthog.com/blog/posthog-vs-matomo"
+        },
+        {
+          "timestamp": "20220816111107",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-matomo",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "DBOOM4IBBMR33WZBRUG6SQ5VIAVZZSEU",
+          "sourceUrl": "https://web.archive.org/web/20220816111107/https://posthog.com/blog/posthog-vs-matomo"
+        },
+        {
+          "timestamp": "20220823152105",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-matomo",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "BAIL23I2J2X7LJI3WSFVJG322YQLTVYK",
+          "sourceUrl": "https://web.archive.org/web/20220823152105/https://posthog.com/blog/posthog-vs-matomo"
+        },
+        {
+          "timestamp": "20221203141058",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-matomo",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "757LGF2E254ZF5ALDWDWGMVKZ3EODGNO",
+          "sourceUrl": "https://web.archive.org/web/20221203141058/https://posthog.com/blog/posthog-vs-matomo"
+        },
+        {
+          "timestamp": "20230223222237",
+          "originalUrl": "https://posthog.com/blog/posthog-vs-matomo",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SDPQOCI3WOG5WCBW6X4KQEG5F2J3OS5C",
+          "sourceUrl": "https://web.archive.org/web/20230223222237/https://posthog.com/blog/posthog-vs-matomo"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-matomo&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthog-vs-matomo&output=json&limit=-1",
+      "latencyMs": 54967,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/posthogs-next-chapter",
+      "target": "https://posthog.com/blog/posthogs-next-chapter",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-10T05:00:18Z",
+      "lastSeen": "2026-05-27T19:40:09Z",
+      "firstSeenRaw": "20260510050018",
+      "lastSeenRaw": "20260527194009",
+      "hits": [
+        {
+          "timestamp": "20260510050018",
+          "originalUrl": "https://posthog.com/blog/posthogs-next-chapter",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "EZMSFZ7WTOXBMD6IWXOU52YBMOQHZFB5",
+          "sourceUrl": "https://web.archive.org/web/20260510050018/https://posthog.com/blog/posthogs-next-chapter"
+        },
+        {
+          "timestamp": "20260511224247",
+          "originalUrl": "https://posthog.com/blog/posthogs-next-chapter",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TYVQX4OND5GF73UZF5R3KB6AKKUX42WQ",
+          "sourceUrl": "https://web.archive.org/web/20260511224247/https://posthog.com/blog/posthogs-next-chapter"
+        },
+        {
+          "timestamp": "20260527194009",
+          "originalUrl": "https://posthog.com/blog/posthogs-next-chapter",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QT7J2HEUFTYLEGM4BGNAPY2TEEA4PF5N",
+          "sourceUrl": "https://web.archive.org/web/20260527194009/https://posthog.com/blog/posthogs-next-chapter"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthogs-next-chapter&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fposthogs-next-chapter&output=json&limit=-1",
+      "latencyMs": 14247,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/repositioning-posthog",
       "target": "https://posthog.com/blog/repositioning-posthog",
       "status": "HIT",
@@ -2816,6 +4800,66 @@
       "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Frepositioning-posthog&output=json&limit=-1",
       "latencyMs": 70739,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/self-driving-product",
+      "target": "https://posthog.com/blog/self-driving-product",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-10T04:53:25Z",
+      "lastSeen": "2026-07-23T19:52:08Z",
+      "firstSeenRaw": "20260510045325",
+      "lastSeenRaw": "20260723195208",
+      "hits": [
+        {
+          "timestamp": "20260510045325",
+          "originalUrl": "https://posthog.com/blog/self-driving-product",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "U3RF72DKLXC7T3FA6EEL6ZQCUF3ITCRT",
+          "sourceUrl": "https://web.archive.org/web/20260510045325/https://posthog.com/blog/self-driving-product"
+        },
+        {
+          "timestamp": "20260511224247",
+          "originalUrl": "https://posthog.com/blog/self-driving-product",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IZV5M2DKLM75D2LXB3LIOPMD5H4T67X7",
+          "sourceUrl": "https://web.archive.org/web/20260511224247/https://posthog.com/blog/self-driving-product"
+        },
+        {
+          "timestamp": "20260619004727",
+          "originalUrl": "https://posthog.com/blog/self-driving-product",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2PJFTR37AHHHJRRCNQZGCK4KVVHZIFCH",
+          "sourceUrl": "https://web.archive.org/web/20260619004727/https://posthog.com/blog/self-driving-product"
+        },
+        {
+          "timestamp": "20260723195207",
+          "originalUrl": "https://posthog.com/blog/self-driving-product",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "BVS54Z2DSGMZHRTOK3K4CWTCCKL4Y4DZ",
+          "sourceUrl": "https://web.archive.org/web/20260723195207/https://posthog.com/blog/self-driving-product"
+        },
+        {
+          "timestamp": "20260723195208",
+          "originalUrl": "https://posthog.com/blog/self-driving-product",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "BVS54Z2DSGMZHRTOK3K4CWTCCKL4Y4DZ",
+          "sourceUrl": "https://web.archive.org/web/20260723195208/https://posthog.com/blog/self-driving-product"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fself-driving-product&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fself-driving-product&output=json&limit=-1",
+      "latencyMs": 31833,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -2926,6 +4970,102 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/standup-bot-revenge",
+      "target": "https://posthog.com/blog/standup-bot-revenge",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-08T19:11:38Z",
+      "lastSeen": "2026-05-11T22:42:47Z",
+      "firstSeenRaw": "20260408191138",
+      "lastSeenRaw": "20260511224247",
+      "hits": [
+        {
+          "timestamp": "20260408191138",
+          "originalUrl": "https://posthog.com/blog/standup-bot-revenge",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4L7LQGRCGDO6XU2GAKLKES557SKYXOM4",
+          "sourceUrl": "https://web.archive.org/web/20260408191138/https://posthog.com/blog/standup-bot-revenge"
+        },
+        {
+          "timestamp": "20260416055637",
+          "originalUrl": "https://posthog.com/blog/standup-bot-revenge",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XCYB2AF2KAPUTMTX2X5OG6BW77DW7TN3",
+          "sourceUrl": "https://web.archive.org/web/20260416055637/https://posthog.com/blog/standup-bot-revenge"
+        },
+        {
+          "timestamp": "20260511224247",
+          "originalUrl": "https://posthog.com/blog/standup-bot-revenge",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XK4C4HFPPM7I7GOAJAU6OGEL4R5D4MB4",
+          "sourceUrl": "https://web.archive.org/web/20260511224247/https://posthog.com/blog/standup-bot-revenge"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fstandup-bot-revenge&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fstandup-bot-revenge&output=json&limit=-1",
+      "latencyMs": 25636,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 2,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/testing-ai-agents",
+      "target": "https://posthog.com/blog/testing-ai-agents",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-16T05:50:08Z",
+      "lastSeen": "2026-06-05T13:46:39Z",
+      "firstSeenRaw": "20260416055008",
+      "lastSeenRaw": "20260605134639",
+      "hits": [
+        {
+          "timestamp": "20260416055008",
+          "originalUrl": "https://posthog.com/blog/testing-ai-agents",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LRQ3NMYYRDE4GEBE5WYFJDM77AXDZJWE",
+          "sourceUrl": "https://web.archive.org/web/20260416055008/https://posthog.com/blog/testing-ai-agents"
+        },
+        {
+          "timestamp": "20260426103223",
+          "originalUrl": "https://posthog.com/blog/testing-ai-agents",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "D3FVJRDYTCS2BP3ASYBD545TPT2H3W3L",
+          "sourceUrl": "https://web.archive.org/web/20260426103223/https://posthog.com/blog/testing-ai-agents"
+        },
+        {
+          "timestamp": "20260602000006",
+          "originalUrl": "https://posthog.com/blog/testing-ai-agents",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QD5EZS3B67JLJ77PO6OVSSUNCTEOJCZK",
+          "sourceUrl": "https://web.archive.org/web/20260602000006/https://posthog.com/blog/testing-ai-agents"
+        },
+        {
+          "timestamp": "20260605134639",
+          "originalUrl": "https://posthog.com/blog/testing-ai-agents",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XH553CLFVBBZDTRQFGJZ45HG5OIHR3IX",
+          "sourceUrl": "https://web.archive.org/web/20260605134639/https://posthog.com/blog/testing-ai-agents"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Ftesting-ai-agents&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Ftesting-ai-agents&output=json&limit=-1",
+      "latencyMs": 22448,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/traces-beta",
       "target": "https://posthog.com/blog/traces-beta",
       "status": "HIT",
@@ -3024,6 +5164,66 @@
       "ranAt": "2026-07-26T06:17:00Z",
       "repairedAt": "2026-07-26T06:17:00Z",
       "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+      "target": "https://posthog.com/blog/untangling-rayon-and-tokio",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-08T19:11:21Z",
+      "lastSeen": "2026-07-16T03:09:24Z",
+      "firstSeenRaw": "20260408191121",
+      "lastSeenRaw": "20260716030924",
+      "hits": [
+        {
+          "timestamp": "20260408191121",
+          "originalUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MWBON5YKKLPBORL75J3LICMBXWL4LNMT",
+          "sourceUrl": "https://web.archive.org/web/20260408191121/https://posthog.com/blog/untangling-rayon-and-tokio"
+        },
+        {
+          "timestamp": "20260415163536",
+          "originalUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HQH2Q4KRXRYL254Y7NY7X7Q3P3E27EJN",
+          "sourceUrl": "https://web.archive.org/web/20260415163536/https://posthog.com/blog/untangling-rayon-and-tokio"
+        },
+        {
+          "timestamp": "20260416054506",
+          "originalUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WKHZOB3RS7XB6AIYULLS5MUPQHSSOFVH",
+          "sourceUrl": "https://web.archive.org/web/20260416054506/https://posthog.com/blog/untangling-rayon-and-tokio"
+        },
+        {
+          "timestamp": "20260416112108",
+          "originalUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QYKK23HYKQ2JQCGC5I7TEDJHPOMCSXE4",
+          "sourceUrl": "https://web.archive.org/web/20260416112108/https://posthog.com/blog/untangling-rayon-and-tokio"
+        },
+        {
+          "timestamp": "20260519084506",
+          "originalUrl": "https://posthog.com/blog/untangling-rayon-and-tokio",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6BQ7FGBSZ2MFZ3D4S3RYTJZTNXUZ2J43",
+          "sourceUrl": "https://web.archive.org/web/20260519084506/https://posthog.com/blog/untangling-rayon-and-tokio"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Funtangling-rayon-and-tokio&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Funtangling-rayon-and-tokio&output=json&limit=-1",
+      "latencyMs": 45714,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -3190,6 +5390,42 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+      "target": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-05-10T04:44:08Z",
+      "lastSeen": "2026-05-11T22:42:47Z",
+      "firstSeenRaw": "20260510044408",
+      "lastSeenRaw": "20260511224247",
+      "hits": [
+        {
+          "timestamp": "20260510044408",
+          "originalUrl": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "YXA7QVAQN44FTUVITGWUATUFUAN7DOXT",
+          "sourceUrl": "https://web.archive.org/web/20260510044408/https://posthog.com/blog/why-attacking-competitors-is-dumb"
+        },
+        {
+          "timestamp": "20260511224247",
+          "originalUrl": "https://posthog.com/blog/why-attacking-competitors-is-dumb",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "Q7ONXAMIKJ3OEKBN7MNGOEKNNG5GKMO6",
+          "sourceUrl": "https://web.archive.org/web/20260511224247/https://posthog.com/blog/why-attacking-competitors-is-dumb"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fwhy-attacking-competitors-is-dumb&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fwhy-attacking-competitors-is-dumb&output=json&limit=-1",
+      "latencyMs": 29414,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://posthog.com/blog/why-we-rebuilt-our-data-warehouse",
       "target": "https://posthog.com/blog/why-we-rebuilt-our-data-warehouse",
       "status": "HIT",
@@ -3228,6 +5464,50 @@
       "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fwhy-we-rebuilt-our-data-warehouse&output=json&limit=-1",
       "latencyMs": 44260,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+      "target": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-22T16:19:19Z",
+      "lastSeen": "2026-06-01T14:38:23Z",
+      "firstSeenRaw": "20260422161919",
+      "lastSeenRaw": "20260601143823",
+      "hits": [
+        {
+          "timestamp": "20260422161919",
+          "originalUrl": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TJLI5WF7ATJWIU47WSVA45NIG5BSJDX6",
+          "sourceUrl": "https://web.archive.org/web/20260422161919/https://posthog.com/blog/your-lifecycle-emails-are-wrong"
+        },
+        {
+          "timestamp": "20260510061522",
+          "originalUrl": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "DEZGOXHM7T36GO6LS4RTFLFGOYWDBOS6",
+          "sourceUrl": "https://web.archive.org/web/20260510061522/https://posthog.com/blog/your-lifecycle-emails-are-wrong"
+        },
+        {
+          "timestamp": "20260601143823",
+          "originalUrl": "https://posthog.com/blog/your-lifecycle-emails-are-wrong",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WLJNLUCDXSJO5SARJWRDZK4QJZ6Z6LQ4",
+          "sourceUrl": "https://web.archive.org/web/20260601143823/https://posthog.com/blog/your-lifecycle-emails-are-wrong"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fyour-lifecycle-emails-are-wrong&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fposthog.com%2Fblog%2Fyour-lifecycle-emails-are-wrong&output=json&limit=-1",
+      "latencyMs": 72250,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "commoncrawl-referrals",

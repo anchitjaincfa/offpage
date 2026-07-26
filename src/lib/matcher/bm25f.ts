@@ -274,8 +274,28 @@ export const BIGRAM_WEIGHT = 0.5;
 /**
  * How many query terms define a "complete" match when normalising to 0-1. See
  * `Bm25fIndex.ceiling` for why this is capped rather than summed over the whole query.
+ *
+ * CALIBRATED, NOT GUESSED — was 8, which no real document could reach.
+ *
+ * Measured over the shipped corpus (170 posts × 419 opportunities, 3,323 pairs that
+ * pass the hard gate), counting distinct unigram query terms a document actually
+ * matches: median 1, p90 3, p95 4, p99 6, max 11. In the hand-labelled set the
+ * strongest positive of all (The Content 10x Podcast against the social-metrics post)
+ * matches 5 unigrams and 1 bigram. A ceiling of 8 therefore asked every document to
+ * cover more of the query than the 99th-percentile document in the catalogue does, and
+ * the normalised lexical score topped out at 0.376 (p99) — the reason the composite
+ * could never approach 100.
+ *
+ * 5 is the measured "as good as it gets": exactly what the best hand-labelled positive
+ * achieves. At 5, one corpus pair in 2,852 (0.04%) clamps at 1.0, so the top of the
+ * scale is reachable without being crowded.
+ *
+ * Note this constant CANNOT change ordering: the ceiling is computed per query and is
+ * identical for every candidate document, so it rescales a post's scores without
+ * permuting them. precision@5 is provably unaffected by it; it exists so the 0-100
+ * scale means something, and so a threshold can be set on that scale.
  */
-export const CEILING_TERM_LIMIT = 8;
+export const CEILING_TERM_LIMIT = 5;
 
 export interface OpportunityDocument {
   readonly id: string;
@@ -431,8 +451,9 @@ export class Bm25fIndex {
    * The limit is the important part. A 4,000-word post yields 60+ query terms, and
    * requiring a document to cover all of them put every real match in the 0.15-0.30 band
    * — the first eval run produced a top score of 21/100 for a podcast whose most recent
-   * episode was literally about the post's subject. Covering a post's eight most
-   * distinctive terms is what "this show covers this topic" actually looks like.
+   * episode was literally about the post's subject. Covering a post's `CEILING_TERM_LIMIT`
+   * most distinctive terms is what "this show covers this topic" actually looks like; see
+   * that constant for the measurement that fixes its value.
    *
    * Terms absent from the corpus (df = 0) are skipped: no document could match them, so
    * charging every document for them would punish documents for the query's vocabulary.

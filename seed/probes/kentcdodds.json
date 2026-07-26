@@ -33,15 +33,15 @@
   "synthetic": false,
   "summary": {
     "hn-algolia": {
-      "HIT": 8,
-      "MISS": 18
+      "HIT": 13,
+      "MISS": 48
     },
     "wikipedia-exturlusage": {
       "HIT": 1,
       "MISS": 60
     },
     "wayback-cdx": {
-      "HIT": 25
+      "HIT": 60
     },
     "commoncrawl-referrals": {
       "HIT": 9,
@@ -819,6 +819,20 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2020-in-review",
+      "target": "https://kentcdodds.com/blog/2020-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2020-in-review&tags=story",
+      "latencyMs": 301,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/2022-in-review",
       "target": "https://kentcdodds.com/blog/2022-in-review",
       "status": "MISS",
@@ -896,6 +910,60 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+      "target": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Farray-reduce-vs-chaining-vs-for-loop&tags=story",
+      "latencyMs": 278,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+      "target": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "26198134",
+          "title": "Build vs. Buy: Component Libraries Edition",
+          "url": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+          "points": 1,
+          "num_comments": 0,
+          "author": "hughcrt",
+          "created_at": "2021-02-19T21:17:03Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=26198134"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuild-vs-buy-component-libraries-edition&tags=story",
+      "latencyMs": 280,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+      "target": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-an-awesome-image-loading-experience&tags=story",
+      "latencyMs": 268,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
       "target": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
       "status": "MISS",
@@ -905,6 +973,74 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-semantic-search-on-my-content&tags=story",
       "latencyMs": 283,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+      "target": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbusiness-and-engineering-alignment&tags=story",
+      "latencyMs": 300,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+      "target": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fdefine-function-overload-types-with-type-script&tags=story",
+      "latencyMs": 291,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+      "target": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "27853040",
+          "title": "Don't Solve Problems, Eliminate Them",
+          "url": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+          "points": 3,
+          "num_comments": 0,
+          "author": "rajeevk",
+          "created_at": "2021-07-16T04:24:34Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=27853040"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fdon-t-solve-problems-eliminate-them&tags=story",
+      "latencyMs": 307,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+      "target": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffavor-progress-over-pride-in-open-source&tags=story",
+      "latencyMs": 289,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -956,6 +1092,20 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+      "target": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fget-a-catch-block-error-message-with-typescript&tags=story",
+      "latencyMs": 287,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
       "target": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
       "status": "MISS",
@@ -965,6 +1115,93 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhelping-you-ask-me-questions-with-ai&tags=story",
       "latencyMs": 307,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+      "target": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhi-thanks-for-reaching-out-to-me&tags=story",
+      "latencyMs": 309,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+      "target": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-getting-into-open-source-has-been-awesome-for-me&tags=story",
+      "latencyMs": 284,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+      "target": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 4,
+      "hits": [
+        {
+          "objectID": "28818829",
+          "title": "How I built a modern website in 2021",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 92,
+          "num_comments": 154,
+          "author": "pbowyer",
+          "created_at": "2021-10-10T14:47:07Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=28818829"
+        },
+        {
+          "objectID": "28809111",
+          "title": "I built a modern website in 2021 – Kent C. Dodds",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 2,
+          "num_comments": 3,
+          "author": "kiyanwang",
+          "created_at": "2021-10-09T12:02:43Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=28809111"
+        },
+        {
+          "objectID": "28772524",
+          "title": "How I built a modern website in 2021",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 2,
+          "num_comments": 3,
+          "author": "sefrost",
+          "created_at": "2021-10-06T12:53:54Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=28772524"
+        },
+        {
+          "objectID": "37613724",
+          "title": "How I built a modern website in 2021",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 1,
+          "num_comments": 0,
+          "author": "rrampage",
+          "created_at": "2023-09-22T16:00:37Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=37613724"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-built-a-modern-website-in-2021&tags=story",
+      "latencyMs": 276,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1020,6 +1257,102 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+      "target": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-remix-makes-css-clashes-predictable&tags=story",
+      "latencyMs": 284,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+      "target": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-optimize-your-context-value&tags=story",
+      "latencyMs": 358,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-react",
+      "target": "https://kentcdodds.com/blog/how-to-react",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-react&tags=story",
+      "latencyMs": 274,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+      "target": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "19854177",
+          "title": "How to Use React Context Effectively",
+          "url": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+          "points": 1,
+          "num_comments": 0,
+          "author": "react_burger38",
+          "created_at": "2019-05-07T22:50:53Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=19854177"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-use-react-context-effectively&tags=story",
+      "latencyMs": 285,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+      "target": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-write-a-constrained-identity-function-in-typescript&tags=story",
+      "latencyMs": 307,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+      "target": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-write-a-react-component-in-typescript&tags=story",
+      "latencyMs": 1038,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
       "target": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
       "status": "MISS",
@@ -1071,6 +1404,34 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+      "target": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fintroducing-the-new-kentcdodds.com&tags=story",
+      "latencyMs": 289,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+      "target": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fjavascript-pass-by-value-function-parameters&tags=story",
+      "latencyMs": 704,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/launching-epic-web",
       "target": "https://kentcdodds.com/blog/launching-epic-web",
       "status": "MISS",
@@ -1080,6 +1441,20 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flaunching-epic-web&tags=story",
       "latencyMs": 268,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/listify-a-java-script-array",
+      "target": "https://kentcdodds.com/blog/listify-a-java-script-array",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flistify-a-java-script-array&tags=story",
+      "latencyMs": 282,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1174,6 +1549,20 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+      "target": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstatic-vs-unit-vs-integration-vs-e2e-tests&tags=story",
+      "latencyMs": 263,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
       "target": "https://kentcdodds.com/blog/stop-being-a-junior",
       "status": "HIT",
@@ -1221,6 +1610,102 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-css-variables&tags=story",
+      "latencyMs": 366,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-es-modules-in-node-js&tags=story",
+      "latencyMs": 280,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-firebase-functions&tags=story",
+      "latencyMs": 323,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-netlify-functions&tags=story",
+      "latencyMs": 274,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-remix&tags=story",
+      "latencyMs": 319,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/testing-implementation-details",
+      "target": "https://kentcdodds.com/blog/testing-implementation-details",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "32196709",
+          "title": "Testing Implementation Details",
+          "url": "https://kentcdodds.com/blog/testing-implementation-details",
+          "points": 1,
+          "num_comments": 0,
+          "author": "sandgiant",
+          "created_at": "2022-07-22T20:25:10Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=32196709"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ftesting-implementation-details&tags=story",
+      "latencyMs": 1026,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
       "target": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
       "status": "MISS",
@@ -1247,6 +1732,90 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+      "target": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-state-initializer-pattern&tags=story",
+      "latencyMs": 293,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "target": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-testing-trophy-and-testing-classifications&tags=story",
+      "latencyMs": 437,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+      "target": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ftypescript-function-syntaxes&tags=story",
+      "latencyMs": 404,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+      "target": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fuse-state-lazy-initialization-and-function-updates&tags=story",
+      "latencyMs": 276,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+      "target": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fuseeffect-vs-uselayouteffect&tags=story",
+      "latencyMs": 269,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+      "target": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fusing-fetch-with-type-script&tags=story",
+      "latencyMs": 259,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/why-i-love-remix",
       "target": "https://kentcdodds.com/blog/why-i-love-remix",
       "status": "HIT",
@@ -1268,6 +1837,20 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix&tags=story",
       "latencyMs": 284,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+      "target": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwrapping-react-use-state-with-type-script&tags=story",
+      "latencyMs": 294,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wikipedia-exturlusage",
@@ -2133,6 +2716,66 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2020-in-review",
+      "target": "https://kentcdodds.com/blog/2020-in-review",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-01-05T00:24:52Z",
+      "lastSeen": "2026-05-19T06:09:34Z",
+      "firstSeenRaw": "20210105002452",
+      "lastSeenRaw": "20260519060934",
+      "hits": [
+        {
+          "timestamp": "20210105002452",
+          "originalUrl": "https://kentcdodds.com/blog/2020-in-review",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "XOZZFALF3AYV5VPD4LGKLYRFVE3IXYWQ",
+          "sourceUrl": "https://web.archive.org/web/20210105002452/https://kentcdodds.com/blog/2020-in-review"
+        },
+        {
+          "timestamp": "20210105002453",
+          "originalUrl": "https://kentcdodds.com/blog/2020-in-review/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XOZZFALF3AYV5VPD4LGKLYRFVE3IXYWQ",
+          "sourceUrl": "https://web.archive.org/web/20210105002453/https://kentcdodds.com/blog/2020-in-review/"
+        },
+        {
+          "timestamp": "20210105013633",
+          "originalUrl": "https://kentcdodds.com/blog/2020-in-review",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "I5RYNAFVAPEFGNAWKELVGETLJH46E2FA",
+          "sourceUrl": "https://web.archive.org/web/20210105013633/https://kentcdodds.com/blog/2020-in-review"
+        },
+        {
+          "timestamp": "20210105013634",
+          "originalUrl": "https://kentcdodds.com/blog/2020-in-review/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "I5RYNAFVAPEFGNAWKELVGETLJH46E2FA",
+          "sourceUrl": "https://web.archive.org/web/20210105013634/https://kentcdodds.com/blog/2020-in-review/"
+        },
+        {
+          "timestamp": "20210107050330",
+          "originalUrl": "https://kentcdodds.com/blog/2020-in-review",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "EFMD5NV357FYY7ISIS7I6K36TRHRVBNN",
+          "sourceUrl": "https://web.archive.org/web/20210107050330/https://kentcdodds.com/blog/2020-in-review"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2020-in-review&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2020-in-review&output=json&limit=-1",
+      "latencyMs": 35297,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/2022-in-review",
       "target": "https://kentcdodds.com/blog/2022-in-review",
       "status": "HIT",
@@ -2431,6 +3074,186 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+      "target": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-01-15T06:16:38Z",
+      "lastSeen": "2026-05-19T07:13:07Z",
+      "firstSeenRaw": "20200115061638",
+      "lastSeenRaw": "20260519071307",
+      "hits": [
+        {
+          "timestamp": "20200115061638",
+          "originalUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "4GODHJZA63AXNAG3MDRFNUP4BFVXXMTY",
+          "sourceUrl": "https://web.archive.org/web/20200115061638/https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop"
+        },
+        {
+          "timestamp": "20200115061638",
+          "originalUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "E5DJBINWTUVHBATTC4VQ2V2TDF4WHWN7",
+          "sourceUrl": "https://web.archive.org/web/20200115061638/https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop/"
+        },
+        {
+          "timestamp": "20200306162708",
+          "originalUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "FKNM4NKQT3HUHDMXOQ4UDD4LMWAY4E5W",
+          "sourceUrl": "https://web.archive.org/web/20200306162708/https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop"
+        },
+        {
+          "timestamp": "20200311025750",
+          "originalUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AF7CFJUJOGYYUHVDVLPL7LR3PNCWUN74",
+          "sourceUrl": "https://web.archive.org/web/20200311025750/https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop/"
+        },
+        {
+          "timestamp": "20200803153046",
+          "originalUrl": "https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5HK2O7PHOOP44RJLVXJXPYZU7VOAGYPH",
+          "sourceUrl": "https://web.archive.org/web/20200803153046/https://kentcdodds.com/blog/array-reduce-vs-chaining-vs-for-loop/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Farray-reduce-vs-chaining-vs-for-loop&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Farray-reduce-vs-chaining-vs-for-loop&output=json&limit=-1",
+      "latencyMs": 8409,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+      "target": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-02-04T22:31:51Z",
+      "lastSeen": "2026-05-11T11:10:07Z",
+      "firstSeenRaw": "20210204223151",
+      "lastSeenRaw": "20260511111007",
+      "hits": [
+        {
+          "timestamp": "20210204223151",
+          "originalUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "AITSWAJGFUSUBBTZCZILJA3DRIAWNFDV",
+          "sourceUrl": "https://web.archive.org/web/20210204223151/https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition"
+        },
+        {
+          "timestamp": "20210204223152",
+          "originalUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AITSWAJGFUSUBBTZCZILJA3DRIAWNFDV",
+          "sourceUrl": "https://web.archive.org/web/20210204223152/https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition/"
+        },
+        {
+          "timestamp": "20210205142922",
+          "originalUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "AITSWAJGFUSUBBTZCZILJA3DRIAWNFDV",
+          "sourceUrl": "https://web.archive.org/web/20210205142922/https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition"
+        },
+        {
+          "timestamp": "20210205142922",
+          "originalUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AITSWAJGFUSUBBTZCZILJA3DRIAWNFDV",
+          "sourceUrl": "https://web.archive.org/web/20210205142922/https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition/"
+        },
+        {
+          "timestamp": "20210205153241",
+          "originalUrl": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AITSWAJGFUSUBBTZCZILJA3DRIAWNFDV",
+          "sourceUrl": "https://web.archive.org/web/20210205153241/https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuild-vs-buy-component-libraries-edition&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuild-vs-buy-component-libraries-edition&output=json&limit=-1",
+      "latencyMs": 57691,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 2,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+      "target": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-10-21T03:52:19Z",
+      "lastSeen": "2026-04-15T07:01:52Z",
+      "firstSeenRaw": "20211021035219",
+      "lastSeenRaw": "20260415070152",
+      "hits": [
+        {
+          "timestamp": "20211021035219",
+          "originalUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2GHA5YFICM5QA6MIGC7D6JJ64OHR7RNL",
+          "sourceUrl": "https://web.archive.org/web/20211021035219/https://kentcdodds.com/blog/building-an-awesome-image-loading-experience"
+        },
+        {
+          "timestamp": "20211029071049",
+          "originalUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CUDVQPV2R5EOFIJI5SSVA6Z4XDXNTWMF",
+          "sourceUrl": "https://web.archive.org/web/20211029071049/https://kentcdodds.com/blog/building-an-awesome-image-loading-experience"
+        },
+        {
+          "timestamp": "20211127041118",
+          "originalUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "BTPZT5TYUFNUFRGOABO2YCL2MXYB2PSB",
+          "sourceUrl": "https://web.archive.org/web/20211127041118/https://kentcdodds.com/blog/building-an-awesome-image-loading-experience"
+        },
+        {
+          "timestamp": "20211202064539",
+          "originalUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VNUWFPAPL6BIG6J35CODAU5QGK3N6YJJ",
+          "sourceUrl": "https://web.archive.org/web/20211202064539/https://kentcdodds.com/blog/building-an-awesome-image-loading-experience"
+        },
+        {
+          "timestamp": "20211218042708",
+          "originalUrl": "https://kentcdodds.com/blog/building-an-awesome-image-loading-experience",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2IIG6PVIYUENK5TRDODILMMFN3GJJOGI",
+          "sourceUrl": "https://web.archive.org/web/20211218042708/https://kentcdodds.com/blog/building-an-awesome-image-loading-experience"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-an-awesome-image-loading-experience&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-an-awesome-image-loading-experience&output=json&limit=-1",
+      "latencyMs": 23299,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
       "target": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
       "status": "HIT",
@@ -2453,6 +3276,246 @@
       "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-semantic-search-on-my-content&output=json&limit=-1",
       "latencyMs": 45872,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+      "target": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-12-10T18:31:51Z",
+      "lastSeen": "2026-05-15T01:00:04Z",
+      "firstSeenRaw": "20201210183151",
+      "lastSeenRaw": "20260515010004",
+      "hits": [
+        {
+          "timestamp": "20201210183151",
+          "originalUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "MYTPW2LAAG6MW62G53GCW27D427D27MD",
+          "sourceUrl": "https://web.archive.org/web/20201210183151/https://kentcdodds.com/blog/business-and-engineering-alignment"
+        },
+        {
+          "timestamp": "20201210183152",
+          "originalUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MYTPW2LAAG6MW62G53GCW27D427D27MD",
+          "sourceUrl": "https://web.archive.org/web/20201210183152/https://kentcdodds.com/blog/business-and-engineering-alignment/"
+        },
+        {
+          "timestamp": "20201211142621",
+          "originalUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "BP66DXWKIHC3MQEK472UMEIUEMTPSHAG",
+          "sourceUrl": "https://web.archive.org/web/20201211142621/https://kentcdodds.com/blog/business-and-engineering-alignment"
+        },
+        {
+          "timestamp": "20201211142622",
+          "originalUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "BP66DXWKIHC3MQEK472UMEIUEMTPSHAG",
+          "sourceUrl": "https://web.archive.org/web/20201211142622/https://kentcdodds.com/blog/business-and-engineering-alignment/"
+        },
+        {
+          "timestamp": "20210118230042",
+          "originalUrl": "https://kentcdodds.com/blog/business-and-engineering-alignment/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "O4X3DY7S7ZO3YDBBCGSS2GUXUGLSAFIL",
+          "sourceUrl": "https://web.archive.org/web/20210118230042/https://kentcdodds.com/blog/business-and-engineering-alignment/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbusiness-and-engineering-alignment&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbusiness-and-engineering-alignment&output=json&limit=-1",
+      "latencyMs": 14705,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+      "target": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-01-12T23:31:31Z",
+      "lastSeen": "2026-04-15T06:15:24Z",
+      "firstSeenRaw": "20210112233131",
+      "lastSeenRaw": "20260415061524",
+      "hits": [
+        {
+          "timestamp": "20210112233131",
+          "originalUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "MBBD2WGL2DS4GW4TU3ZTFYAH7LN5IVV4",
+          "sourceUrl": "https://web.archive.org/web/20210112233131/https://kentcdodds.com/blog/define-function-overload-types-with-type-script"
+        },
+        {
+          "timestamp": "20210112233132",
+          "originalUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "MBBD2WGL2DS4GW4TU3ZTFYAH7LN5IVV4",
+          "sourceUrl": "https://web.archive.org/web/20210112233132/https://kentcdodds.com/blog/define-function-overload-types-with-type-script/"
+        },
+        {
+          "timestamp": "20210113011858",
+          "originalUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "MBBD2WGL2DS4GW4TU3ZTFYAH7LN5IVV4",
+          "sourceUrl": "https://web.archive.org/web/20210113011858/https://kentcdodds.com/blog/define-function-overload-types-with-type-script"
+        },
+        {
+          "timestamp": "20210113011859",
+          "originalUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "MBBD2WGL2DS4GW4TU3ZTFYAH7LN5IVV4",
+          "sourceUrl": "https://web.archive.org/web/20210113011859/https://kentcdodds.com/blog/define-function-overload-types-with-type-script/"
+        },
+        {
+          "timestamp": "20210119020043",
+          "originalUrl": "https://kentcdodds.com/blog/define-function-overload-types-with-type-script/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "O7ARILJZOLAWOEOSLJ2SRABSIWSRFDA2",
+          "sourceUrl": "https://web.archive.org/web/20210119020043/https://kentcdodds.com/blog/define-function-overload-types-with-type-script/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fdefine-function-overload-types-with-type-script&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fdefine-function-overload-types-with-type-script&output=json&limit=-1",
+      "latencyMs": 6196,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+      "target": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-05-12T20:09:55Z",
+      "lastSeen": "2026-05-20T18:39:47Z",
+      "firstSeenRaw": "20210512200955",
+      "lastSeenRaw": "20260520183947",
+      "hits": [
+        {
+          "timestamp": "20210512200955",
+          "originalUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "YOVVKY24CD4EGGJMDNKXR5ZTKFMWF35Z",
+          "sourceUrl": "https://web.archive.org/web/20210512200955/https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them"
+        },
+        {
+          "timestamp": "20210512200955",
+          "originalUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "YOVVKY24CD4EGGJMDNKXR5ZTKFMWF35Z",
+          "sourceUrl": "https://web.archive.org/web/20210512200955/https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them/"
+        },
+        {
+          "timestamp": "20210526020215",
+          "originalUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "5BHEGBRLHGNLFVBPJX24B52PHR72NQHD",
+          "sourceUrl": "https://web.archive.org/web/20210526020215/https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them"
+        },
+        {
+          "timestamp": "20210526020215",
+          "originalUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "5BHEGBRLHGNLFVBPJX24B52PHR72NQHD",
+          "sourceUrl": "https://web.archive.org/web/20210526020215/https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them/"
+        },
+        {
+          "timestamp": "20210618075234",
+          "originalUrl": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GOA5UM4ROS54NCQH73JLIOXCQXSK6HNC",
+          "sourceUrl": "https://web.archive.org/web/20210618075234/https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fdon-t-solve-problems-eliminate-them&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fdon-t-solve-problems-eliminate-them&output=json&limit=-1",
+      "latencyMs": 61670,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+      "target": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-09-27T07:57:25Z",
+      "lastSeen": "2024-03-24T14:54:22Z",
+      "firstSeenRaw": "20200927075725",
+      "lastSeenRaw": "20240324145422",
+      "hits": [
+        {
+          "timestamp": "20200927075725",
+          "originalUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HUBI2HYK7CJIIBT5WNKINFVVMGYVL7TJ",
+          "sourceUrl": "https://web.archive.org/web/20200927075725/https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source/"
+        },
+        {
+          "timestamp": "20201031110153",
+          "originalUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UZ7JZLVECECFM4AB4YORIBF4D7PQVYCD",
+          "sourceUrl": "https://web.archive.org/web/20201031110153/https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source/"
+        },
+        {
+          "timestamp": "20201101100358",
+          "originalUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "UZ7JZLVECECFM4AB4YORIBF4D7PQVYCD",
+          "sourceUrl": "https://web.archive.org/web/20201101100358/https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source"
+        },
+        {
+          "timestamp": "20201101100358",
+          "originalUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UZ7JZLVECECFM4AB4YORIBF4D7PQVYCD",
+          "sourceUrl": "https://web.archive.org/web/20201101100358/https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source/"
+        },
+        {
+          "timestamp": "20201115052611",
+          "originalUrl": "https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "ZQHMSRENPE5ZRKKNW7AX53RWMQ55RLN5",
+          "sourceUrl": "https://web.archive.org/web/20201115052611/https://kentcdodds.com/blog/favor-progress-over-pride-in-open-source"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffavor-progress-over-pride-in-open-source&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffavor-progress-over-pride-in-open-source&output=json&limit=-1",
+      "latencyMs": 29466,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -2517,6 +3580,66 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+      "target": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-10-29T13:59:23Z",
+      "lastSeen": "2026-04-15T07:38:49Z",
+      "firstSeenRaw": "20211029135923",
+      "lastSeenRaw": "20260415073849",
+      "hits": [
+        {
+          "timestamp": "20211029135923",
+          "originalUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TKOGIHK3NNAXQEDH4LQNC5EAO3LQK3JI",
+          "sourceUrl": "https://web.archive.org/web/20211029135923/https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript"
+        },
+        {
+          "timestamp": "20211030070104",
+          "originalUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MNQPKJZCBP7SPVJWCA4DIUMYJXBKFBEX",
+          "sourceUrl": "https://web.archive.org/web/20211030070104/https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript"
+        },
+        {
+          "timestamp": "20211119223622",
+          "originalUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TQ6AE2GWXI57THBMURHJ44MMB3EA623B",
+          "sourceUrl": "https://web.archive.org/web/20211119223622/https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript"
+        },
+        {
+          "timestamp": "20211202073134",
+          "originalUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AQTOTLKDS4DRRAIN6GETK2WXBBLMQDE6",
+          "sourceUrl": "https://web.archive.org/web/20211202073134/https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript"
+        },
+        {
+          "timestamp": "20220627092803",
+          "originalUrl": "https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2TDH4AGUBJ757L4WQZD6VMVIPW3A2Z7Y",
+          "sourceUrl": "https://web.archive.org/web/20220627092803/https://kentcdodds.com/blog/get-a-catch-block-error-message-with-typescript"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fget-a-catch-block-error-message-with-typescript&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fget-a-catch-block-error-message-with-typescript&output=json&limit=-1",
+      "latencyMs": 66983,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
       "target": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
       "status": "HIT",
@@ -2539,6 +3662,186 @@
       "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhelping-you-ask-me-questions-with-ai&output=json&limit=-1",
       "latencyMs": 33295,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+      "target": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-09-15T17:59:14Z",
+      "lastSeen": "2026-05-15T01:19:24Z",
+      "firstSeenRaw": "20190915175914",
+      "lastSeenRaw": "20260515011924",
+      "hits": [
+        {
+          "timestamp": "20190915175914",
+          "originalUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HCHPWTSMIURHZN4SYAV2R4ONAFMX7ADI",
+          "sourceUrl": "https://web.archive.org/web/20190915175914/https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me/"
+        },
+        {
+          "timestamp": "20190928080357",
+          "originalUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "ECUVQXDXAHNMQVNNEB2WRTONNBB7WKAN",
+          "sourceUrl": "https://web.archive.org/web/20190928080357/https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me"
+        },
+        {
+          "timestamp": "20190928080402",
+          "originalUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ECUVQXDXAHNMQVNNEB2WRTONNBB7WKAN",
+          "sourceUrl": "https://web.archive.org/web/20190928080402/https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me/"
+        },
+        {
+          "timestamp": "20200929084309",
+          "originalUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HCILLHXUDYKWRUVA3MNNXQ5X5X6JOW5F",
+          "sourceUrl": "https://web.archive.org/web/20200929084309/https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me/"
+        },
+        {
+          "timestamp": "20201202185020",
+          "originalUrl": "https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "Z666HSPKJPXVH3GLRQQNSTV3S427GWNB",
+          "sourceUrl": "https://web.archive.org/web/20201202185020/https://kentcdodds.com/blog/hi-thanks-for-reaching-out-to-me"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhi-thanks-for-reaching-out-to-me&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhi-thanks-for-reaching-out-to-me&output=json&limit=-1",
+      "latencyMs": 1927,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+      "target": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-03-01T05:40:49Z",
+      "lastSeen": "2026-07-24T07:48:39Z",
+      "firstSeenRaw": "20190301054049",
+      "lastSeenRaw": "20260724074839",
+      "hits": [
+        {
+          "timestamp": "20190301054049",
+          "originalUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "5R3B5R2GXLA25KXMFTDXD5QLJ2OSZXCK",
+          "sourceUrl": "https://web.archive.org/web/20190301054049/https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me"
+        },
+        {
+          "timestamp": "20190301054050",
+          "originalUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OLUNVM4MJP7C2RXLBVMYMQI53CZAVGLG",
+          "sourceUrl": "https://web.archive.org/web/20190301054050/https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me/"
+        },
+        {
+          "timestamp": "20190322164852",
+          "originalUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "LPMCPV66LPNZUME4RLKPIXNEPGSMVGVP",
+          "sourceUrl": "https://web.archive.org/web/20190322164852/https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me"
+        },
+        {
+          "timestamp": "20190413232659",
+          "originalUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "RU4SAK6QNR536FB3VRZBAGOVI3ITOM6A",
+          "sourceUrl": "https://web.archive.org/web/20190413232659/https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me"
+        },
+        {
+          "timestamp": "20190413232659",
+          "originalUrl": "https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JNLC4G7PEO6BKBK4SFVNRXQ3DT7QT3QA",
+          "sourceUrl": "https://web.archive.org/web/20190413232659/https://kentcdodds.com/blog/how-getting-into-open-source-has-been-awesome-for-me/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-getting-into-open-source-has-been-awesome-for-me&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-getting-into-open-source-has-been-awesome-for-me&output=json&limit=-1",
+      "latencyMs": 42874,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 2,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+      "target": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-10-04T19:37:30Z",
+      "lastSeen": "2026-04-13T10:48:35Z",
+      "firstSeenRaw": "20211004193730",
+      "lastSeenRaw": "20260413104835",
+      "hits": [
+        {
+          "timestamp": "20211004193730",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OHPQSSL5YX6367ABXD4UM2FR6KCM7Y6G",
+          "sourceUrl": "https://web.archive.org/web/20211004193730/https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021"
+        },
+        {
+          "timestamp": "20211005101654",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CUY33G4XS5GD2GP2QYJCCUTYEHXETP56",
+          "sourceUrl": "https://web.archive.org/web/20211005101654/https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021"
+        },
+        {
+          "timestamp": "20211006130030",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "O6U5XOEEWUXHZWJ5QBE3RKVEJX4NTYK7",
+          "sourceUrl": "https://web.archive.org/web/20211006130030/https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021"
+        },
+        {
+          "timestamp": "20211007040625",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "EUSRQL7QK7R6KB7VM6LC3P2UNKOTYDAP",
+          "sourceUrl": "https://web.archive.org/web/20211007040625/https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021"
+        },
+        {
+          "timestamp": "20211008132413",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SYLAFXBKJB2N2WX7ZRGHHZBXRQWP3VDW",
+          "sourceUrl": "https://web.archive.org/web/20211008132413/https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-built-a-modern-website-in-2021&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-built-a-modern-website-in-2021&output=json&limit=-1",
+      "latencyMs": 28098,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -2697,6 +4000,366 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+      "target": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-10-15T13:38:20Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20211015133820",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20211015133820",
+          "originalUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LAGK3DFBDSN6HYPYLDZLJMZGTFCC4RIJ",
+          "sourceUrl": "https://web.archive.org/web/20211015133820/https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable"
+        },
+        {
+          "timestamp": "20211027122431",
+          "originalUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6UT2UAUXGZOKQLKE7H4RCEEEMAU6WPBR",
+          "sourceUrl": "https://web.archive.org/web/20211027122431/https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable"
+        },
+        {
+          "timestamp": "20211122131554",
+          "originalUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IS5HPI3JHPDQR2ESWWKRFSJ5VJD5KWQV",
+          "sourceUrl": "https://web.archive.org/web/20211122131554/https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable"
+        },
+        {
+          "timestamp": "20211202073023",
+          "originalUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "3OZXIU2CVJB7XHGWFVNRDS2G4MSHQRLC",
+          "sourceUrl": "https://web.archive.org/web/20211202073023/https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable"
+        },
+        {
+          "timestamp": "20211228174527",
+          "originalUrl": "https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IROXDEPP34RT3F77U7FEPX2LQPEYFV7U",
+          "sourceUrl": "https://web.archive.org/web/20211228174527/https://kentcdodds.com/blog/how-remix-makes-css-clashes-predictable"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-remix-makes-css-clashes-predictable&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-remix-makes-css-clashes-predictable&output=json&limit=-1",
+      "latencyMs": 82835,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+      "target": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-07-22T21:24:03Z",
+      "lastSeen": "2026-05-15T01:46:19Z",
+      "firstSeenRaw": "20190722212403",
+      "lastSeenRaw": "20260515014619",
+      "hits": [
+        {
+          "timestamp": "20190722212403",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "6QADP3DKWZQ2W3SPCHJLSQBSUC4XD6MN",
+          "sourceUrl": "https://web.archive.org/web/20190722212403/https://kentcdodds.com/blog/how-to-optimize-your-context-value"
+        },
+        {
+          "timestamp": "20190723053401",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6QADP3DKWZQ2W3SPCHJLSQBSUC4XD6MN",
+          "sourceUrl": "https://web.archive.org/web/20190723053401/https://kentcdodds.com/blog/how-to-optimize-your-context-value/"
+        },
+        {
+          "timestamp": "20190821163109",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "NWUWNPUOHGKV4POXJHEOFMQKR634CTBJ",
+          "sourceUrl": "https://web.archive.org/web/20190821163109/https://kentcdodds.com/blog/how-to-optimize-your-context-value/"
+        },
+        {
+          "timestamp": "20190915184331",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "NR7JKXGCYDAGTAJXJKYNGKBY3ZR4EEFK",
+          "sourceUrl": "https://web.archive.org/web/20190915184331/https://kentcdodds.com/blog/how-to-optimize-your-context-value/"
+        },
+        {
+          "timestamp": "20190928073529",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-optimize-your-context-value",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "TKP72YSTF325ZOTB547OESIISVKBWW2V",
+          "sourceUrl": "https://web.archive.org/web/20190928073529/https://kentcdodds.com/blog/how-to-optimize-your-context-value"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-optimize-your-context-value&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-optimize-your-context-value&output=json&limit=-1",
+      "latencyMs": 25301,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-react",
+      "target": "https://kentcdodds.com/blog/how-to-react",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-04-04T03:05:57Z",
+      "lastSeen": "2026-03-09T00:06:15Z",
+      "firstSeenRaw": "20190404030557",
+      "lastSeenRaw": "20260309000615",
+      "hits": [
+        {
+          "timestamp": "20190404030557",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-react",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "6ZFQPVWIQXSIGY6BRKZJBQNC4GPSPIEX",
+          "sourceUrl": "https://web.archive.org/web/20190404030557/https://kentcdodds.com/blog/how-to-react"
+        },
+        {
+          "timestamp": "20190405130828",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-react/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6ZFQPVWIQXSIGY6BRKZJBQNC4GPSPIEX",
+          "sourceUrl": "https://web.archive.org/web/20190405130828/https://kentcdodds.com/blog/how-to-react/"
+        },
+        {
+          "timestamp": "20190723053801",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-react/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "PDMW7UMOS7F55C45ZWCMRQ2LZKTHD5XK",
+          "sourceUrl": "https://web.archive.org/web/20190723053801/https://kentcdodds.com/blog/how-to-react/"
+        },
+        {
+          "timestamp": "20190821163603",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-react/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZTDTHJSCS755E7EJ24HB733UXT4ISM52",
+          "sourceUrl": "https://web.archive.org/web/20190821163603/https://kentcdodds.com/blog/how-to-react/"
+        },
+        {
+          "timestamp": "20190915184710",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-react/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "YOIKLXZVHSYQOCCT44O4JQ6SA74JWYFG",
+          "sourceUrl": "https://web.archive.org/web/20190915184710/https://kentcdodds.com/blog/how-to-react/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-react&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-react&output=json&limit=-1",
+      "latencyMs": 46791,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+      "target": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-05-07T23:01:04Z",
+      "lastSeen": "2026-05-11T11:10:07Z",
+      "firstSeenRaw": "20190507230104",
+      "lastSeenRaw": "20260511111007",
+      "hits": [
+        {
+          "timestamp": "20190507230104",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "IBEIKE3PPTLHIG3BRDQWOEZIUVM66ZNJ",
+          "sourceUrl": "https://web.archive.org/web/20190507230104/https://kentcdodds.com/blog/how-to-use-react-context-effectively"
+        },
+        {
+          "timestamp": "20190507230105",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZNJ5EOUS4TQNSSHMIRY37ZNTRTQUMNVI",
+          "sourceUrl": "https://web.archive.org/web/20190507230105/https://kentcdodds.com/blog/how-to-use-react-context-effectively/"
+        },
+        {
+          "timestamp": "20190507231629",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "IBEIKE3PPTLHIG3BRDQWOEZIUVM66ZNJ",
+          "sourceUrl": "https://web.archive.org/web/20190507231629/https://kentcdodds.com/blog/how-to-use-react-context-effectively"
+        },
+        {
+          "timestamp": "20190507231630",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "ZNJ5EOUS4TQNSSHMIRY37ZNTRTQUMNVI",
+          "sourceUrl": "https://web.archive.org/web/20190507231630/https://kentcdodds.com/blog/how-to-use-react-context-effectively/"
+        },
+        {
+          "timestamp": "20190507233134",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "IBEIKE3PPTLHIG3BRDQWOEZIUVM66ZNJ",
+          "sourceUrl": "https://web.archive.org/web/20190507233134/https://kentcdodds.com/blog/how-to-use-react-context-effectively"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-use-react-context-effectively&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-use-react-context-effectively&output=json&limit=-1",
+      "latencyMs": 30515,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+      "target": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-03-09T19:19:53Z",
+      "lastSeen": "2026-02-10T03:17:32Z",
+      "firstSeenRaw": "20210309191953",
+      "lastSeenRaw": "20260210031732",
+      "hits": [
+        {
+          "timestamp": "20210309191953",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "ZO7FGS243V4US5UBOFBPRW3QS5BZ732V",
+          "sourceUrl": "https://web.archive.org/web/20210309191953/https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript"
+        },
+        {
+          "timestamp": "20210309191954",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZO7FGS243V4US5UBOFBPRW3QS5BZ732V",
+          "sourceUrl": "https://web.archive.org/web/20210309191954/https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript/"
+        },
+        {
+          "timestamp": "20210309192007",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "ZO7FGS243V4US5UBOFBPRW3QS5BZ732V",
+          "sourceUrl": "https://web.archive.org/web/20210309192007/https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript"
+        },
+        {
+          "timestamp": "20210309192009",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZO7FGS243V4US5UBOFBPRW3QS5BZ732V",
+          "sourceUrl": "https://web.archive.org/web/20210309192009/https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript/"
+        },
+        {
+          "timestamp": "20210309202039",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZO7FGS243V4US5UBOFBPRW3QS5BZ732V",
+          "sourceUrl": "https://web.archive.org/web/20210309202039/https://kentcdodds.com/blog/how-to-write-a-constrained-identity-function-in-typescript/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-write-a-constrained-identity-function-in-typescript&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-write-a-constrained-identity-function-in-typescript&output=json&limit=-1",
+      "latencyMs": 5846,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+      "target": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-03-05T02:31:22Z",
+      "lastSeen": "2026-04-14T02:47:17Z",
+      "firstSeenRaw": "20210305023122",
+      "lastSeenRaw": "20260414024717",
+      "hits": [
+        {
+          "timestamp": "20210305023122",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "75QEHOKFWX4FXWX6PFDTHFE6JF3ZN6ML",
+          "sourceUrl": "https://web.archive.org/web/20210305023122/https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript"
+        },
+        {
+          "timestamp": "20210305023123",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "75QEHOKFWX4FXWX6PFDTHFE6JF3ZN6ML",
+          "sourceUrl": "https://web.archive.org/web/20210305023123/https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript/"
+        },
+        {
+          "timestamp": "20210305065641",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "75QEHOKFWX4FXWX6PFDTHFE6JF3ZN6ML",
+          "sourceUrl": "https://web.archive.org/web/20210305065641/https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript"
+        },
+        {
+          "timestamp": "20210305065643",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "75QEHOKFWX4FXWX6PFDTHFE6JF3ZN6ML",
+          "sourceUrl": "https://web.archive.org/web/20210305065643/https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript/"
+        },
+        {
+          "timestamp": "20210305171823",
+          "originalUrl": "https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "75QEHOKFWX4FXWX6PFDTHFE6JF3ZN6ML",
+          "sourceUrl": "https://web.archive.org/web/20210305171823/https://kentcdodds.com/blog/how-to-write-a-react-component-in-typescript/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-write-a-react-component-in-typescript&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-to-write-a-react-component-in-typescript&output=json&limit=-1",
+      "latencyMs": 3075,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
       "target": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
       "status": "HIT",
@@ -2851,6 +4514,126 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+      "target": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-10-04T20:01:41Z",
+      "lastSeen": "2026-05-03T02:47:42Z",
+      "firstSeenRaw": "20211004200141",
+      "lastSeenRaw": "20260503024742",
+      "hits": [
+        {
+          "timestamp": "20211004200141",
+          "originalUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SEDJBRFBX3LGVKNSYSEIN7ZX442YBFDY",
+          "sourceUrl": "https://web.archive.org/web/20211004200141/https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com"
+        },
+        {
+          "timestamp": "20211005005522",
+          "originalUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QPKHKW4UPXKYRF3RXR2GNMXLKMEYYC6A",
+          "sourceUrl": "https://web.archive.org/web/20211005005522/https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com"
+        },
+        {
+          "timestamp": "20211006053202",
+          "originalUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SZ5KHFQJNLFNH6RKYLFV4JYB6EKRUQ7R",
+          "sourceUrl": "https://web.archive.org/web/20211006053202/https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com"
+        },
+        {
+          "timestamp": "20211007040616",
+          "originalUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KTYBXGXNIVVGYSNFQTVI4KT35NK3ZJKX",
+          "sourceUrl": "https://web.archive.org/web/20211007040616/https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com"
+        },
+        {
+          "timestamp": "20211114191008",
+          "originalUrl": "https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JOLVWDZEZNCIY6FM7ZYXVMCQL4QHROFW",
+          "sourceUrl": "https://web.archive.org/web/20211114191008/https://kentcdodds.com/blog/introducing-the-new-kentcdodds.com"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fintroducing-the-new-kentcdodds.com&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fintroducing-the-new-kentcdodds.com&output=json&limit=-1",
+      "latencyMs": 27327,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+      "target": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-04-16T06:35:19Z",
+      "lastSeen": "2026-05-02T09:49:48Z",
+      "firstSeenRaw": "20210416063519",
+      "lastSeenRaw": "20260502094948",
+      "hits": [
+        {
+          "timestamp": "20210416063519",
+          "originalUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "4VCEVD6D7KKNGKKTKTTVQGWIY37NR23Y",
+          "sourceUrl": "https://web.archive.org/web/20210416063519/https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters"
+        },
+        {
+          "timestamp": "20210416063520",
+          "originalUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4VCEVD6D7KKNGKKTKTTVQGWIY37NR23Y",
+          "sourceUrl": "https://web.archive.org/web/20210416063520/https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters/"
+        },
+        {
+          "timestamp": "20210417135429",
+          "originalUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "QM3E2XDZ7QKT22EDQYFKC3WRS6F3JEXN",
+          "sourceUrl": "https://web.archive.org/web/20210417135429/https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters"
+        },
+        {
+          "timestamp": "20210417141616",
+          "originalUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QM3E2XDZ7QKT22EDQYFKC3WRS6F3JEXN",
+          "sourceUrl": "https://web.archive.org/web/20210417141616/https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters/"
+        },
+        {
+          "timestamp": "20210417234413",
+          "originalUrl": "https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QM3E2XDZ7QKT22EDQYFKC3WRS6F3JEXN",
+          "sourceUrl": "https://web.archive.org/web/20210417234413/https://kentcdodds.com/blog/javascript-pass-by-value-function-parameters/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fjavascript-pass-by-value-function-parameters&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fjavascript-pass-by-value-function-parameters&output=json&limit=-1",
+      "latencyMs": 55811,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/launching-epic-web",
       "target": "https://kentcdodds.com/blog/launching-epic-web",
       "status": "HIT",
@@ -2907,6 +4690,66 @@
       "ranAt": "2026-07-26T06:17:00Z",
       "repairedAt": "2026-07-26T06:17:00Z",
       "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/listify-a-java-script-array",
+      "target": "https://kentcdodds.com/blog/listify-a-java-script-array",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-02-19T00:31:37Z",
+      "lastSeen": "2026-03-09T00:12:20Z",
+      "firstSeenRaw": "20210219003137",
+      "lastSeenRaw": "20260309001220",
+      "hits": [
+        {
+          "timestamp": "20210219003137",
+          "originalUrl": "https://kentcdodds.com/blog/listify-a-java-script-array",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "HCWM4O45RGJMSXI5IZ4O7AG6AM6WTK2E",
+          "sourceUrl": "https://web.archive.org/web/20210219003137/https://kentcdodds.com/blog/listify-a-java-script-array"
+        },
+        {
+          "timestamp": "20210219003138",
+          "originalUrl": "https://kentcdodds.com/blog/listify-a-java-script-array/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HCWM4O45RGJMSXI5IZ4O7AG6AM6WTK2E",
+          "sourceUrl": "https://web.archive.org/web/20210219003138/https://kentcdodds.com/blog/listify-a-java-script-array/"
+        },
+        {
+          "timestamp": "20210219065617",
+          "originalUrl": "https://kentcdodds.com/blog/listify-a-java-script-array",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "HCWM4O45RGJMSXI5IZ4O7AG6AM6WTK2E",
+          "sourceUrl": "https://web.archive.org/web/20210219065617/https://kentcdodds.com/blog/listify-a-java-script-array"
+        },
+        {
+          "timestamp": "20210219065618",
+          "originalUrl": "https://kentcdodds.com/blog/listify-a-java-script-array/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "HCWM4O45RGJMSXI5IZ4O7AG6AM6WTK2E",
+          "sourceUrl": "https://web.archive.org/web/20210219065618/https://kentcdodds.com/blog/listify-a-java-script-array/"
+        },
+        {
+          "timestamp": "20210219145148",
+          "originalUrl": "https://kentcdodds.com/blog/listify-a-java-script-array/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "J7AOO5N3V4ARRMOX563QZ3CNU7NAPGXN",
+          "sourceUrl": "https://web.archive.org/web/20210219145148/https://kentcdodds.com/blog/listify-a-java-script-array/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flistify-a-java-script-array&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flistify-a-java-script-array&output=json&limit=-1",
+      "latencyMs": 34274,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -3209,6 +5052,66 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+      "target": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-06-03T20:21:56Z",
+      "lastSeen": "2026-06-08T01:47:31Z",
+      "firstSeenRaw": "20210603202156",
+      "lastSeenRaw": "20260608014731",
+      "hits": [
+        {
+          "timestamp": "20210603202156",
+          "originalUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "HVF6NWWMGCLXFFPKE3Q56XYIC56WNZNL",
+          "sourceUrl": "https://web.archive.org/web/20210603202156/https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests"
+        },
+        {
+          "timestamp": "20210603202157",
+          "originalUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HVF6NWWMGCLXFFPKE3Q56XYIC56WNZNL",
+          "sourceUrl": "https://web.archive.org/web/20210603202157/https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests/"
+        },
+        {
+          "timestamp": "20210606042344",
+          "originalUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "ABLBMXZQSWT2NGOYOEJMQHZDWK3BGGT6",
+          "sourceUrl": "https://web.archive.org/web/20210606042344/https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests"
+        },
+        {
+          "timestamp": "20210618083448",
+          "originalUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GXNKKFJ5JXA2O5OHICMW3FFXLICPN5PP",
+          "sourceUrl": "https://web.archive.org/web/20210618083448/https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests/"
+        },
+        {
+          "timestamp": "20210618083448",
+          "originalUrl": "https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GXNKKFJ5JXA2O5OHICMW3FFXLICPN5PP",
+          "sourceUrl": "https://web.archive.org/web/20210618083448/https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstatic-vs-unit-vs-integration-vs-e2e-tests&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstatic-vs-unit-vs-integration-vs-e2e-tests&output=json&limit=-1",
+      "latencyMs": 12224,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
       "target": "https://kentcdodds.com/blog/stop-being-a-junior",
       "status": "HIT",
@@ -3265,6 +5168,366 @@
       "ranAt": "2026-07-26T06:17:00Z",
       "repairedAt": "2026-07-26T06:17:00Z",
       "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-11-01T00:24:22Z",
+      "lastSeen": "2025-04-22T22:08:27Z",
+      "firstSeenRaw": "20201101002422",
+      "lastSeenRaw": "20250422220827",
+      "hits": [
+        {
+          "timestamp": "20201101002422",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "CIX7G3BJVWP4KQ2RYX5FPR25M5TDKZQJ",
+          "sourceUrl": "https://web.archive.org/web/20201101002422/https://kentcdodds.com/blog/super-simple-start-to-css-variables"
+        },
+        {
+          "timestamp": "20201101002423",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "CIX7G3BJVWP4KQ2RYX5FPR25M5TDKZQJ",
+          "sourceUrl": "https://web.archive.org/web/20201101002423/https://kentcdodds.com/blog/super-simple-start-to-css-variables/"
+        },
+        {
+          "timestamp": "20201101032044",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "CIX7G3BJVWP4KQ2RYX5FPR25M5TDKZQJ",
+          "sourceUrl": "https://web.archive.org/web/20201101032044/https://kentcdodds.com/blog/super-simple-start-to-css-variables"
+        },
+        {
+          "timestamp": "20201101032045",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "CIX7G3BJVWP4KQ2RYX5FPR25M5TDKZQJ",
+          "sourceUrl": "https://web.archive.org/web/20201101032045/https://kentcdodds.com/blog/super-simple-start-to-css-variables/"
+        },
+        {
+          "timestamp": "20201101062946",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-css-variables/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CIX7G3BJVWP4KQ2RYX5FPR25M5TDKZQJ",
+          "sourceUrl": "https://web.archive.org/web/20201101062946/https://kentcdodds.com/blog/super-simple-start-to-css-variables/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-css-variables&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-css-variables&output=json&limit=-1",
+      "latencyMs": 16501,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-04-09T14:07:54Z",
+      "lastSeen": "2026-05-15T02:15:46Z",
+      "firstSeenRaw": "20210409140754",
+      "lastSeenRaw": "20260515021546",
+      "hits": [
+        {
+          "timestamp": "20210409140754",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "3ONIUBHVYY4C6SFJAKCUYLFUSE5GXEQ2",
+          "sourceUrl": "https://web.archive.org/web/20210409140754/https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js"
+        },
+        {
+          "timestamp": "20210409140755",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "3ONIUBHVYY4C6SFJAKCUYLFUSE5GXEQ2",
+          "sourceUrl": "https://web.archive.org/web/20210409140755/https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js/"
+        },
+        {
+          "timestamp": "20210411000537",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "R2DGKOF2QV5BFSVB3Y3ZZVM22IH5FXMH",
+          "sourceUrl": "https://web.archive.org/web/20210411000537/https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js/"
+        },
+        {
+          "timestamp": "20210413041814",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "R2DGKOF2QV5BFSVB3Y3ZZVM22IH5FXMH",
+          "sourceUrl": "https://web.archive.org/web/20210413041814/https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js"
+        },
+        {
+          "timestamp": "20210413041814",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "R2DGKOF2QV5BFSVB3Y3ZZVM22IH5FXMH",
+          "sourceUrl": "https://web.archive.org/web/20210413041814/https://kentcdodds.com/blog/super-simple-start-to-es-modules-in-node-js/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-es-modules-in-node-js&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-es-modules-in-node-js&output=json&limit=-1",
+      "latencyMs": 91579,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-11-13T06:28:03Z",
+      "lastSeen": "2026-04-15T06:49:43Z",
+      "firstSeenRaw": "20201113062803",
+      "lastSeenRaw": "20260415064943",
+      "hits": [
+        {
+          "timestamp": "20201113062803",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "47GK7POKUHHIVSDAJUZ7ZJ3JTTU3XHJV",
+          "sourceUrl": "https://web.archive.org/web/20201113062803/https://kentcdodds.com/blog/super-simple-start-to-firebase-functions"
+        },
+        {
+          "timestamp": "20201113062804",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "47GK7POKUHHIVSDAJUZ7ZJ3JTTU3XHJV",
+          "sourceUrl": "https://web.archive.org/web/20201113062804/https://kentcdodds.com/blog/super-simple-start-to-firebase-functions/"
+        },
+        {
+          "timestamp": "20201113103316",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "47GK7POKUHHIVSDAJUZ7ZJ3JTTU3XHJV",
+          "sourceUrl": "https://web.archive.org/web/20201113103316/https://kentcdodds.com/blog/super-simple-start-to-firebase-functions"
+        },
+        {
+          "timestamp": "20201113103317",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "47GK7POKUHHIVSDAJUZ7ZJ3JTTU3XHJV",
+          "sourceUrl": "https://web.archive.org/web/20201113103317/https://kentcdodds.com/blog/super-simple-start-to-firebase-functions/"
+        },
+        {
+          "timestamp": "20201119224712",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-firebase-functions",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "IMCCY2WSSETQN3FQIHKBCOA3ULIPUYOU",
+          "sourceUrl": "https://web.archive.org/web/20201119224712/https://kentcdodds.com/blog/super-simple-start-to-firebase-functions"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-firebase-functions&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-firebase-functions&output=json&limit=-1",
+      "latencyMs": 38146,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-11-13T06:57:32Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20201113065732",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20201113065732",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "Q5MKNNRC3TD4PC7N54JD3SHT3DJV4ZHJ",
+          "sourceUrl": "https://web.archive.org/web/20201113065732/https://kentcdodds.com/blog/super-simple-start-to-netlify-functions"
+        },
+        {
+          "timestamp": "20201113065732",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "Q5MKNNRC3TD4PC7N54JD3SHT3DJV4ZHJ",
+          "sourceUrl": "https://web.archive.org/web/20201113065732/https://kentcdodds.com/blog/super-simple-start-to-netlify-functions/"
+        },
+        {
+          "timestamp": "20201113072845",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "Q5MKNNRC3TD4PC7N54JD3SHT3DJV4ZHJ",
+          "sourceUrl": "https://web.archive.org/web/20201113072845/https://kentcdodds.com/blog/super-simple-start-to-netlify-functions"
+        },
+        {
+          "timestamp": "20201113072846",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "Q5MKNNRC3TD4PC7N54JD3SHT3DJV4ZHJ",
+          "sourceUrl": "https://web.archive.org/web/20201113072846/https://kentcdodds.com/blog/super-simple-start-to-netlify-functions/"
+        },
+        {
+          "timestamp": "20201113103108",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-netlify-functions",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "Q5MKNNRC3TD4PC7N54JD3SHT3DJV4ZHJ",
+          "sourceUrl": "https://web.archive.org/web/20201113103108/https://kentcdodds.com/blog/super-simple-start-to-netlify-functions"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-netlify-functions&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-netlify-functions&output=json&limit=-1",
+      "latencyMs": 67601,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+      "target": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-05-07T17:42:35Z",
+      "lastSeen": "2026-04-15T07:34:17Z",
+      "firstSeenRaw": "20210507174235",
+      "lastSeenRaw": "20260415073417",
+      "hits": [
+        {
+          "timestamp": "20210507174235",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "Y5M6EVTOO4PQPPPC3UF3TF4U5DKPUVV7",
+          "sourceUrl": "https://web.archive.org/web/20210507174235/https://kentcdodds.com/blog/super-simple-start-to-remix"
+        },
+        {
+          "timestamp": "20210507174235",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "Y5M6EVTOO4PQPPPC3UF3TF4U5DKPUVV7",
+          "sourceUrl": "https://web.archive.org/web/20210507174235/https://kentcdodds.com/blog/super-simple-start-to-remix/"
+        },
+        {
+          "timestamp": "20210508080125",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "Y5M6EVTOO4PQPPPC3UF3TF4U5DKPUVV7",
+          "sourceUrl": "https://web.archive.org/web/20210508080125/https://kentcdodds.com/blog/super-simple-start-to-remix/"
+        },
+        {
+          "timestamp": "20210511003630",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "UYVE5Y5IGACNGNRRN6DP5GWPMCZG4ENC",
+          "sourceUrl": "https://web.archive.org/web/20210511003630/https://kentcdodds.com/blog/super-simple-start-to-remix"
+        },
+        {
+          "timestamp": "20210511003631",
+          "originalUrl": "https://kentcdodds.com/blog/super-simple-start-to-remix/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UYVE5Y5IGACNGNRRN6DP5GWPMCZG4ENC",
+          "sourceUrl": "https://web.archive.org/web/20210511003631/https://kentcdodds.com/blog/super-simple-start-to-remix/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-remix&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsuper-simple-start-to-remix&output=json&limit=-1",
+      "latencyMs": 32503,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/testing-implementation-details",
+      "target": "https://kentcdodds.com/blog/testing-implementation-details",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-07-23T05:09:09Z",
+      "lastSeen": "2026-05-30T22:04:13Z",
+      "firstSeenRaw": "20190723050909",
+      "lastSeenRaw": "20260530220413",
+      "hits": [
+        {
+          "timestamp": "20190723050909",
+          "originalUrl": "https://kentcdodds.com/blog/testing-implementation-details/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5OLFVO6DC7C3SIIX2DTE5Z4X7H7CJSQ3",
+          "sourceUrl": "https://web.archive.org/web/20190723050909/https://kentcdodds.com/blog/testing-implementation-details/"
+        },
+        {
+          "timestamp": "20190821160104",
+          "originalUrl": "https://kentcdodds.com/blog/testing-implementation-details/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4O4R2Y54HC6XPPYUOUYB4YUSFK64ZINX",
+          "sourceUrl": "https://web.archive.org/web/20190821160104/https://kentcdodds.com/blog/testing-implementation-details/"
+        },
+        {
+          "timestamp": "20190915181842",
+          "originalUrl": "https://kentcdodds.com/blog/testing-implementation-details/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FHRRAO3ULMOOGMGB5HK2XUKHORPUSD2O",
+          "sourceUrl": "https://web.archive.org/web/20190915181842/https://kentcdodds.com/blog/testing-implementation-details/"
+        },
+        {
+          "timestamp": "20190922204822",
+          "originalUrl": "https://kentcdodds.com/blog/testing-implementation-details/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JO4VVNZGOVBU2HRKSAZSQG6WW6FYXP5I",
+          "sourceUrl": "https://web.archive.org/web/20190922204822/https://kentcdodds.com/blog/testing-implementation-details/"
+        },
+        {
+          "timestamp": "20190928074326",
+          "originalUrl": "https://kentcdodds.com/blog/testing-implementation-details",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "QX6PXI72UPU5YL4DTHSIVZEKXSZXEZAI",
+          "sourceUrl": "https://web.archive.org/web/20190928074326/https://kentcdodds.com/blog/testing-implementation-details"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ftesting-implementation-details&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ftesting-implementation-details&output=json&limit=-1",
+      "latencyMs": 32912,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wayback-cdx",
@@ -3377,6 +5640,366 @@
     {
       "probe": "wayback-cdx",
       "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+      "target": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-11-05T18:12:01Z",
+      "lastSeen": "2026-03-08T23:50:19Z",
+      "firstSeenRaw": "20211105181201",
+      "lastSeenRaw": "20260308235019",
+      "hits": [
+        {
+          "timestamp": "20211105181201",
+          "originalUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "7HLMPJ2G74YNDPX4IBWHPV6T3ZDJG45N",
+          "sourceUrl": "https://web.archive.org/web/20211105181201/https://kentcdodds.com/blog/the-state-initializer-pattern"
+        },
+        {
+          "timestamp": "20211120230946",
+          "originalUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SYJ2NASMPWBSTA2N3ODFPD67RMZ46DSZ",
+          "sourceUrl": "https://web.archive.org/web/20211120230946/https://kentcdodds.com/blog/the-state-initializer-pattern"
+        },
+        {
+          "timestamp": "20211120231453",
+          "originalUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KZ6YEZTONBH5YEXBUIF5QNI2LTYLRIFT",
+          "sourceUrl": "https://web.archive.org/web/20211120231453/https://kentcdodds.com/blog/the-state-initializer-pattern"
+        },
+        {
+          "timestamp": "20211122180034",
+          "originalUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ELY7KIAQHYZPKC3T2JET573CXR223AES",
+          "sourceUrl": "https://web.archive.org/web/20211122180034/https://kentcdodds.com/blog/the-state-initializer-pattern"
+        },
+        {
+          "timestamp": "20211202064426",
+          "originalUrl": "https://kentcdodds.com/blog/the-state-initializer-pattern",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ON63KG4V55JA5DBX6RHUKXIXJ3ZKL2UX",
+          "sourceUrl": "https://web.archive.org/web/20211202064426/https://kentcdodds.com/blog/the-state-initializer-pattern"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-state-initializer-pattern&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-state-initializer-pattern&output=json&limit=-1",
+      "latencyMs": 34551,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "target": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-06-04T01:29:58Z",
+      "lastSeen": "2026-07-21T17:24:07Z",
+      "firstSeenRaw": "20210604012958",
+      "lastSeenRaw": "20260721172407",
+      "hits": [
+        {
+          "timestamp": "20210604012958",
+          "originalUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "6SMUKUYGEQP42FVTHGGH3KK6GKJTEVTK",
+          "sourceUrl": "https://web.archive.org/web/20210604012958/https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications"
+        },
+        {
+          "timestamp": "20210604012958",
+          "originalUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6SMUKUYGEQP42FVTHGGH3KK6GKJTEVTK",
+          "sourceUrl": "https://web.archive.org/web/20210604012958/https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications/"
+        },
+        {
+          "timestamp": "20210604013422",
+          "originalUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "6SMUKUYGEQP42FVTHGGH3KK6GKJTEVTK",
+          "sourceUrl": "https://web.archive.org/web/20210604013422/https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications"
+        },
+        {
+          "timestamp": "20210604013422",
+          "originalUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "6SMUKUYGEQP42FVTHGGH3KK6GKJTEVTK",
+          "sourceUrl": "https://web.archive.org/web/20210604013422/https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications/"
+        },
+        {
+          "timestamp": "20210606042524",
+          "originalUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "OKMJYTZQIIC776XDXJJAS6UJETXUQTYN",
+          "sourceUrl": "https://web.archive.org/web/20210606042524/https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-testing-trophy-and-testing-classifications&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-testing-trophy-and-testing-classifications&output=json&limit=-1",
+      "latencyMs": 27907,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+      "target": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-02-26T19:12:45Z",
+      "lastSeen": "2026-03-09T00:29:09Z",
+      "firstSeenRaw": "20210226191245",
+      "lastSeenRaw": "20260309002909",
+      "hits": [
+        {
+          "timestamp": "20210226191245",
+          "originalUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "XKNJAC6A3P6PKWEWXGD4ZQ5NJDAF33O7",
+          "sourceUrl": "https://web.archive.org/web/20210226191245/https://kentcdodds.com/blog/typescript-function-syntaxes"
+        },
+        {
+          "timestamp": "20210226191246",
+          "originalUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "XKNJAC6A3P6PKWEWXGD4ZQ5NJDAF33O7",
+          "sourceUrl": "https://web.archive.org/web/20210226191246/https://kentcdodds.com/blog/typescript-function-syntaxes/"
+        },
+        {
+          "timestamp": "20210227140103",
+          "originalUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KLX3GT2I4X5TTDZCS7HJ4BHBHGFIYIIY",
+          "sourceUrl": "https://web.archive.org/web/20210227140103/https://kentcdodds.com/blog/typescript-function-syntaxes/"
+        },
+        {
+          "timestamp": "20210227141316",
+          "originalUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "35ZUGBZNB4QNGMEZVS2J5NZXGFXANAKX",
+          "sourceUrl": "https://web.archive.org/web/20210227141316/https://kentcdodds.com/blog/typescript-function-syntaxes"
+        },
+        {
+          "timestamp": "20210227141317",
+          "originalUrl": "https://kentcdodds.com/blog/typescript-function-syntaxes/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "35ZUGBZNB4QNGMEZVS2J5NZXGFXANAKX",
+          "sourceUrl": "https://web.archive.org/web/20210227141317/https://kentcdodds.com/blog/typescript-function-syntaxes/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ftypescript-function-syntaxes&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ftypescript-function-syntaxes&output=json&limit=-1",
+      "latencyMs": 8309,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+      "target": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2020-08-04T14:10:29Z",
+      "lastSeen": "2026-03-08T23:24:53Z",
+      "firstSeenRaw": "20200804141029",
+      "lastSeenRaw": "20260308232453",
+      "hits": [
+        {
+          "timestamp": "20200804141029",
+          "originalUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "LZXFQUOTKTJX6PE5UCKPCSXPCTVIBC47",
+          "sourceUrl": "https://web.archive.org/web/20200804141029/https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates"
+        },
+        {
+          "timestamp": "20200804141110",
+          "originalUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LZXFQUOTKTJX6PE5UCKPCSXPCTVIBC47",
+          "sourceUrl": "https://web.archive.org/web/20200804141110/https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates/"
+        },
+        {
+          "timestamp": "20200814063807",
+          "originalUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "WLHKJYJMOAVJQHVRZNEW63ZVXF4GVWZQ",
+          "sourceUrl": "https://web.archive.org/web/20200814063807/https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates"
+        },
+        {
+          "timestamp": "20200816043029",
+          "originalUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "WLHKJYJMOAVJQHVRZNEW63ZVXF4GVWZQ",
+          "sourceUrl": "https://web.archive.org/web/20200816043029/https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates/"
+        },
+        {
+          "timestamp": "20200927063612",
+          "originalUrl": "https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "7Q763GBTNDD4CFDXI2HC472F26IZQ25S",
+          "sourceUrl": "https://web.archive.org/web/20200927063612/https://kentcdodds.com/blog/use-state-lazy-initialization-and-function-updates/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fuse-state-lazy-initialization-and-function-updates&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fuse-state-lazy-initialization-and-function-updates&output=json&limit=-1",
+      "latencyMs": 18675,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+      "target": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2019-09-28T07:43:07Z",
+      "lastSeen": "2026-04-15T07:18:29Z",
+      "firstSeenRaw": "20190928074307",
+      "lastSeenRaw": "20260415071829",
+      "hits": [
+        {
+          "timestamp": "20190928074307",
+          "originalUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "XYKZHI6E7AWF2ZHL2DNETSZEFS7YA7RC",
+          "sourceUrl": "https://web.archive.org/web/20190928074307/https://kentcdodds.com/blog/useeffect-vs-uselayouteffect"
+        },
+        {
+          "timestamp": "20190928074311",
+          "originalUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XYKZHI6E7AWF2ZHL2DNETSZEFS7YA7RC",
+          "sourceUrl": "https://web.archive.org/web/20190928074311/https://kentcdodds.com/blog/useeffect-vs-uselayouteffect/"
+        },
+        {
+          "timestamp": "20191010183953",
+          "originalUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "WFWP5L56ZT5SNWXE54XA6WX3ENXWDBZY",
+          "sourceUrl": "https://web.archive.org/web/20191010183953/https://kentcdodds.com/blog/useeffect-vs-uselayouteffect"
+        },
+        {
+          "timestamp": "20191010183958",
+          "originalUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WFWP5L56ZT5SNWXE54XA6WX3ENXWDBZY",
+          "sourceUrl": "https://web.archive.org/web/20191010183958/https://kentcdodds.com/blog/useeffect-vs-uselayouteffect/"
+        },
+        {
+          "timestamp": "20191225094305",
+          "originalUrl": "https://kentcdodds.com/blog/useeffect-vs-uselayouteffect",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "P6SBBKYBHXOISO33VT73WIZ76GDO6OPV",
+          "sourceUrl": "https://web.archive.org/web/20191225094305/https://kentcdodds.com/blog/useeffect-vs-uselayouteffect"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fuseeffect-vs-uselayouteffect&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fuseeffect-vs-uselayouteffect&output=json&limit=-1",
+      "latencyMs": 18804,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+      "target": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-01-27T14:31:41Z",
+      "lastSeen": "2026-03-22T19:53:00Z",
+      "firstSeenRaw": "20210127143141",
+      "lastSeenRaw": "20260322195300",
+      "hits": [
+        {
+          "timestamp": "20210127143141",
+          "originalUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "RTBIBZ6VT76DCGCMJR6CGSCRZNGLPMAF",
+          "sourceUrl": "https://web.archive.org/web/20210127143141/https://kentcdodds.com/blog/using-fetch-with-type-script"
+        },
+        {
+          "timestamp": "20210127143142",
+          "originalUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "RTBIBZ6VT76DCGCMJR6CGSCRZNGLPMAF",
+          "sourceUrl": "https://web.archive.org/web/20210127143142/https://kentcdodds.com/blog/using-fetch-with-type-script/"
+        },
+        {
+          "timestamp": "20210128225236",
+          "originalUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "RTBIBZ6VT76DCGCMJR6CGSCRZNGLPMAF",
+          "sourceUrl": "https://web.archive.org/web/20210128225236/https://kentcdodds.com/blog/using-fetch-with-type-script"
+        },
+        {
+          "timestamp": "20210128225237",
+          "originalUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "RTBIBZ6VT76DCGCMJR6CGSCRZNGLPMAF",
+          "sourceUrl": "https://web.archive.org/web/20210128225237/https://kentcdodds.com/blog/using-fetch-with-type-script/"
+        },
+        {
+          "timestamp": "20210130180309",
+          "originalUrl": "https://kentcdodds.com/blog/using-fetch-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "OR2B6UFMUEHMCHTZOV6I3OY7VII76WWY",
+          "sourceUrl": "https://web.archive.org/web/20210130180309/https://kentcdodds.com/blog/using-fetch-with-type-script"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fusing-fetch-with-type-script&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fusing-fetch-with-type-script&output=json&limit=-1",
+      "latencyMs": 4161,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
       "postUrl": "https://kentcdodds.com/blog/why-i-love-remix",
       "target": "https://kentcdodds.com/blog/why-i-love-remix",
       "status": "HIT",
@@ -3433,6 +6056,66 @@
       "ranAt": "2026-07-26T06:17:00Z",
       "repairedAt": "2026-07-26T06:17:00Z",
       "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+      "target": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-01-20T01:32:07Z",
+      "lastSeen": "2026-01-25T12:43:46Z",
+      "firstSeenRaw": "20210120013207",
+      "lastSeenRaw": "20260125124346",
+      "hits": [
+        {
+          "timestamp": "20210120013207",
+          "originalUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "RJ7NHQ3BA2SI4V2K4PFQYZ2JVYL7WRAC",
+          "sourceUrl": "https://web.archive.org/web/20210120013207/https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script"
+        },
+        {
+          "timestamp": "20210120013208",
+          "originalUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script/",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "digest": "RJ7NHQ3BA2SI4V2K4PFQYZ2JVYL7WRAC",
+          "sourceUrl": "https://web.archive.org/web/20210120013208/https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script/"
+        },
+        {
+          "timestamp": "20210120021108",
+          "originalUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script",
+          "statuscode": "301",
+          "mimetype": "text/html",
+          "digest": "RJ7NHQ3BA2SI4V2K4PFQYZ2JVYL7WRAC",
+          "sourceUrl": "https://web.archive.org/web/20210120021108/https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script"
+        },
+        {
+          "timestamp": "20210120021109",
+          "originalUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "RJ7NHQ3BA2SI4V2K4PFQYZ2JVYL7WRAC",
+          "sourceUrl": "https://web.archive.org/web/20210120021109/https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script/"
+        },
+        {
+          "timestamp": "20210122144046",
+          "originalUrl": "https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script/",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TWHIISWTWW5LZYM5BDDGEZD6CCFQ7NDP",
+          "sourceUrl": "https://web.archive.org/web/20210122144046/https://kentcdodds.com/blog/wrapping-react-use-state-with-type-script/"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwrapping-react-use-state-with-type-script&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwrapping-react-use-state-with-type-script&output=json&limit=-1",
+      "latencyMs": 17035,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "attempts": 1,
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "commoncrawl-referrals",

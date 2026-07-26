@@ -33,8 +33,8 @@
   "synthetic": false,
   "summary": {
     "hn-algolia": {
-      "HIT": 25,
-      "MISS": 1
+      "HIT": 45,
+      "MISS": 6
     },
     "wikipedia-exturlusage": {
       "HIT": 1,
@@ -1157,6 +1157,54 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/bringing-node-js-http-servers-to-cloudflare-workers",
+      "target": "https://blog.cloudflare.com/bringing-node-js-http-servers-to-cloudflare-workers",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3,
+      "hits": [
+        {
+          "objectID": "45167943",
+          "title": "Bringing Node.js HTTP Servers to Cloudflare Workers",
+          "url": "https://blog.cloudflare.com/bringing-node-js-http-servers-to-cloudflare-workers/",
+          "points": 6,
+          "num_comments": 3,
+          "author": "TechSquidTV",
+          "created_at": "2025-09-08T13:23:18Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45167943"
+        },
+        {
+          "objectID": "45174810",
+          "title": "Bringing Node.js HTTP Servers to Cloudflare Workers",
+          "url": "https://blog.cloudflare.com/bringing-node-js-http-servers-to-cloudflare-workers/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "twapi",
+          "created_at": "2025-09-08T22:20:59Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45174810"
+        },
+        {
+          "objectID": "45171089",
+          "title": "Bringing Node.js HTTPS servers to Cloudflare workers",
+          "url": "https://www.pib.gov.in/PressReleasePaghttps://blog.cloudflare.com/bringing-node-js-http-servers-to-cloudflare-workers/e.aspx?PRID=2156173&utm_source=perplexity",
+          "points": 2,
+          "num_comments": 0,
+          "author": "subhash_r_023",
+          "created_at": "2025-09-08T17:25:50Z",
+          "exactUrlMatch": false,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45171089"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fbringing-node-js-http-servers-to-cloudflare-workers&tags=story",
+      "latencyMs": 292,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/browser-run-for-ai-agents",
       "target": "https://blog.cloudflare.com/browser-run-for-ai-agents",
       "status": "HIT",
@@ -1182,6 +1230,109 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects",
+      "target": "https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "43613484",
+          "title": "DevWeek 2025",
+          "url": "https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "PranaFlux",
+          "created_at": "2025-04-07T16:54:41Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43613484"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fbuilding-ai-agents-with-mcp-authn-authz-and-durable-objects&tags=story",
+      "latencyMs": 275,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/cj-desai-why-i-joined-cloudflare",
+      "target": "https://blog.cloudflare.com/cj-desai-why-i-joined-cloudflare",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "41801160",
+          "title": "CJ Desai: Why I Joined Cloudflare as President of Product and Engineering",
+          "url": "https://blog.cloudflare.com/cj-desai-why-i-joined-cloudflare/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "jbredeche",
+          "created_at": "2024-10-10T17:31:35Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=41801160"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fcj-desai-why-i-joined-cloudflare&tags=story",
+      "latencyMs": 287,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/cloudflare-developer-platform-keeps-getting-better-faster-and-more-powerful",
+      "target": "https://blog.cloudflare.com/cloudflare-developer-platform-keeps-getting-better-faster-and-more-powerful",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fcloudflare-developer-platform-keeps-getting-better-faster-and-more-powerful&tags=story",
+      "latencyMs": 295,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025",
+      "target": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "43467448",
+          "title": "Cloudflare incident on March 21, 2025",
+          "url": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025/",
+          "points": 6,
+          "num_comments": 0,
+          "author": "realchaika",
+          "created_at": "2025-03-25T02:02:46Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43467448"
+        },
+        {
+          "objectID": "43476353",
+          "title": "Cloudflare incident on March 21, 2025",
+          "url": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025/",
+          "points": 4,
+          "num_comments": 0,
+          "author": "akyuu",
+          "created_at": "2025-03-25T21:45:11Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43476353"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fcloudflare-incident-march-21-2025&tags=story",
+      "latencyMs": 301,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026",
       "target": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026",
       "status": "HIT",
@@ -1203,6 +1354,57 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fcloudflare-outage-february-20-2026&tags=story",
       "latencyMs": 271,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/confidence-score-rubric",
+      "target": "https://blog.cloudflare.com/confidence-score-rubric",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fconfidence-score-rubric&tags=story",
+      "latencyMs": 294,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/connect-any-react-application-to-an-mcp-server-in-three-lines-of-code",
+      "target": "https://blog.cloudflare.com/connect-any-react-application-to-an-mcp-server-in-three-lines-of-code",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "44331707",
+          "title": "Connect any React application to an MCP server in three lines of code",
+          "url": "https://blog.cloudflare.com/connect-any-react-application-to-an-mcp-server-in-three-lines-of-code/",
+          "points": 3,
+          "num_comments": 0,
+          "author": "kmdupree",
+          "created_at": "2025-06-20T20:22:16Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44331707"
+        },
+        {
+          "objectID": "44310045",
+          "title": "Connect any React application to an MCP server in three lines of code",
+          "url": "https://blog.cloudflare.com/connect-any-react-application-to-an-mcp-server-in-three-lines-of-code/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "tzury",
+          "created_at": "2025-06-18T14:09:08Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44310045"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fconnect-any-react-application-to-an-mcp-server-in-three-lines-of-code&tags=story",
+      "latencyMs": 275,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1340,6 +1542,91 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025",
+      "target": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 4,
+      "hits": [
+        {
+          "objectID": "44862966",
+          "title": "From Googlebot to GPTBot: who's crawling your site in 2025",
+          "url": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-08-11T11:21:49Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44862966"
+        },
+        {
+          "objectID": "44754131",
+          "title": "From Googlebot to GPTBot: who's crawling your site in 2025",
+          "url": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "uneven9434",
+          "created_at": "2025-08-01T08:02:43Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44754131"
+        },
+        {
+          "objectID": "44436013",
+          "title": "From Googlebot to GPTBot: who's crawling your site in 2025",
+          "url": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-07-01T17:12:00Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44436013"
+        },
+        {
+          "objectID": "44442000",
+          "title": "From Googlebot to GPTBot: Who's Crawling Your Site in 2025",
+          "url": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-07-02T10:27:06Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44442000"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Ffrom-googlebot-to-gptbot-whos-crawling-your-site-in-2025&tags=story",
+      "latencyMs": 295,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/full-stack-development-on-cloudflare-workers",
+      "target": "https://blog.cloudflare.com/full-stack-development-on-cloudflare-workers",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "43621399",
+          "title": "Front end, back end, and database – now in one Cloudflare Worker",
+          "url": "https://blog.cloudflare.com/full-stack-development-on-cloudflare-workers/",
+          "points": 5,
+          "num_comments": 3,
+          "author": "creativedg",
+          "created_at": "2025-04-08T13:10:36Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43621399"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Ffull-stack-development-on-cloudflare-workers&tags=story",
+      "latencyMs": 298,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/gen13-launch",
       "target": "https://blog.cloudflare.com/gen13-launch",
       "status": "HIT",
@@ -1372,6 +1659,102 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fgen13-launch&tags=story",
       "latencyMs": 279,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/global-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks",
+      "target": "https://blog.cloudflare.com/global-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3,
+      "hits": [
+        {
+          "objectID": "43385472",
+          "title": "Global expansion in Generative AI: a year of growth, newcomers, and attacks",
+          "url": "https://blog.cloudflare.com/global-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "WaitWaitWha",
+          "created_at": "2025-03-17T05:36:59Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43385472"
+        },
+        {
+          "objectID": "43342221",
+          "title": "Generative AI's Growth: New Entrants, Accelerating Traffic, Rising Attacks",
+          "url": "https://blog.cloudflare.com/global-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-03-12T11:48:04Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43342221"
+        },
+        {
+          "objectID": "43320838",
+          "title": "Global Expansion in Gen AI: A Year of Growth, Newcomers, and Attacks",
+          "url": "https://blog.cloudflare.com/global-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-03-10T14:10:39Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43320838"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fglobal-expansion-in-generative-ai-a-year-of-growth-newcomers-and-attacks&tags=story",
+      "latencyMs": 297,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/how-we-make-sense-of-too-much-data",
+      "target": "https://blog.cloudflare.com/how-we-make-sense-of-too-much-data",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3,
+      "hits": [
+        {
+          "objectID": "42937593",
+          "title": "Over 700M events/second: How Cloudflare makes sense of too much data",
+          "url": "https://blog.cloudflare.com/how-we-make-sense-of-too-much-data/",
+          "points": 13,
+          "num_comments": 1,
+          "author": "caust1c",
+          "created_at": "2025-02-04T19:47:12Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=42937593"
+        },
+        {
+          "objectID": "42843323",
+          "title": "Over 700M events/second: How we make sense of too much data",
+          "url": "https://blog.cloudflare.com/how-we-make-sense-of-too-much-data/",
+          "points": 6,
+          "num_comments": 1,
+          "author": "jgrahamc",
+          "created_at": "2025-01-27T17:14:50Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=42843323"
+        },
+        {
+          "objectID": "45709841",
+          "title": "Over 700M events/second: How we make sense of too much data",
+          "url": "https://blog.cloudflare.com/how-we-make-sense-of-too-much-data/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "tamnd",
+          "created_at": "2025-10-26T07:39:18Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45709841"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fhow-we-make-sense-of-too-much-data&tags=story",
+      "latencyMs": 341,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1426,6 +1809,43 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/mcp-demo-day",
+      "target": "https://blog.cloudflare.com/mcp-demo-day",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "43859859",
+          "title": "MCP Demo Day: How 10 leading AI companies built MCP servers on Cloudflare",
+          "url": "https://blog.cloudflare.com/mcp-demo-day/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "jgrahamc",
+          "created_at": "2025-05-01T16:24:48Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43859859"
+        },
+        {
+          "objectID": "43891877",
+          "title": "MCP Demo Day: How 10 leading AI companies built MCP servers on Cloudflare",
+          "url": "https://blog.cloudflare.com/mcp-demo-day/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "nkk219",
+          "created_at": "2025-05-05T04:09:58Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43891877"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fmcp-demo-day&tags=story",
+      "latencyMs": 264,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
       "target": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
       "status": "HIT",
@@ -1473,6 +1893,57 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/nist-sp-1300-85",
+      "target": "https://blog.cloudflare.com/nist-sp-1300-85",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fnist-sp-1300-85&tags=story",
+      "latencyMs": 357,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/nodejs-workers-2025",
+      "target": "https://blog.cloudflare.com/nodejs-workers-2025",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "45484180",
+          "title": "A year of improving Node.js compatibility in Cloudflare Workers",
+          "url": "https://blog.cloudflare.com/nodejs-workers-2025/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "CharlesW",
+          "created_at": "2025-10-05T18:56:38Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45484180"
+        },
+        {
+          "objectID": "45381252",
+          "title": "A year of improving Node.js compatibility in Cloudflare Workers",
+          "url": "https://blog.cloudflare.com/nodejs-workers-2025/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "johtso",
+          "created_at": "2025-09-26T00:53:03Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45381252"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fnodejs-workers-2025&tags=story",
+      "latencyMs": 291,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/oauth-for-all",
       "target": "https://blog.cloudflare.com/oauth-for-all",
       "status": "HIT",
@@ -1494,6 +1965,54 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Foauth-for-all&tags=story",
       "latencyMs": 302,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/offline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior",
+      "target": "https://blog.cloudflare.com/offline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3,
+      "hits": [
+        {
+          "objectID": "43025054",
+          "title": "Christmas, Nye, and Lunar New Year Impact Global Internet Traffic",
+          "url": "https://blog.cloudflare.com/offline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-02-12T13:12:26Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43025054"
+        },
+        {
+          "objectID": "43052278",
+          "title": "Internet Slowdowns 2024-2025: Christmas, Nye, and Lunar New Year Affect Traffic",
+          "url": "https://blog.cloudflare.com/offline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-02-14T19:47:56Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43052278"
+        },
+        {
+          "objectID": "43013309",
+          "title": "Offline Together: How Christmas, NYE, and Lunar New Year Shape Online Behavior",
+          "url": "https://blog.cloudflare.com/offline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-02-11T14:47:40Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43013309"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Foffline-celebrations-how-christmas-nye-and-lunar-new-year-festivities-shape-online-behavior&tags=story",
+      "latencyMs": 273,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1548,6 +2067,84 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/payload-cms-workers",
+      "target": "https://blog.cloudflare.com/payload-cms-workers",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "45434366",
+          "title": "Payload on Workers: a full-fledged CMS, running on Cloudflare's stack",
+          "url": "https://blog.cloudflare.com/payload-cms-workers/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "chmaynard",
+          "created_at": "2025-10-01T04:58:34Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45434366"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fpayload-cms-workers&tags=story",
+      "latencyMs": 382,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/private-rate-limiting",
+      "target": "https://blog.cloudflare.com/private-rate-limiting",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "45786914",
+          "title": "Anonymous credentials: rate-limit bots and agents without compromising privacy",
+          "url": "https://blog.cloudflare.com/private-rate-limiting/",
+          "points": 104,
+          "num_comments": 64,
+          "author": "eleye",
+          "created_at": "2025-11-02T00:45:13Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45786914"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fprivate-rate-limiting&tags=story",
+      "latencyMs": 355,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/q1-2025-internet-disruption-summary",
+      "target": "https://blog.cloudflare.com/q1-2025-internet-disruption-summary",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "47938159",
+          "title": "Cloudflare Q1 2026 Internet disruption summary",
+          "url": "https://blog.cloudflare.com/q1-2026-internet-disruption-summary/",
+          "points": 4,
+          "num_comments": 0,
+          "author": "ErenayDev",
+          "created_at": "2026-04-28T18:05:55Z",
+          "exactUrlMatch": false,
+          "sourceUrl": "https://news.ycombinator.com/item?id=47938159"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fq1-2025-internet-disruption-summary&tags=story",
+      "latencyMs": 274,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/q1-2026-internet-disruption-summary",
       "target": "https://blog.cloudflare.com/q1-2026-internet-disruption-summary",
       "status": "HIT",
@@ -1569,6 +2166,60 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fq1-2026-internet-disruption-summary&tags=story",
       "latencyMs": 272,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/q2-2025-internet-disruption-summary",
+      "target": "https://blog.cloudflare.com/q2-2025-internet-disruption-summary",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fq2-2025-internet-disruption-summary&tags=story",
+      "latencyMs": 281,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/q3-2024-internet-disruption-summary",
+      "target": "https://blog.cloudflare.com/q3-2024-internet-disruption-summary",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "41984236",
+          "title": "Forced offline: the Q3 2024 Internet disruption summary",
+          "url": "https://blog.cloudflare.com/q3-2024-internet-disruption-summary/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "jgrahamc",
+          "created_at": "2024-10-29T14:34:10Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=41984236"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fq3-2024-internet-disruption-summary&tags=story",
+      "latencyMs": 429,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/q4-2024-internet-disruption-summary",
+      "target": "https://blog.cloudflare.com/q4-2024-internet-disruption-summary",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fq4-2024-internet-disruption-summary&tags=story",
+      "latencyMs": 287,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1634,6 +2285,43 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/serverless-atproto",
+      "target": "https://blog.cloudflare.com/serverless-atproto",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "44690472",
+          "title": "A walk through building serverless ATProto applications on Cloudflare",
+          "url": "https://blog.cloudflare.com/serverless-atproto/",
+          "points": 13,
+          "num_comments": 0,
+          "author": "galactus",
+          "created_at": "2025-07-26T01:25:26Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44690472"
+        },
+        {
+          "objectID": "44674414",
+          "title": "Walkthrough building serverless ATProto apps on Cloudflare's Developer Platform",
+          "url": "https://blog.cloudflare.com/serverless-atproto/",
+          "points": 4,
+          "num_comments": 0,
+          "author": "purlane",
+          "created_at": "2025-07-24T18:38:07Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=44674414"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fserverless-atproto&tags=story",
+      "latencyMs": 280,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/serverless-matrix-homeserver-workers",
       "target": "https://blog.cloudflare.com/serverless-matrix-homeserver-workers",
       "status": "HIT",
@@ -1655,6 +2343,43 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fserverless-matrix-homeserver-workers&tags=story",
       "latencyMs": 283,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/thirteen-new-mcp-servers-from-cloudflare",
+      "target": "https://blog.cloudflare.com/thirteen-new-mcp-servers-from-cloudflare",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "43860272",
+          "title": "Thirteen new MCP servers from Cloudflare you can use today",
+          "url": "https://blog.cloudflare.com/thirteen-new-mcp-servers-from-cloudflare/",
+          "points": 14,
+          "num_comments": 0,
+          "author": "emot",
+          "created_at": "2025-05-01T16:53:53Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43860272"
+        },
+        {
+          "objectID": "43877224",
+          "title": "Thirteen new MCP servers from Cloudflare you can use today",
+          "url": "https://blog.cloudflare.com/thirteen-new-mcp-servers-from-cloudflare/",
+          "points": 3,
+          "num_comments": 0,
+          "author": "iamflimflam1",
+          "created_at": "2025-05-03T06:25:08Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43877224"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fthirteen-new-mcp-servers-from-cloudflare&tags=story",
+      "latencyMs": 282,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "hn-algolia",
@@ -1745,6 +2470,43 @@
     {
       "probe": "hn-algolia",
       "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/workers-tracing-now-in-open-beta",
+      "target": "https://blog.cloudflare.com/workers-tracing-now-in-open-beta",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 2,
+      "hits": [
+        {
+          "objectID": "45733571",
+          "title": "Cloudflare Workers Automatic Tracing",
+          "url": "https://blog.cloudflare.com/workers-tracing-now-in-open-beta/",
+          "points": 5,
+          "num_comments": 0,
+          "author": "tanelpoder",
+          "created_at": "2025-10-28T14:47:38Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45733571"
+        },
+        {
+          "objectID": "45743101",
+          "title": "Workers automatic tracing, now in open beta",
+          "url": "https://blog.cloudflare.com/workers-tracing-now-in-open-beta/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "tuannx",
+          "created_at": "2025-10-29T05:49:55Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=45743101"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fworkers-tracing-now-in-open-beta&tags=story",
+      "latencyMs": 397,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
       "postUrl": "https://blog.cloudflare.com/workflow-diagrams",
       "target": "https://blog.cloudflare.com/workflow-diagrams",
       "status": "HIT",
@@ -1766,6 +2528,32 @@
       "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fworkflow-diagrams&tags=story",
       "latencyMs": 275,
       "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://blog.cloudflare.com/workflows-ga-production-ready-durable-execution",
+      "target": "https://blog.cloudflare.com/workflows-ga-production-ready-durable-execution",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "43611063",
+          "title": "Cloudflare Workflows is now GA: production-ready durable execution",
+          "url": "https://blog.cloudflare.com/workflows-ga-production-ready-durable-execution/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "creativedg",
+          "created_at": "2025-04-07T13:20:32Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=43611063"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fblog.cloudflare.com%2Fworkflows-ga-production-ready-durable-execution&tags=story",
+      "latencyMs": 348,
+      "ranAt": "2026-07-26T06:55:44Z",
+      "filledAt": "2026-07-26T06:55:44Z"
     },
     {
       "probe": "wikipedia-exturlusage",

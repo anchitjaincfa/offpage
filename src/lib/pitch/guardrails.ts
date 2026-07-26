@@ -15,6 +15,10 @@
  * A `block` ALWAYS carries at least one finding explaining itself. There is no
  * silent refusal anywhere in this module.
  */
+// Type-only namespace import: erased at compile time, so pinning `MIN_MATCH_SCORE` to the
+// matcher's literal does not drag BM25F into the client bundles that import this module.
+import type * as Matcher from "@/lib/matcher/match";
+
 import { findSuperlatives, findUnsourcedClaims } from "./claims";
 import {
   FOLLOW_UP_CANCELLING_EVENTS,
@@ -34,8 +38,23 @@ export { FOLLOW_UP_DELAY_BUSINESS_DAYS, MAX_FOLLOW_UPS };
 /** Product rule: "human approval required before every first send". */
 export const HUMAN_APPROVAL_REQUIRED_BEFORE_FIRST_SEND = true;
 
-/** Product rule: "min match score 75/100". Below this we refuse to pitch. */
-export const MIN_MATCH_SCORE = 75;
+/**
+ * Product rule: "min match score N/100". Below this we refuse to pitch.
+ *
+ * The value is OWNED by `MIN_PITCHABLE_SCORE` in `@/lib/matcher/match`, because the
+ * number is only meaningful against the scale the matcher produces: the rule was written
+ * as 75/100 when the composite was believed to span 0-100, and measurement showed it
+ * spanned 4-72 with nothing above 75 — the floor blocked every pitch that could ever be
+ * generated. The scale was recalibrated and the floor re-derived from the measured
+ * distribution; see `MIN_PITCHABLE_SCORE` for that distribution, the precision curve and
+ * the justification.
+ *
+ * Repeated as a literal rather than re-exported because client components import this
+ * module and must not pull the BM25F index into their bundle. The annotation pins it to
+ * the matcher's literal type, so the two cannot drift: change one without the other and
+ * this line stops compiling.
+ */
+export const MIN_MATCH_SCORE: typeof Matcher.MIN_PITCHABLE_SCORE = 35;
 
 /** Product rule: "max 10 new pitches per sender per business day". */
 export const MAX_NEW_PITCHES_PER_SENDER_PER_BUSINESS_DAY = 10;
@@ -115,7 +134,11 @@ const SOURCE_DOC = "docs/DEBATE_round2_product.md — Guardrails";
 /** The rule text quoted in findings. One entry per enforced literal. */
 export const GUARDRAIL_RULES = {
   approval: `Human approval required before every first send (${SOURCE_DOC}).`,
-  matchScore: `Minimum match score ${MIN_MATCH_SCORE}/100 (${SOURCE_DOC}).`,
+  // The doc states the floor as 75/100 against a 0-100 composite. The composite was
+  // measured to span 4-72, so 75 refused every pitch; the scale was recalibrated and the
+  // floor re-derived from the measured distribution. The rule is quoted with both numbers
+  // rather than silently showing a reviewer a figure the source document does not contain.
+  matchScore: `Minimum match score ${MIN_MATCH_SCORE}/100, recalibrated from the 75/100 stated in ${SOURCE_DOC} against a matcher scale that could not reach it (see MIN_PITCHABLE_SCORE).`,
   senderCap: `Maximum ${MAX_NEW_PITCHES_PER_SENDER_PER_BUSINESS_DAY} new pitches per sender per business day (${SOURCE_DOC}).`,
   outletCooldown: `Maximum 1 pitch per outlet per ${OUTLET_COOLDOWN_DAYS} days (${SOURCE_DOC}).`,
   contactCooldown: `Maximum 1 pitch per contact per ${CONTACT_COOLDOWN_DAYS} days (${SOURCE_DOC}).`,

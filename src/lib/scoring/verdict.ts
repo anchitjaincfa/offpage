@@ -11,7 +11,7 @@
  *                                              → NO_EVIDENCE_FOUND
  *   else                                       → INCOMPLETE
  *
- * Three rules are load-bearing and are the reason this file exists at all:
+ * Four rules are load-bearing and are the reason this file exists at all:
  *
  *  1. The probe list is NEVER hardcoded here. Everything is derived from `PROBE_SET_V1`
  *     via each probe's `verdictBearing` / `confidenceTier` metadata. Adding a probe to
@@ -22,6 +22,16 @@
  *     receipt denominator stays honest.
  *  3. `error` and `unsupported` are not misses. A verdict-bearing probe that errored
  *     means absence was never established, which is exactly what INCOMPLETE means.
+ *  4. Evidence that cannot be INSPECTED cannot carry a post to OBSERVED. A source that
+ *     answers "yes, there is a match" without returning the record is telling us
+ *     something, but it is not something a buyer can check, and OBSERVED is the verdict
+ *     we defend in front of a buyer. See `VerdictEvidence.synthesized`.
+ *
+ * THIS IS THE ONLY IMPLEMENTATION OF THESE RULES. `src/server/corpus/derive.ts` used to
+ * carry a second, independently written copy for the captured corpus; it now maps the
+ * corpus vocabulary onto `PostProbeOutcome` and calls straight into here. If a caller
+ * needs a case this does not cover, extend it here — a second copy of the product's most
+ * important rule is a second answer waiting to happen.
  */
 
 import { SCORING_POLICY_VERSION, type Verdict } from "@/contracts/audit";
@@ -31,17 +41,49 @@ import {
   type ProbeDescriptor,
   type ProbeId,
 } from "@/contracts/probes";
-import type { Evidence, ProbeResult } from "@/lib/probes/types";
+import type { ProbeResult } from "@/lib/probes/types";
 
 export { SCORING_POLICY_VERSION };
 
 /** Declaration order of the frozen probe set, used only to make output deterministic. */
 const PROBE_ORDER: readonly ProbeId[] = PROBE_SET_V1.map((probe) => probe.id);
 
-/** One probe's outcome for one post. `ProbeResult` carries no id, so it is paired here. */
+/**
+ * The only two things about a piece of evidence this policy reads.
+ *
+ * Deliberately a structural SUPERTYPE of `@/lib/probes/types`.`Evidence` so a live probe
+ * result can be passed through untouched, while a caller replaying a captured corpus can
+ * supply what it actually knows instead of fabricating `coverage`, `confidence` and
+ * `observedAt` values it never recorded.
+ */
+export interface VerdictEvidence {
+  /** True when the signal was plausibly created by the site owner (own HN submission). */
+  readonly selfCreated?: boolean;
+  /**
+   * True when the source reported a match but returned no inspectable record. Such
+   * evidence can support WEAK and can never support OBSERVED.
+   *
+   * `Evidence` from the probe contract cannot be synthesized — `hit` requires
+   * `NonEmpty<Evidence>` and every adapter builds real records — so it simply omits the
+   * flag. The captured corpus can and does contain HIT rows with an empty `hits` array,
+   * which is where this case comes from.
+   */
+  readonly synthesized?: boolean;
+}
+
+/**
+ * The shape of a probe outcome this policy reads. `ProbeResult` satisfies it
+ * structurally, so the probe runner keeps passing whole results.
+ */
+export interface VerdictProbeResult {
+  readonly status: ProbeResult["status"];
+  readonly evidence: readonly VerdictEvidence[];
+}
+
+/** One probe's outcome for one post. The result carries no id, so it is paired here. */
 export interface PostProbeOutcome {
   readonly probeId: ProbeId;
-  readonly result: ProbeResult;
+  readonly result: VerdictProbeResult;
 }
 
 export interface VerdictInput {
@@ -80,8 +122,16 @@ export interface VerdictReceipt {
   readonly verdictBearingApplicable: number;
   /** Total evidence items across verdict-bearing hits. Can exceed `hits`. */
   readonly evidenceCount: number;
-  /** Evidence items not flagged `selfCreated`. Zero here is what caps a post at WEAK. */
+  /**
+   * Evidence items not flagged `selfCreated`. Zero here, with `evidenceCount > 0`, is
+   * exactly the "every signal is the site's own doing" case that caps a post at WEAK.
+   */
   readonly independentEvidenceCount: number;
+  /**
+   * Independent evidence that also carries an inspectable record. This, not
+   * `independentEvidenceCount`, is what a high-confidence probe needs for OBSERVED.
+   */
+  readonly verifiableIndependentEvidenceCount: number;
   /** Verdict-bearing probes that were applicable but produced no completed result. */
   readonly incompleteProbeIds: readonly ProbeId[];
   /** One line explaining the branch taken. Persisted into `auditPostVerdicts.rationale`. */
@@ -102,7 +152,7 @@ const STATUS_RANK: Readonly<Record<ProbeResult["status"], number>> = {
 };
 
 /** `hit` and `miss` are the only statuses that establish anything. */
-function isCompleted(result: ProbeResult): boolean {
+function isCompleted(result: VerdictProbeResult): boolean {
   return result.status === "hit" || result.status === "miss";
 }
 
@@ -111,8 +161,17 @@ function isCompleted(result: ProbeResult): boolean {
  * separates OBSERVED from WEAK: an author's own Hacker News submission is a signal, but
  * it is not outside pickup.
  */
-function independentEvidence(evidence: readonly Evidence[]): readonly Evidence[] {
+function independentEvidence(
+  evidence: readonly VerdictEvidence[],
+): readonly VerdictEvidence[] {
   return evidence.filter((item) => item.selfCreated !== true);
+}
+
+/** Independent AND inspectable — the only evidence that can produce OBSERVED. */
+function verifiableEvidence(
+  evidence: readonly VerdictEvidence[],
+): readonly VerdictEvidence[] {
+  return independentEvidence(evidence).filter((item) => item.synthesized !== true);
 }
 
 /** Verdict-bearing probes among an intended set. Used for the evidence-confidence denominator. */
@@ -123,7 +182,7 @@ export function verdictBearingProbes(
 }
 
 export function computeVerdict(input: VerdictInput): VerdictReceipt {
-  const byProbe = new Map<ProbeId, ProbeResult>();
+  const byProbe = new Map<ProbeId, VerdictProbeResult>();
   for (const outcome of input.outcomes) {
     const existing = byProbe.get(outcome.probeId);
     if (
@@ -145,8 +204,11 @@ export function computeVerdict(input: VerdictInput): VerdictReceipt {
   let verdictBearingApplicable = 0;
   let evidenceCount = 0;
   let independentEvidenceCount = 0;
+  let verifiableIndependentEvidenceCount = 0;
   let observedProbeId: ProbeId | null = null;
   let weakProbeId: ProbeId | null = null;
+  let sawSynthesized = false;
+  let sawLowConfidence = false;
   let allApplicableMissed = true;
   const incompleteProbeIds: ProbeId[] = [];
 
@@ -186,12 +248,21 @@ export function computeVerdict(input: VerdictInput): VerdictReceipt {
     hits += 1;
     evidenceCount += result.evidence.length;
     const independent = independentEvidence(result.evidence);
+    const verifiable = verifiableEvidence(result.evidence);
     independentEvidenceCount += independent.length;
+    verifiableIndependentEvidenceCount += verifiable.length;
+    if (result.evidence.some((item) => item.synthesized === true)) {
+      sawSynthesized = true;
+    }
+    if (descriptor.confidenceTier === "low") sawLowConfidence = true;
 
+    // OBSERVED needs evidence that is independent AND inspectable. A high-confidence
+    // source saying "yes, there is a match" without returning the record cannot carry
+    // the verdict we defend in front of a buyer.
     if (
       observedProbeId === null &&
       descriptor.confidenceTier === "high" &&
-      independent.length > 0
+      verifiable.length > 0
     ) {
       observedProbeId = probeId;
     }
@@ -206,6 +277,7 @@ export function computeVerdict(input: VerdictInput): VerdictReceipt {
     verdictBearingApplicable,
     evidenceCount,
     independentEvidenceCount,
+    verifiableIndependentEvidenceCount,
     incompleteProbeIds,
   } as const;
 
@@ -218,11 +290,17 @@ export function computeVerdict(input: VerdictInput): VerdictReceipt {
   }
 
   if (weakProbeId !== null) {
-    const descriptor = getProbe(weakProbeId);
+    // Ordered most-specific-first: "it was all the site's own doing" is a stronger and
+    // more useful statement than "the source was low confidence", and an unverifiable
+    // record is a different failure from either.
     const cause =
       independentEvidenceCount === 0
         ? "every signal found was plausibly created by the site owner"
-        : `${descriptor.displayName} is a low-confidence source`;
+        : verifiableIndependentEvidenceCount === 0 && sawSynthesized
+          ? "every independent signal came from a source that returned no inspectable record"
+          : sawLowConfidence
+            ? `${getProbe(weakProbeId).displayName} is a low-confidence source`
+            : "no high-confidence source returned an independent, inspectable record";
     return { ...base, verdict: "WEAK", reason: `Signals were found, but ${cause}.` };
   }
 
@@ -236,13 +314,23 @@ export function computeVerdict(input: VerdictInput): VerdictReceipt {
     };
   }
 
-  const blocked =
-    incompleteProbeIds.length > 0
-      ? incompleteProbeIds.map((id) => getProbe(id).displayName).join(", ")
-      : "no verdict-bearing probe";
+  // Zero applicable verdict-bearing probes is its own story: not "something failed" but
+  // "nothing was ever pointed at this post". An empty denominator is the absence of an
+  // audit, not the absence of a link, and it must never read as NO_EVIDENCE_FOUND.
+  if (verdictBearingApplicable === 0) {
+    return {
+      ...base,
+      verdict: "INCOMPLETE",
+      reason:
+        "No verdict-bearing probe was applicable to this post, so nothing about its outside pickup was established.",
+    };
+  }
+
   return {
     ...base,
     verdict: "INCOMPLETE",
-    reason: `Absence was not established: ${blocked} did not complete.`,
+    reason: `Absence was not established: ${incompleteProbeIds
+      .map((id) => getProbe(id).displayName)
+      .join(", ")} did not complete.`,
   };
 }
