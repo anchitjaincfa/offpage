@@ -376,17 +376,22 @@ export async function buildOutboxQueue(
     const spokesperson = spokespersonFor(post, site);
     const keyClaim = keyClaimFrom(post.excerpt);
 
-    const matches = [...(matchLists[index] ?? [])]
-      .sort((a, b) => b.score - a.score)
+    const rankedMatches = [...(matchLists[index] ?? [])].sort(
+      (a, b) => b.score - a.score,
+    );
+    const matches = rankedMatches
       .filter((match) => !usedOutlets.has(match.opportunity.id))
       .slice(0, QUEUE_OUTLETS_PER_POST);
 
     if (matches.length === 0) {
+      // Two different facts, and they get two different sentences.
       skipped.push({
         postUrl: post.postUrl,
         title: post.title,
         reason:
-          "No outlet in the captured catalog cleared the matcher's relevance floor for this post, and a weak pairing is how a relevance-based programme turns into spam.",
+          rankedMatches.length === 0
+            ? "No outlet in the captured catalog cleared the matcher's relevance floor for this post, and a weak pairing is how a relevance-based programme turns into spam."
+            : `All ${rankedMatches.length} outlets matched to this post are already receiving a pitch for a higher-ranked candidate. One pitch per outlet is a hard rule, so this post waits rather than being the second email in the same inbox.`,
       });
       return;
     }
