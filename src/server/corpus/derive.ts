@@ -344,7 +344,9 @@ function buildCell(
   applicable: boolean,
   siteRegistrableDomain: string | null,
 ): ProbeCell {
-  const status: ProbeCellStatus = run?.status ?? "NOT_RUN";
+  // Corpus-side vocabulary (uppercase, includes NOT_RUN). `toCellStatus()` maps it
+  // to the lowercase four-state `ProbeCellStatus` the UI consumes.
+  const status: CorpusCellStatus = run?.status ?? "NOT_RUN";
   return {
     probeId: descriptor.id,
     descriptor,

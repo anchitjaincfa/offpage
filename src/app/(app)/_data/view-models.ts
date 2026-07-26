@@ -38,7 +38,6 @@
 
 import {
   SCORING_POLICY_VERSION,
-  type AuditState,
   type ChangepointResult,
   type GraveyardBucket,
   type Verdict,
@@ -47,7 +46,6 @@ import {
   CONTEXTUAL_PROBES,
   VERDICT_BEARING_PROBES,
   formatReceipt,
-  type ProbeId,
 } from "@/contracts/probes";
 import type { OpportunityKind } from "@/db/schema/growth";
 
@@ -55,7 +53,6 @@ import {
   MIN_MATCH_SCORE,
   OPPORTUNITIES_PER_POST,
   isUnverified,
-  type ContactSourceKind,
 } from "./labels";
 
 import {
@@ -71,224 +68,42 @@ import {
 /* The shapes we expect back from the derivation layer                        */
 /* ========================================================================== */
 
-export interface DerivedSiteSummary {
-  readonly slug: string;
-  readonly domain: string;
-  readonly name: string;
-  /** When the crawl + probe snapshot was captured. Rendered in the shell banner. */
-  readonly capturedAt: string;
-  readonly postCount: number;
-}
-
-export interface DerivedAuditScores {
-  readonly postsTotal: number;
-  readonly postsObserved: number;
-  readonly postsWeak: number;
-  readonly postsNoEvidence: number;
-  readonly postsIncomplete: number;
-  /** 0–100 share of posts with no observed external distribution. */
-  readonly invisibilityScore: number;
-  /** 0–100 — how much of the intended probe matrix actually completed. */
-  readonly evidenceConfidence: number;
-}
-
 /**
- * One monthly publishing bucket. `monthStart` is the first day of the month, UTC.
- *
- * TODO(integration): `DerivedAudit.cadence` must be a dense, ascending series with
- * a zero-post entry for months that had none — a sparse series draws a bar chart
- * that silently compresses a publishing gap into a narrow gutter.
+ * These now live in `@/contracts/views` and are re-exported here so existing
+ * import sites keep working. They moved because the dependency has to point one
+ * way: `src/server/corpus/derive.ts` produces these values, and a server module
+ * importing types out of an app-router `_data` folder is backwards.
  */
-export interface DerivedCadenceBucket {
-  readonly monthStart: string;
-  readonly posts: number;
-}
+export type {
+  ContactSourceKind,
+  DerivedAudit,
+  DerivedAuditScores,
+  DerivedCadenceBucket,
+  DerivedCorpusFile,
+  DerivedCorpusHealth,
+  DerivedMatch,
+  DerivedOpportunity,
+  DerivedPitchAngle,
+  DerivedPostVerdict,
+  DerivedProbeCell,
+  DerivedProbeCoverage,
+  DerivedSiteSummary,
+  ProbeCellStatus,
+} from "@/contracts/views";
 
-/**
- * Roll-up of one probe across the whole audit — drives the Overview probe table.
- *
- * TODO(integration): `DerivedAudit.probeCoverage` has no counterpart in
- * `contracts/fixtures.ts`; derive must aggregate it from `CorpusProbeRun.status`
- * (HIT → hits, MISS → completed-and-empty, ERROR → errors, BLOCKED → unsupported)
- * and emit one row per probe in `PROBE_SET_V1`, including probes that never ran.
- */
-export interface DerivedProbeCoverage {
-  readonly probeId: ProbeId;
-  readonly attempted: number;
-  readonly completed: number;
-  readonly hits: number;
-  readonly errors: number;
-  readonly unsupported: number;
-}
-
-export interface DerivedAudit {
-  readonly siteSlug: string;
-  readonly domain: string;
-  readonly siteName: string;
-  readonly capturedAt: string;
-  readonly discovery: {
-    readonly method: string;
-    readonly sourceUrl: string;
-    readonly robotsUrl?: string | null;
-  };
-  readonly state: AuditState;
-  readonly probeSetVersion: string;
-  readonly scoringPolicyVersion: string;
-  /**
-   * Buyer-confirmed AI rollout date. Structurally separate from `changepoint`
-   * and never inferred from it. `null` until the buyer supplies one.
-   *
-   * TODO(integration): this MUST stay `null` for the captured corpus. Deriving it
-   * from `changepoint.date` would collapse the two facts the product promises to
-   * keep apart, and the Overview renders it as a distinct annotation and tile.
-   */
-  readonly aiRolloutDate: string | null;
-  readonly scores: DerivedAuditScores;
-  readonly changepoint: ChangepointResult;
-  readonly cadence: readonly DerivedCadenceBucket[];
-  readonly probeCoverage: readonly DerivedProbeCoverage[];
-  readonly warnings: readonly string[];
-}
-
-/**
- * The four states a single `post × probe` cell can be in. `miss` means we looked.
- *
- * TODO(integration): `CorpusProbeRun.status` is `HIT | MISS | ERROR | BLOCKED`.
- * Derive lowercases it and maps BLOCKED → `unsupported`. `error` and `unsupported`
- * must never be folded into `miss`: the Evidence Map gives them separate visual
- * treatments precisely because they are separate claims.
- */
-export type ProbeCellStatus = "hit" | "miss" | "error" | "unsupported";
-
-export interface DerivedProbeCell {
-  readonly probeId: ProbeId;
-  readonly status: ProbeCellStatus;
-  readonly hitCount: number;
-  /** The exact URL queried. Rendered as the clickable evidence receipt. */
-  readonly queryUrl: string | null;
-  readonly observedAt: string | null;
-  /** Error code, rate-limit reason, or "credential not connected". */
-  readonly note: string | null;
-}
-
-/**
- * TODO(integration): `DerivedPostVerdict.pitchAngles` has no column in
- * `audit_post_verdicts` — only `pitchable_insight` does. Derive is expected to emit
- * up to three angles per post; the screen renders whatever it gets, and degrades to
- * an explicit "no angle was generated" panel on an empty array rather than inventing
- * one. Return `[]` rather than filler if the generator has not landed yet.
- */
-export interface DerivedPitchAngle {
-  readonly id: string;
-  readonly label: string;
-  readonly summary: string;
-  /** The concrete facts this angle stands on. Never empty in a shippable angle. */
-  readonly groundedIn: readonly string[];
-}
-
-export interface DerivedPostVerdict {
-  readonly postUrl: string;
-  readonly title: string;
-  readonly publishedAt: string | null;
-  readonly wordCount: number | null;
-  readonly excerpt: string | null;
-  readonly verdict: Verdict;
-  readonly hitCount: number;
-  /**
-   * Denominators for the receipt. Contextual probes are counted separately.
-   *
-   * TODO(integration): `audit_post_verdicts` carries a single `probes_completed`.
-   * That is not enough — `formatReceipt` needs the verdict-bearing count and the
-   * contextual count as two numbers, or the receipt regresses to the "/6 probes"
-   * phrasing `contracts/probes.ts` exists to prevent. Split it in derive.
-   */
-  readonly verdictBearingCompleted: number;
-  readonly contextualCompleted: number;
-  readonly promotionReadiness: number | null;
-  readonly commercialValue: number | null;
-  readonly graveyardBucket: GraveyardBucket | null;
-  readonly pitchableInsight: string | null;
-  readonly pitchAngles: readonly DerivedPitchAngle[];
-  /**
-   * TODO(integration): a precomputed count, so the ranked list can show a match
-   * count for all ~47 posts without the UI calling `getMatchesForPost` 47 times.
-   * The Recovery screen only fetches full match lists for the top 12.
-   */
-  readonly matchCount: number;
-  readonly cells: readonly DerivedProbeCell[];
-}
-
-export type { ContactSourceKind };
-
-export interface DerivedOpportunity {
-  readonly id: string;
-  readonly kind: OpportunityKind;
-  readonly name: string;
-  readonly publisher: string | null;
-  readonly homepageUrl: string | null;
-  readonly description: string | null;
-  readonly topics: readonly string[];
-  readonly categories: readonly string[];
-  /** Recent episode / issue titles. The matcher's most heavily weighted field. */
-  readonly recentTitles: readonly string[];
-  readonly audienceEstimate: number | null;
-  readonly authorityScore: number | null;
-  readonly guestLikelihood: number | null;
-  readonly difficultyTier: "accessible" | "moderate" | "competitive" | "elite" | null;
-  readonly lastPublishedAt: string | null;
-  readonly itemCount: number | null;
-  readonly contactEmail: string | null;
-  /**
-   * Provenance is mandatory: the URL that proves where the contact was found.
-   *
-   * TODO(integration): the podcast seed exposes `feedEnrichment.ownerEmail` plus the
-   * feed URL, which is `contactSourceKind: "feed_owner"` with the feed URL as
-   * `contactSourceUrl`. Never emit a `contactEmail` without a `contactSourceUrl` —
-   * both the Recovery cards and the catalog table render the pair as a unit and an
-   * unprovenanced address is exactly what the guardrails forbid.
-   */
-  readonly contactSourceUrl: string | null;
-  readonly contactSourceKind: ContactSourceKind | null;
-  /**
-   * Quote requests are illustrative. Labelled in the data AND in the UI.
-   *
-   * TODO(integration): `syntheticNote` should carry through the `note` string that
-   * `seed/opportunities/quote-requests.json` already sets on every record — the UI
-   * surfaces it as the tooltip on the "Illustrative" badge, so an empty note loses
-   * the explanation of *why* the record is not live.
-   */
-  readonly isSynthetic: boolean;
-  readonly syntheticNote: string | null;
-  readonly source: string;
-  readonly capturedAt: string | null;
-}
-
-export interface DerivedMatch {
-  readonly id: string;
-  readonly postUrl: string;
-  /** 0–100 composite. The guardrail engine refuses to pitch below 75. */
-  readonly score: number;
-  readonly rationale: string;
-  readonly matchedTerms: readonly string[];
-  readonly opportunity: DerivedOpportunity;
-}
-
-/**
- * TODO(integration): `blockedSources` maps to `CorpusManifest.blockedSources` and is
- * rendered verbatim in the persistent snapshot banner. Return `[]` rather than
- * omitting the field — the banner names what could not be captured on purpose.
- */
-export interface DerivedCorpusHealth {
-  readonly version: string;
-  readonly generatedAt: string;
-  readonly files: readonly {
-    readonly path: string;
-    readonly records: number;
-    readonly capturedAt?: string | null;
-    readonly live: boolean;
-  }[];
-  readonly blockedSources: readonly string[];
-}
+import type {
+  DerivedAudit,
+  DerivedCadenceBucket,
+  DerivedCorpusHealth,
+  DerivedMatch,
+  DerivedOpportunity,
+  DerivedPitchAngle,
+  DerivedPostVerdict,
+  DerivedProbeCell,
+  DerivedProbeCoverage,
+  DerivedSiteSummary,
+  ProbeCellStatus,
+} from "@/contracts/views";
 
 /* ========================================================================== */
 /* Presentation constants                                                     */
