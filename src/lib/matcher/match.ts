@@ -15,9 +15,11 @@
  * Two structural rules:
  *
  *  1. HARD GATE. An opportunity is not eligible at all unless at least one MEANINGFUL
- *     term matched its title or its categories. Without it, BM25F happily returns the
- *     least-bad document in the corpus for any query, and a spirituality podcast becomes
- *     a 40/100 "match" for a database post.
+ *     term from the post's title or topics matched its name, categories or recent item
+ *     titles. Without it, BM25F happily returns the least-bad document in the corpus for
+ *     any query, and a devotional podcast becomes a 4/100 "match" for a database post.
+ *     See `GATE_FIELDS` and `GATE_MIN_QUERY_WEIGHT` for what "meaningful" means and for
+ *     the measured cost of each part of the definition.
  *  2. The authority/difficulty ladder is a RE-RANK applied after relevance, never a
  *     multiplier into it. The reported score is pure relevance; `rankAdjustment` moves
  *     ordering only, by a bounded number of points, and is reported alongside.
@@ -155,9 +157,13 @@ export type PairOutcome =
 /* -------------------------------------------------------------------------- */
 
 /**
- * Overlap coefficient (|A ∩ B| / min(|A|,|B|)) over stemmed taxonomy tokens, rather than
- * Jaccard. A podcast listing eight iTunes genres should not be punished for breadth when
- * one of them is an exact hit on the post's two topics.
+ * Sørensen–Dice similarity (2|A ∩ B| / (|A| + |B|)) over stemmed taxonomy tokens.
+ *
+ * NOT the overlap coefficient. |A ∩ B| / min(|A|,|B|) was the first implementation and it
+ * is degenerate here: iTunes genre lists collapse to one or two useful tokens once the
+ * generic ones are removed, so a single shared token like "marketing" scored a perfect
+ * 1.0 and handed 20 points to every marketing-adjacent show in the catalogue. Dice gives
+ * that same match 0.33, which is about what one shared genre is worth.
  */
 export function taxonomyOverlap(
   postTopics: readonly string[],
@@ -179,8 +185,17 @@ export function taxonomyOverlap(
 
   let shared = 0;
   for (const token of a) if (b.has(token)) shared += 1;
-  return shared / Math.min(a.size, b.size);
+  return (2 * shared) / (a.size + b.size);
 }
+
+/**
+ * Laplace smoothing constant for the guest estimate. `guestEvidence` is a regex over at
+ * most eight recent episode titles, so it cannot establish 0% or 100%: devtools.fm is an
+ * interview show whose titles are bare guest names, and the pattern scored it 0/8. With
+ * α = 1, 0/8 becomes 0.10 and 8/8 becomes 0.90 — still ordered correctly, no longer
+ * asserting certainty a sample of eight cannot support.
+ */
+const GUEST_SMOOTHING = 1;
 
 export function guestComponent(opportunity: MatchOpportunity): number {
   if (opportunity.guestLikelihood !== null) {
@@ -188,7 +203,10 @@ export function guestComponent(opportunity: MatchOpportunity): number {
   }
   const evidence = opportunity.guestEvidence;
   if (evidence !== null && evidence.sampled > 0) {
-    return Math.min(1, evidence.matched / evidence.sampled);
+    return (
+      (evidence.matched + GUEST_SMOOTHING) /
+      (evidence.sampled + 2 * GUEST_SMOOTHING)
+    );
   }
   return UNKNOWN_GUEST_LIKELIHOOD;
 }
@@ -249,17 +267,59 @@ function buildSurfaceMap(post: MatchPost): ReadonlyMap<string, string> {
   return merged;
 }
 
-const GATE_FIELDS: readonly Bm25Field[] = ["title", "categories"];
+/**
+ * Where a match has to land to count.
+ *
+ * `recentTitles` is included, which is a deliberate widening of the spec's "category or
+ * title" wording. An episode title IS a title, and it is the strongest evidence a free
+ * catalogue gives us about what a show currently covers: in the eval set, devtools.fm's
+ * most recent episodes include one recorded with Cloudflare's own engineers, which is
+ * exactly what makes it the right target for a post about Cloudflare containers. With the
+ * narrow reading, that pairing was rejected outright and macro precision@5 was 0.23.
+ *
+ * `description` remains excluded, which is the actual point of the gate: a passing
+ * mention inside a 900-character marketing blurb proves nothing about coverage.
+ */
+const GATE_FIELDS: readonly Bm25Field[] = ["title", "categories", "recentTitles"];
 
-/** A term is meaningful if it is a phrase, or a non-generic word of three or more characters. */
-function meaningfulTerms(score: Bm25fScore): string[] {
+/**
+ * A gate term must come from the post's TITLE or its extracted TOPICS, not from the body
+ * excerpt. Anything the excerpt alone contributes establishes a mention, not a subject —
+ * "less than an hour of my own time" should not make a show about time management
+ * eligible. Excerpt-only terms still contribute to the lexical score; they just cannot
+ * open the gate on their own.
+ */
+const GATE_MIN_QUERY_WEIGHT = QUERY_WEIGHTS.topics;
+
+/**
+ * A term appearing in more than a quarter of the catalogue cannot establish relevance,
+ * whatever its idf works out to. This is the corpus-relative companion to the hand-written
+ * `GENERIC_MATCH_TERMS` list, and unlike the list it keeps working as the catalogue grows.
+ */
+const GATE_MAX_DOCUMENT_RATIO = 0.25;
+
+function isDiscriminative(index: Bm25fIndex, term: string): boolean {
+  if (GENERIC_MATCH_TERMS.has(term)) return false;
+  return index.documentRatio(term) <= GATE_MAX_DOCUMENT_RATIO;
+}
+
+/**
+ * The terms that satisfy the hard gate. Empty means the opportunity is not eligible at
+ * all — not "scored zero", not eligible.
+ */
+function meaningfulTerms(
+  score: Bm25fScore,
+  index: Bm25fIndex,
+  queryWeights: ReadonlyMap<string, number>,
+): string[] {
   const found: string[] = [];
   for (const field of GATE_FIELDS) {
     for (const term of score.fieldMatches[field]) {
       const isPhrase = term.includes(" ");
-      if (isPhrase || (term.length >= 3 && !GENERIC_MATCH_TERMS.has(term))) {
-        if (!found.includes(term)) found.push(term);
-      }
+      if (!isPhrase && term.length < 3) continue;
+      if ((queryWeights.get(term) ?? 0) < GATE_MIN_QUERY_WEIGHT) continue;
+      if (!isDiscriminative(index, term)) continue;
+      if (!found.includes(term)) found.push(term);
     }
   }
   return found;
@@ -297,11 +357,18 @@ export function buildRationale(args: {
   readonly score: Bm25fScore;
   readonly opportunity: MatchOpportunity;
   readonly surfaces: ReadonlyMap<string, string>;
+  readonly index: Bm25fIndex;
   readonly now: Date;
 }): { readonly rationale: string; readonly displayTerms: string[] } {
   const { score, opportunity, surfaces } = args;
 
-  const top = score.contributions.slice(0, RATIONALE_TERM_LIMIT);
+  // Quote only discriminative terms. The alternative is a rationale that reads "Covers
+  // 'than' and 'time'", which is what the first eval run actually produced.
+  const discriminative = score.contributions.filter((entry) =>
+    isDiscriminative(args.index, entry.term),
+  );
+  const ranked = discriminative.length > 0 ? discriminative : score.contributions;
+  const top = ranked.slice(0, RATIONALE_TERM_LIMIT);
   const displayTerms = top.map((entry) => surfaces.get(entry.term) ?? entry.term);
   const topTerms = new Set(top.map((entry) => entry.term));
 
@@ -369,12 +436,18 @@ export interface ScorePairInput {
   /** Reuse across a whole ranking pass; recomputed when omitted. */
   readonly query?: readonly QueryTerm[];
   readonly surfaces?: ReadonlyMap<string, string>;
+  readonly queryWeights?: ReadonlyMap<string, number>;
+}
+
+function weightsOf(query: readonly QueryTerm[]): ReadonlyMap<string, number> {
+  return new Map(query.map((term) => [term.term, term.weight]));
 }
 
 export function scorePair(input: ScorePairInput): PairOutcome {
   const { opportunity } = input;
   const query = input.query ?? buildPostQuery(input.post);
   const surfaces = input.surfaces ?? buildSurfaceMap(input.post);
+  const queryWeights = input.queryWeights ?? weightsOf(query);
 
   const lexical = input.index.scoreDocument(opportunity.id, query);
   if (lexical === null) {
@@ -385,13 +458,13 @@ export function scorePair(input: ScorePairInput): PairOutcome {
     };
   }
 
-  const gateTerms = meaningfulTerms(lexical);
+  const gateTerms = meaningfulTerms(lexical, input.index, queryWeights);
   if (gateTerms.length === 0) {
     return {
       eligible: false,
       opportunityId: opportunity.id,
       reason:
-        "No meaningful term matched the title or categories, so relevance was never established.",
+        "Hard gate: no distinctive term from the post title or topics matched this opportunity's name, categories or recent titles.",
     };
   }
 
@@ -415,6 +488,7 @@ export function scorePair(input: ScorePairInput): PairOutcome {
     score: lexical,
     opportunity,
     surfaces,
+    index: input.index,
     now: input.now,
   });
 
@@ -449,6 +523,7 @@ export function rankOpportunities(input: RankInput): MatchResult[] {
   const index = input.index ?? buildOpportunityIndex(input.opportunities);
   const query = buildPostQuery(input.post);
   const surfaces = buildSurfaceMap(input.post);
+  const queryWeights = weightsOf(query);
 
   const results: MatchResult[] = [];
   for (const opportunity of input.opportunities) {
@@ -459,6 +534,7 @@ export function rankOpportunities(input: RankInput): MatchResult[] {
       now: input.now,
       query,
       surfaces,
+      queryWeights,
     });
     if (outcome.eligible) {
       const { eligible: _eligible, ...result } = outcome;

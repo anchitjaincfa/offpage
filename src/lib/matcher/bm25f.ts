@@ -38,15 +38,45 @@
 /* -------------------------------------------------------------------------- */
 
 /**
- * A deliberately small English stopword list. Long lists start silently encoding topic
- * choices (dropping "data", "web"), which is how a lexical matcher quietly stops matching
- * the things it was built to match.
+ * FUNCTION WORDS ONLY — pronouns, auxiliaries, prepositions, determiners, degree adverbs
+ * and the bare numbers one/two/three.
+ *
+ * The restriction matters. A topical stopword list ("data", "web", "tools") silently
+ * encodes editorial choices and quietly stops a lexical matcher from matching the things
+ * it was built to match. A function-word list encodes only English grammar. The first
+ * eval run made the case for having one at all: without it, the top "matched terms" for
+ * a post about container runtimes were 'than', 'time' and 'each'.
  */
 const STOPWORDS: ReadonlySet<string> = new Set([
-  "a", "an", "and", "are", "as", "at", "be", "but", "by", "for", "from", "how",
-  "in", "into", "is", "it", "its", "of", "on", "or", "our", "so", "that", "the",
-  "their", "them", "then", "there", "these", "they", "this", "to", "was", "we", "were",
-  "what", "when", "which", "who", "why", "will", "with", "you", "your",
+  "a", "about", "above", "after", "again", "against", "all", "also", "am", "an", "and",
+  "any", "are", "as", "at", "be", "because", "been", "before", "being", "below",
+  "between", "both", "but", "by", "can", "cannot", "could", "did", "do", "does",
+  "doing", "don", "down", "during", "each", "else", "few", "for", "from", "further",
+  "had", "has", "have", "having", "he", "her", "here", "hers", "herself", "him",
+  "himself", "his", "how", "i", "if", "in", "into", "is", "it", "its", "itself",
+  "just", "me", "more", "most", "much", "many", "must", "my", "myself", "no", "nor",
+  "not", "now", "of", "off", "on", "once", "one", "only", "or", "other", "others",
+  "ought", "our", "ours", "ourselves", "out", "over", "own", "same", "shall", "she",
+  "should", "so", "some", "such", "than", "that", "the", "their", "theirs", "them",
+  "themselves", "then", "there", "these", "they", "this", "those", "three", "through",
+  "to", "too", "two", "under", "until", "up", "very", "was", "we", "were", "what",
+  "when", "where", "whether", "which", "while", "who", "whom", "why", "will", "with",
+  "would", "you", "your", "yours", "yourself", "yourselves",
+]);
+
+/**
+ * Tokens of one or two characters are dropped as noise ("re" from "they're", "vs", "3x")
+ * unless they are one of these, where the short form is the real name of the thing.
+ */
+const SHORT_ALLOWLIST: ReadonlySet<string> = new Set([
+  "ai",
+  "ux",
+  "go",
+  "ml",
+  "qa",
+  "db",
+  "vr",
+  "ar",
 ]);
 
 /**
@@ -125,15 +155,6 @@ function collapseDouble(stem: string): string {
   return stem;
 }
 
-/**
- * Lowercase → strip punctuation → split → drop stopwords and single characters →
- * expand aliases → suffix-strip.
- *
- * Note the ordering consequence: stopwords are removed BEFORE bigrams are formed, so
- * "state of the art" yields the bigram "state art". That is intentional (it makes
- * phrase matching robust to filler words) but it does mean a bigram is a proximity
- * signal, not a literal quoted phrase.
- */
 const SPLIT_PATTERN = /[^\p{L}\p{N}+#]+/u;
 
 export interface SurfaceToken {
@@ -143,12 +164,28 @@ export interface SurfaceToken {
   readonly surface: string;
 }
 
+/**
+ * Strip punctuation → split → drop stopwords and short noise → expand aliases →
+ * suffix-strip, keeping the original word alongside each token.
+ *
+ * Note the ordering consequence: stopwords are removed BEFORE bigrams are formed, so
+ * "state of the art" yields the bigram "state art". That is intentional (it makes phrase
+ * matching robust to filler words) but it does mean a bigram is a proximity signal, not a
+ * literal quoted phrase.
+ */
 export function tokenizeWithSurface(text: string): SurfaceToken[] {
   const cleaned = text.replace(/[‘’“”]/g, "");
   const out: SurfaceToken[] = [];
   for (const raw of cleaned.split(SPLIT_PATTERN)) {
     const lower = raw.toLowerCase();
-    if (lower.length <= 1 || STOPWORDS.has(lower)) continue;
+    if (STOPWORDS.has(lower)) continue;
+    if (
+      lower.length <= 2 &&
+      !SHORT_ALLOWLIST.has(lower) &&
+      !ALIASES.has(lower)
+    ) {
+      continue;
+    }
     const expansion = ALIASES.get(lower);
     if (expansion !== undefined) {
       for (const canonical of expansion) {
@@ -232,6 +269,12 @@ export const TF_REFERENCE = FIELD_BOOSTS.title;
 
 /** Phrase matches are a bonus, not a second vote — hence a fractional weight. */
 export const BIGRAM_WEIGHT = 0.5;
+
+/**
+ * How many query terms define a "complete" match when normalising to 0-1. See
+ * `Bm25fIndex.ceiling` for why this is capped rather than summed over the whole query.
+ */
+export const CEILING_TERM_LIMIT = 8;
 
 export interface OpportunityDocument {
   readonly id: string;
@@ -374,18 +417,38 @@ export class Bm25fIndex {
     return value;
   }
 
+  /** Share of documents containing a term. The corpus-relative version of "generic". */
+  documentRatio(term: string): number {
+    if (this.documents.length === 0) return 0;
+    return (this.documentFrequency.get(term) ?? 0) / this.documents.length;
+  }
+
   /**
-   * The divisor that turns a raw score into 0-1: every matchable query term appearing
-   * once in the document's title. Terms with df = 0 are skipped — see the file header.
+   * The divisor that turns a raw score into 0-1: the CEILING_TERM_LIMIT most valuable
+   * matchable query terms, each appearing once in the document's title.
+   *
+   * The limit is the important part. A 4,000-word post yields 60+ query terms, and
+   * requiring a document to cover all of them put every real match in the 0.15-0.30 band
+   * — the first eval run produced a top score of 21/100 for a podcast whose most recent
+   * episode was literally about the post's subject. Covering a post's eight most
+   * distinctive terms is what "this show covers this topic" actually looks like.
+   *
+   * Terms absent from the corpus (df = 0) are skipped: no document could match them, so
+   * charging every document for them would punish documents for the query's vocabulary.
    */
   private ceiling(query: readonly QueryTerm[]): number {
     const saturation = TF_REFERENCE / (K1 + TF_REFERENCE);
-    let total = 0;
+    const values: number[] = [];
     for (const term of query) {
       const idf = this.idf(term.term);
       if (idf === 0) continue;
-      total += term.weight * (term.isBigram ? BIGRAM_WEIGHT : 1) * idf * saturation;
+      values.push(
+        term.weight * (term.isBigram ? BIGRAM_WEIGHT : 1) * idf * saturation,
+      );
     }
+    values.sort((a, b) => b - a);
+    let total = 0;
+    for (const value of values.slice(0, CEILING_TERM_LIMIT)) total += value;
     return total;
   }
 

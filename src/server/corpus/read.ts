@@ -11,8 +11,7 @@
  * Nothing here throws on a missing or malformed file. A file that could not be
  * read becomes a `CorpusFileDiagnostic` with `status: "missing" | "invalid"` and
  * an empty collection, so `corpusHealth()` can tell the operator exactly which
- * part of the snapshot is absent instead of the page 500-ing. `seed/probes/` is
- * empty in the current snapshot, so this is the normal path, not an edge case.
+ * part of the snapshot is absent instead of the page 500-ing.
  */
 
 import { readFile, readdir, stat } from "node:fs/promises";
@@ -77,17 +76,33 @@ export interface LoadedProbeFile extends CorpusProbeFile {
   readonly probeRuns: readonly CorpusProbeRun[];
   /** Domain-scoped runs, kept apart so they never inflate a per-post receipt. */
   readonly domainRuns: readonly CorpusDomainProbeRun[];
+  /**
+   * The post URLs this capture actually probed — 25 per site, not the whole
+   * inventory. Load-bearing: a post outside this list was never looked at, and
+   * must read INCOMPLETE rather than "no evidence found".
+   */
+  readonly postsProbed: readonly string[];
+  readonly postsProbedCount: number;
   /** Probe ids in the file that PROBE_SET_V1 does not define. */
   readonly unknownProbeIds: readonly string[];
   /** Ids that were rewritten to their canonical PROBE_SET_V1 spelling. */
   readonly renamedProbeIds: readonly string[];
 }
 
+/**
+ * The frozen contract records `guestPatternHits` (how many recent titles named a
+ * guest) but not how many titles were sampled. The matcher needs both — 1/8 and
+ * 1/50 are very different claims — so the denominator is preserved here.
+ */
+export interface LoadedPodcast extends CorpusPodcast {
+  readonly guestPatternSampleSize?: number;
+}
+
 export interface CorpusPodcastFile {
   readonly capturedAt: string | null;
   readonly source?: string;
   readonly synthetic: boolean;
-  readonly podcasts: readonly CorpusPodcast[];
+  readonly podcasts: readonly LoadedPodcast[];
   /** Feeds that were fetched but did not parse. Surfaced by the ops panel. */
   readonly enrichmentFailures: readonly string[];
   readonly enrichmentAttempted: number;

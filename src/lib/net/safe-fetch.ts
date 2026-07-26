@@ -56,6 +56,13 @@ export interface RedirectHop {
   readonly status: number;
 }
 
+/**
+ * Byte buffer backed by a plain `ArrayBuffer`. Spelled out because `BodyInit` only
+ * accepts `ArrayBufferView<ArrayBuffer>`, and a bare `Uint8Array` defaults to the wider
+ * `ArrayBufferLike` (which includes `SharedArrayBuffer`) and is therefore rejected.
+ */
+export type Bytes = Uint8Array<ArrayBuffer>;
+
 export interface ResolvedAddress {
   readonly address: string;
   readonly family: number;
@@ -68,7 +75,7 @@ interface FetchSuccessShape {
   readonly finalUrl: string;
   readonly headers: Headers;
   /** Fully read, size-capped, already decompressed by undici. */
-  readonly bytes: Uint8Array;
+  readonly bytes: Bytes;
   readonly redirects: readonly RedirectHop[];
   readonly elapsedMs: number;
 }
@@ -385,7 +392,7 @@ export function bodyText(result: SafeFetchResult): string {
 }
 
 type CappedRead =
-  | { readonly kind: "bytes"; readonly bytes: Uint8Array }
+  | { readonly kind: "bytes"; readonly bytes: Bytes }
   | { readonly kind: "too_large"; readonly observed: number };
 
 /**
@@ -416,7 +423,7 @@ async function readCapped(response: Response, maxBytes: number): Promise<CappedR
     reader.releaseLock();
   }
 
-  const out = new Uint8Array(total);
+  const out: Bytes = new Uint8Array(total);
   let offset = 0;
   for (const chunk of chunks) {
     out.set(chunk, offset);

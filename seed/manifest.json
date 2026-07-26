@@ -1,0 +1,877 @@
+{
+  "product": "Offpage",
+  "corpusVersion": "0.1.0",
+  "generatedAt": "2026-07-26T06:32:28Z",
+  "captureDate": "2026-07-25",
+  "requiresApiKeys": false,
+  "userAgent": "OffpageBot/0.1 (+https://github.com/anchitjaincfa/offpage)",
+  "totals": {
+    "files": 9,
+    "sites": 3,
+    "posts": 170,
+    "probeRuns": 502,
+    "podcasts": 304,
+    "newsletters": 80,
+    "quoteRequests": 35,
+    "bytes": 1690437
+  },
+  "files": [
+    {
+      "path": "sites/cloudflare.json",
+      "kind": "site-inventory",
+      "records": 50,
+      "recordType": "posts",
+      "bytes": 25839,
+      "capturedAt": "2026-07-26T05:43:57Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": "https://blog.cloudflare.com/sitemap-posts.xml",
+      "method": "sitemap"
+    },
+    {
+      "path": "sites/kentcdodds.json",
+      "kind": "site-inventory",
+      "records": 60,
+      "recordType": "posts",
+      "bytes": 21798,
+      "capturedAt": "2026-07-26T05:43:53Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": "https://kentcdodds.com/blog/rss.xml",
+      "method": "rss"
+    },
+    {
+      "path": "sites/posthog.json",
+      "kind": "site-inventory",
+      "records": 60,
+      "recordType": "posts",
+      "bytes": 25920,
+      "capturedAt": "2026-07-26T05:43:53Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": "https://posthog.com/rss.xml",
+      "method": "rss"
+    },
+    {
+      "path": "probes/cloudflare.json",
+      "kind": "probe-results",
+      "records": 154,
+      "recordType": "probeRuns",
+      "bytes": 499640,
+      "capturedAt": "2026-07-26T06:07:16Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": null,
+      "method": "http probes"
+    },
+    {
+      "path": "probes/kentcdodds.json",
+      "kind": "probe-results",
+      "records": 174,
+      "recordType": "probeRuns",
+      "bytes": 243884,
+      "capturedAt": "2026-07-26T06:07:16Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": null,
+      "method": "http probes"
+    },
+    {
+      "path": "probes/posthog.json",
+      "kind": "probe-results",
+      "records": 174,
+      "recordType": "probeRuns",
+      "bytes": 261443,
+      "capturedAt": "2026-07-26T06:07:16Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": null,
+      "method": "http probes"
+    },
+    {
+      "path": "opportunities/podcasts.json",
+      "kind": "opportunity-inventory",
+      "records": 304,
+      "recordType": "podcasts",
+      "bytes": 514730,
+      "capturedAt": "2026-07-26T05:44:43Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": "iTunes Search API (https://itunes.apple.com/search) — no API key required",
+      "method": "itunes-search-api + rss"
+    },
+    {
+      "path": "opportunities/newsletters.json",
+      "kind": "opportunity-inventory",
+      "records": 80,
+      "recordType": "newsletters",
+      "bytes": 55020,
+      "capturedAt": "2026-07-26T06:01:55Z",
+      "provenance": "live-captured",
+      "synthetic": false,
+      "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
+      "method": "github-raw-markdown"
+    },
+    {
+      "path": "opportunities/quote-requests.json",
+      "kind": "opportunity-inventory",
+      "records": 35,
+      "recordType": "quoteRequests",
+      "bytes": 42163,
+      "capturedAt": "2026-07-25T00:00:00Z",
+      "provenance": "synthetic",
+      "synthetic": true,
+      "sourceUrl": null,
+      "method": "authored"
+    }
+  ],
+  "sites": [
+    {
+      "slug": "cloudflare",
+      "domain": "blog.cloudflare.com",
+      "sizeClass": "high-authority enterprise blog",
+      "posts": 50,
+      "oldestPost": "2024-10-10T13:00:00Z",
+      "newestPost": "2026-07-24T17:25:28Z",
+      "postsWithWordCount": 50,
+      "medianWordCount": 3867,
+      "discovery": "sitemap"
+    },
+    {
+      "slug": "kentcdodds",
+      "domain": "kentcdodds.com",
+      "sizeClass": "solo operator / indie blog",
+      "posts": 60,
+      "oldestPost": "2020-08-03T00:00:00Z",
+      "newestPost": "2026-03-16T00:00:00Z",
+      "postsWithWordCount": 0,
+      "medianWordCount": null,
+      "discovery": "rss"
+    },
+    {
+      "slug": "posthog",
+      "domain": "posthog.com",
+      "sizeClass": "mid-size B2B SaaS blog",
+      "posts": 60,
+      "oldestPost": "2026-02-18T00:00:00Z",
+      "newestPost": "2026-07-23T00:00:00Z",
+      "postsWithWordCount": 60,
+      "medianWordCount": 1964,
+      "discovery": "rss"
+    }
+  ],
+  "probes": {
+    "byProbeAcrossAllSites": {
+      "hn-algolia": {
+        "HIT": 37,
+        "MISS": 41
+      },
+      "wikipedia-exturlusage": {
+        "HIT": 2,
+        "MISS": 171
+      },
+      "wayback-cdx": {
+        "HIT": 74,
+        "MISS": 1
+      },
+      "commoncrawl-referrals": {
+        "HIT": 33,
+        "MISS": 140
+      },
+      "github-issues": {
+        "HIT": 3
+      }
+    },
+    "bySite": [
+      {
+        "site": "cloudflare",
+        "domain": "blog.cloudflare.com",
+        "postsProbed": 25,
+        "probeRuns": 154,
+        "summary": {
+          "hn-algolia": {
+            "HIT": 25,
+            "MISS": 1
+          },
+          "wikipedia-exturlusage": {
+            "HIT": 1,
+            "MISS": 50
+          },
+          "wayback-cdx": {
+            "HIT": 25
+          },
+          "commoncrawl-referrals": {
+            "HIT": 16,
+            "MISS": 35
+          },
+          "github-issues": {
+            "HIT": 1
+          }
+        },
+        "coverage": {
+          "perPostRequestProbes": {
+            "probes": [
+              "hn-algolia",
+              "wayback-cdx"
+            ],
+            "posts": 25,
+            "selection": "newest 25 posts in the inventory, by publishedAt descending",
+            "reason": "one HTTP request per post; capped to stay polite"
+          },
+          "perSiteRequestProbes": {
+            "probes": [
+              "wikipedia-exturlusage",
+              "commoncrawl-referrals"
+            ],
+            "posts": 50,
+            "selection": "every post in the inventory",
+            "reason": "a single domain-wide response covers all posts, so no extra requests were needed"
+          },
+          "domainOnlyProbes": {
+            "probes": [
+              "github-issues"
+            ],
+            "posts": 0
+          }
+        }
+      },
+      {
+        "site": "kentcdodds",
+        "domain": "kentcdodds.com",
+        "postsProbed": 25,
+        "probeRuns": 174,
+        "summary": {
+          "hn-algolia": {
+            "HIT": 8,
+            "MISS": 18
+          },
+          "wikipedia-exturlusage": {
+            "HIT": 1,
+            "MISS": 60
+          },
+          "wayback-cdx": {
+            "HIT": 25
+          },
+          "commoncrawl-referrals": {
+            "HIT": 9,
+            "MISS": 52
+          },
+          "github-issues": {
+            "HIT": 1
+          }
+        },
+        "coverage": {
+          "perPostRequestProbes": {
+            "probes": [
+              "hn-algolia",
+              "wayback-cdx"
+            ],
+            "posts": 25,
+            "selection": "newest 25 posts in the inventory, by publishedAt descending",
+            "reason": "one HTTP request per post; capped to stay polite"
+          },
+          "perSiteRequestProbes": {
+            "probes": [
+              "wikipedia-exturlusage",
+              "commoncrawl-referrals"
+            ],
+            "posts": 60,
+            "selection": "every post in the inventory",
+            "reason": "a single domain-wide response covers all posts, so no extra requests were needed"
+          },
+          "domainOnlyProbes": {
+            "probes": [
+              "github-issues"
+            ],
+            "posts": 0
+          }
+        }
+      },
+      {
+        "site": "posthog",
+        "domain": "posthog.com",
+        "postsProbed": 25,
+        "probeRuns": 174,
+        "summary": {
+          "hn-algolia": {
+            "HIT": 4,
+            "MISS": 22
+          },
+          "wikipedia-exturlusage": {
+            "MISS": 61
+          },
+          "wayback-cdx": {
+            "HIT": 24,
+            "MISS": 1
+          },
+          "commoncrawl-referrals": {
+            "HIT": 8,
+            "MISS": 53
+          },
+          "github-issues": {
+            "HIT": 1
+          }
+        },
+        "coverage": {
+          "perPostRequestProbes": {
+            "probes": [
+              "hn-algolia",
+              "wayback-cdx"
+            ],
+            "posts": 25,
+            "selection": "newest 25 posts in the inventory, by publishedAt descending",
+            "reason": "one HTTP request per post; capped to stay polite"
+          },
+          "perSiteRequestProbes": {
+            "probes": [
+              "wikipedia-exturlusage",
+              "commoncrawl-referrals"
+            ],
+            "posts": 60,
+            "selection": "every post in the inventory",
+            "reason": "a single domain-wide response covers all posts, so no extra requests were needed"
+          },
+          "domainOnlyProbes": {
+            "probes": [
+              "github-issues"
+            ],
+            "posts": 0
+          }
+        }
+      }
+    ]
+  },
+  "commonCrawlReferralMining": {
+    "headline": "This is the money signal for Offpage — named external referrers recovered from ref= / utm_source= query strings in Common Crawl CDX captures, per post path.",
+    "indexesUsed": [
+      "CC-MAIN-2026-25",
+      "CC-MAIN-2026-21",
+      "CC-MAIN-2026-17"
+    ],
+    "indexDiscovery": "https://index.commoncrawl.org/collinfo.json",
+    "paramsMined": [
+      "ref",
+      "utm_source",
+      "source",
+      "via",
+      "referrer",
+      "r"
+    ],
+    "fetchLog": [
+      {
+        "index": "CC-MAIN-2026-25",
+        "domain": "posthog.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=posthog.com%2F*&output=json",
+        "status": "200",
+        "bytes": 3562414,
+        "attempts": 1
+      },
+      {
+        "index": "CC-MAIN-2026-25",
+        "domain": "kentcdodds.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+        "status": "200",
+        "bytes": 125675,
+        "attempts": 1
+      },
+      {
+        "index": "CC-MAIN-2026-25",
+        "domain": "blog.cloudflare.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=blog.cloudflare.com%2F*&output=json",
+        "status": "200",
+        "cached": true
+      },
+      {
+        "index": "CC-MAIN-2026-21",
+        "domain": "posthog.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=posthog.com%2F*&output=json",
+        "status": "200",
+        "bytes": 3006326,
+        "attempts": 1
+      },
+      {
+        "index": "CC-MAIN-2026-21",
+        "domain": "kentcdodds.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+        "status": "200",
+        "bytes": 81920,
+        "attempts": 3
+      },
+      {
+        "index": "CC-MAIN-2026-21",
+        "domain": "blog.cloudflare.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=blog.cloudflare.com%2F*&output=json",
+        "status": "200",
+        "bytes": 5905748,
+        "attempts": 1
+      },
+      {
+        "index": "CC-MAIN-2026-17",
+        "domain": "posthog.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=posthog.com%2F*&output=json",
+        "status": "200",
+        "bytes": 458752,
+        "attempts": 4
+      },
+      {
+        "index": "CC-MAIN-2026-17",
+        "domain": "kentcdodds.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+        "status": "200",
+        "bytes": 112483,
+        "attempts": 1
+      },
+      {
+        "index": "CC-MAIN-2026-17",
+        "domain": "blog.cloudflare.com",
+        "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=blog.cloudflare.com%2F*&output=json",
+        "status": "200",
+        "bytes": 3095362,
+        "attempts": 1
+      }
+    ],
+    "perSite": [
+      {
+        "site": "cloudflare",
+        "domain": "blog.cloudflare.com",
+        "status": "HIT",
+        "recordsScanned": 25638,
+        "recordsWithQueryString": 589,
+        "distinctReferrerValues": 217,
+        "distinctExternalNamedReferrers": 171,
+        "referralParamsFound": {
+          "utm_source": 295,
+          "ref": 242,
+          "source": 1
+        },
+        "ccIndexesQueried": [
+          "CC-MAIN-2026-17",
+          "CC-MAIN-2026-21",
+          "CC-MAIN-2026-25"
+        ],
+        "postsWithReferralEvidence": 15,
+        "topExternalReferrers": [
+          {
+            "referrer": "chatgpt.com",
+            "param": "utm_source",
+            "captures": 28,
+            "distinctPostPaths": 25
+          },
+          {
+            "referrer": "betterdev.link",
+            "param": "utm_source",
+            "captures": 18,
+            "distinctPostPaths": 11
+          },
+          {
+            "referrer": "highscalability.com",
+            "param": "ref",
+            "captures": 15,
+            "distinctPostPaths": 14
+          },
+          {
+            "referrer": "fullstackbulletin.com",
+            "param": "utm_source",
+            "captures": 10,
+            "distinctPostPaths": 5
+          },
+          {
+            "referrer": "scotthelme.co.uk",
+            "param": "utm_source",
+            "captures": 9,
+            "distinctPostPaths": 8
+          },
+          {
+            "referrer": "thestack.technology",
+            "param": "ref",
+            "captures": 9,
+            "distinctPostPaths": 6
+          },
+          {
+            "referrer": "christopheblefari.ghost.io",
+            "param": "ref",
+            "captures": 8,
+            "distinctPostPaths": 4
+          },
+          {
+            "referrer": "webtechnology.news",
+            "param": "ref",
+            "captures": 8,
+            "distinctPostPaths": 4
+          },
+          {
+            "referrer": "runtime.news",
+            "param": "ref",
+            "captures": 7,
+            "distinctPostPaths": 6
+          },
+          {
+            "referrer": "www.bigdatanewsweekly.com",
+            "param": "utm_source",
+            "captures": 7,
+            "distinctPostPaths": 5
+          },
+          {
+            "referrer": "www.theunwindai.com",
+            "param": "utm_source",
+            "captures": 6,
+            "distinctPostPaths": 5
+          },
+          {
+            "referrer": "apisyouwonthate.com",
+            "param": "ref",
+            "captures": 5,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "follow.it",
+            "param": "utm_source",
+            "captures": 5,
+            "distinctPostPaths": 5
+          },
+          {
+            "referrer": "siliconsnark.com",
+            "param": "ref",
+            "captures": 5,
+            "distinctPostPaths": 5
+          },
+          {
+            "referrer": "www.programmerweekly.com",
+            "param": "utm_source",
+            "captures": 5,
+            "distinctPostPaths": 4
+          }
+        ]
+      },
+      {
+        "site": "kentcdodds",
+        "domain": "kentcdodds.com",
+        "status": "HIT",
+        "recordsScanned": 763,
+        "recordsWithQueryString": 80,
+        "distinctReferrerValues": 33,
+        "distinctExternalNamedReferrers": 23,
+        "referralParamsFound": {
+          "utm_source": 34,
+          "ref": 24
+        },
+        "ccIndexesQueried": [
+          "CC-MAIN-2026-17",
+          "CC-MAIN-2026-21",
+          "CC-MAIN-2026-25"
+        ],
+        "postsWithReferralEvidence": 8,
+        "topExternalReferrers": [
+          {
+            "referrer": "fullstackbulletin.com",
+            "param": "utm_source",
+            "captures": 4,
+            "distinctPostPaths": 4
+          },
+          {
+            "referrer": "blog.nexapp.ca",
+            "param": "ref",
+            "captures": 2,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "labnotes.org",
+            "param": "ref",
+            "captures": 2,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "blog.alexgilleran.com",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "blog.supermemory.ai",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "blog.tkssharma.com",
+            "param": "utm_source",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "chromaticblog.ghost.io",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "joebrady.codes",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "johnpapa.net",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "jsramblings.com",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "mikewhite.net",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "miniroll.app",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "neveroff.dev",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "ogfeed.com",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "qase.io",
+            "param": "ref",
+            "captures": 1,
+            "distinctPostPaths": 1
+          }
+        ]
+      },
+      {
+        "site": "posthog",
+        "domain": "posthog.com",
+        "status": "HIT",
+        "recordsScanned": 22054,
+        "recordsWithQueryString": 449,
+        "distinctReferrerValues": 87,
+        "distinctExternalNamedReferrers": 62,
+        "referralParamsFound": {
+          "utm_source": 382,
+          "ref": 42,
+          "r": 1
+        },
+        "ccIndexesQueried": [
+          "CC-MAIN-2026-17",
+          "CC-MAIN-2026-21",
+          "CC-MAIN-2026-25"
+        ],
+        "postsWithReferralEvidence": 7,
+        "topExternalReferrers": [
+          {
+            "referrer": "gouthamve.dev",
+            "param": "ref",
+            "captures": 4,
+            "distinctPostPaths": 4
+          },
+          {
+            "referrer": "news.openorg.fyi",
+            "param": "utm_source",
+            "captures": 4,
+            "distinctPostPaths": 4
+          },
+          {
+            "referrer": "newslepear.beehiiv.com",
+            "param": "utm_source",
+            "captures": 4,
+            "distinctPostPaths": 4
+          },
+          {
+            "referrer": "ideahub.beehiiv.com",
+            "param": "utm_source",
+            "captures": 3,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "lago.ghost.io",
+            "param": "ref",
+            "captures": 3,
+            "distinctPostPaths": 3
+          },
+          {
+            "referrer": "maxoxo.me",
+            "param": "ref",
+            "captures": 3,
+            "distinctPostPaths": 3
+          },
+          {
+            "referrer": "stormy.ai",
+            "param": "utm_source",
+            "captures": 3,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "www.opensourceceo.com",
+            "param": "utm_source",
+            "captures": 3,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "blog.elest.io",
+            "param": "ref",
+            "captures": 2,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "chatgpt.com",
+            "param": "utm_source",
+            "captures": 2,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "donaque.xyz",
+            "param": "ref",
+            "captures": 2,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "jobsbyculture.com",
+            "param": "ref",
+            "captures": 2,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "news.productnumbers.com",
+            "param": "utm_source",
+            "captures": 2,
+            "distinctPostPaths": 2
+          },
+          {
+            "referrer": "strategybreakdowns.com",
+            "param": "utm_source",
+            "captures": 2,
+            "distinctPostPaths": 1
+          },
+          {
+            "referrer": "toolkit.addy.codes",
+            "param": "utm_source",
+            "captures": 2,
+            "distinctPostPaths": 1
+          }
+        ]
+      }
+    ]
+  },
+  "opportunities": {
+    "podcasts": 304,
+    "podcastsEnriched": 93,
+    "podcastsEnrichmentOk": 92,
+    "podcastsWithOwnerEmail": 73,
+    "podcastsLikelyAcceptGuests": 21,
+    "newsletters": 80,
+    "newslettersOnSubstack": 9,
+    "quote-requests": 35
+  },
+  "sourceStatus": [
+    {
+      "source": "iTunes Search API",
+      "url": "https://itunes.apple.com/search",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "10 topic queries, 50 results each, all returned 200."
+    },
+    {
+      "source": "Podcast RSS feeds",
+      "url": "(per-show feedUrl)",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "93 feeds fetched at ~1 req/sec; 92 parsed OK, the rest returned non-200 (dead/moved feeds)."
+    },
+    {
+      "source": "HN Algolia",
+      "url": "https://hn.algolia.com/api/v1/search",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "No blocking observed."
+    },
+    {
+      "source": "Wikipedia exturlusage",
+      "url": "https://en.wikipedia.org/w/api.php",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "One domain-level call per site covers all posts."
+    },
+    {
+      "source": "Wayback CDX",
+      "url": "https://web.archive.org/cdx/search/cdx",
+      "status": "LIVE-SLOW",
+      "keyRequired": false,
+      "note": "Never blocked, but each CDX call takes 15-25s. A 45s curl timeout with 4 concurrent workers produced 43 spurious timeouts (curl exit 000); those were all re-run sequentially at a 120s timeout and every one resolved to a real HIT/MISS. Repaired runs carry repairedAt/repairAttempts. Lesson for the product: treat a Wayback timeout as 'unknown', never as 'no evidence'."
+    },
+    {
+      "source": "Common Crawl CDX",
+      "url": "https://index.commoncrawl.org/",
+      "status": "LIVE-WITH-FLAKINESS",
+      "keyRequired": false,
+      "note": "Frequent 502/504 under load; needed exponential backoff and retries, and three responses arrived truncated mid-line and had to be re-fetched. A production Offpage crawler MUST validate that the last CDX line parses."
+    },
+    {
+      "source": "GitHub issue search",
+      "url": "https://api.github.com/search/issues",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "Unauthenticated: 10 req/min and only the first 1000 results are reachable. Results are noisy — the query is a substring match so unrelated repos surface."
+    },
+    {
+      "source": "zudochkin/awesome-newsletters",
+      "url": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "305 links parsed."
+    },
+    {
+      "source": "jondot/awesome-weekly",
+      "url": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "status": "LIVE",
+      "keyRequired": false,
+      "note": "97 links parsed; list is old, many URLs are http:// and may 404."
+    },
+    {
+      "source": "HARO successors (Connectively / Featured / Qwoted / SourceBottle / Help a B2B Writer)",
+      "url": null,
+      "status": "BLOCKED",
+      "keyRequired": false,
+      "note": "NOT CAPTURED. All are email-only, login-gated or bot-blocked. seed/opportunities/quote-requests.json is therefore 100% synthetic and every record carries synthetic:true plus a note. Do not present these as real opportunities in the product."
+    },
+    {
+      "source": "blog.plausible.io",
+      "url": "https://blog.plausible.io/robots.txt",
+      "status": "DEAD",
+      "keyRequired": false,
+      "note": "Considered as a mid-size candidate; DNS does not resolve. Substituted posthog.com."
+    },
+    {
+      "source": "www.mattlayman.com",
+      "url": "https://www.mattlayman.com/robots.txt",
+      "status": "NO-SITEMAP",
+      "keyRequired": false,
+      "note": "Considered as the indie candidate; robots.txt has no Sitemap directive. Substituted kentcdodds.com."
+    }
+  ],
+  "knownLimitations": [
+    "kentcdodds.com posts have no wordCount: its RSS carries no content:encoded and post bodies are client-rendered. publishedAt is date-only in the feed and is normalised to 00:00:00Z.",
+    "posthog.com pubDate is also date-only (00:00:00Z) in the feed.",
+    "Common Crawl coverage is a sample, not a census — a MISS means 'no evidence in these three crawls', never 'nobody linked to it'.",
+    "Newsletter URLs from the awesome-lists were not liveness-checked; some are years stale.",
+    "GitHub issue search is a raw substring match and includes false positives.",
+    "hn-algolia and wayback-cdx cost one request per post and were run on the newest 25 posts per site. wikipedia-exturlusage and commoncrawl-referrals come from a single domain-wide response and were derived for EVERY post at no extra request cost. See probeCoverage inside each seed/probes/<slug>.json.",
+    "hn-algolia post queries use a free-text search of the post URL, so a hit is not guaranteed to be an exact-URL submission; each post-scope hit carries an exactUrlMatch boolean.",
+    "Wikipedia exturlusage matched 283 blog.cloudflare.com URLs at the domain level but only 1 of the 50 inventoried posts - Wikipedia cites older Cloudflare posts than the recent window captured here. The domain-level run retains all 283 as evidence."
+  ]
+}
