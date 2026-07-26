@@ -332,6 +332,7 @@ function meaningfulTerms(
 const RATIONALE_TERM_LIMIT = 3;
 
 function quoteList(terms: readonly string[]): string {
+  if (terms.length === 0) return "no distinctive terms";
   if (terms.length === 1) return `'${terms[0]}'`;
   if (terms.length === 2) return `'${terms[0]}' and '${terms[1]}'`;
   return `${terms.slice(0, -1).map((term) => `'${term}'`).join(", ")} and '${terms[terms.length - 1]}'`;

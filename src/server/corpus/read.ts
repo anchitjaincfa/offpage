@@ -286,6 +286,7 @@ const probeFileSchema = z.object({
   site: z.string().min(1),
   domain: z.string().nullable().optional(),
   capturedAt: isoString,
+  postsProbed: z.array(z.string()).default([]),
   probeRuns: z.array(probeRunSchema).default([]),
 });
 
@@ -521,18 +522,27 @@ function toProbeFile(raw: z.infer<typeof probeFileSchema>): LoadedProbeFile {
     });
   }
 
+  // Fall back to the URLs that actually carry a run, so a file without an
+  // explicit `postsProbed` list still reports its subset honestly.
+  const probed =
+    raw.postsProbed.length > 0
+      ? dedupe(raw.postsProbed)
+      : dedupe(probeRuns.map((run) => run.postUrl));
+
   return {
     site: raw.site,
     domain: opt(raw.domain),
     capturedAt: raw.capturedAt,
     probeRuns,
     domainRuns,
+    postsProbed: probed,
+    postsProbedCount: probed.length,
     unknownProbeIds: dedupe(unknown),
     renamedProbeIds: dedupe(renamed),
   };
 }
 
-function toPodcast(raw: z.infer<typeof podcastSchema>): CorpusPodcast {
+function toPodcast(raw: z.infer<typeof podcastSchema>): LoadedPodcast {
   // Everything below `feedEnrichment` is flattened up: the frozen contract
   // declares `description` / `recentEpisodeTitles` / `ownerEmail` /
   // `guestPatternHits` at the top level, the capture script nests them.
@@ -551,6 +561,7 @@ function toPodcast(raw: z.infer<typeof podcastSchema>): CorpusPodcast {
     recentEpisodeTitles: opt(parsed?.recentEpisodeTitles),
     ownerEmail: opt(parsed?.ownerEmail),
     guestPatternHits: opt(parsed?.guestPattern?.matchCount),
+    guestPatternSampleSize: opt(parsed?.guestPattern?.sampleSize),
   };
 }
 
@@ -870,4 +881,40 @@ export async function readCorpus(): Promise<CorpusSnapshot> {
     quoteRequests,
     files: diagnostics,
   };
+}
+
+/* -------------------------------------------------------------------------- */
+/* Cross-request memo                                                          */
+/* -------------------------------------------------------------------------- */
+
+let snapshotPromise: Promise<CorpusSnapshot> | null = null;
+
+/**
+ * `readCorpus()` memoised for the life of the process.
+ *
+ * Lives here rather than in `./load.ts` so that `./derive.ts` can use it without
+ * importing a `server-only` module — `derive.ts` is also loaded by `seed-db.ts`
+ * under `tsx`. `load.ts` layers React `cache()` on top of this for per-render
+ * deduplication.
+ *
+ * The snapshot is immutable and contains no tenant-specific data, so sharing it
+ * across requests on a warm Lambda is safe. A rejection clears the memo so the
+ * next call retries instead of serving a permanently poisoned promise.
+ */
+export function readCorpusCached(): Promise<CorpusSnapshot> {
+  if (!snapshotPromise) {
+    snapshotPromise = readCorpus().catch((error: unknown) => {
+      snapshotPromise = null;
+      throw error;
+    });
+  }
+  return snapshotPromise;
+}
+
+/**
+ * Drops the memo. Only useful in a long-running dev process after the seed files
+ * change on disk; production never needs it.
+ */
+export function invalidateCorpusCache(): void {
+  snapshotPromise = null;
 }

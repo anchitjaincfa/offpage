@@ -34,8 +34,15 @@ import type {
 /* Types                                                                       */
 /* -------------------------------------------------------------------------- */
 
-/** `NOT_RUN` is distinct from `MISS`: we never looked, so we found nothing out. */
-export type ProbeCellStatus = CorpusProbeRun["status"] | "NOT_RUN";
+/**
+ * `NOT_RUN` is distinct from `MISS`: we never looked, so we found nothing out.
+ *
+ * Named `CorpusCellStatus`, not `ProbeCellStatus`, to stay clearly distinct from
+ * the lowercase four-state `ProbeCellStatus` the UI consumes in
+ * `@/contracts/views` — these are the raw capture states, those are the
+ * presentation states.
+ */
+export type CorpusCellStatus = CorpusProbeRun["status"] | "NOT_RUN";
 
 export interface DerivedEvidence {
   /** A URL a human can open to check the claim. Always present. */
@@ -56,7 +63,7 @@ export interface DerivedEvidence {
 export interface ProbeCell {
   readonly probeId: ProbeId;
   readonly descriptor: ProbeDescriptor;
-  readonly status: ProbeCellStatus;
+  readonly status: CorpusCellStatus;
   /** The exact URL queried — the UI renders this as the receipt link. */
   readonly queryUrl: string | null;
   readonly evidence: readonly DerivedEvidence[];
