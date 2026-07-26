@@ -1,0 +1,735 @@
+{
+  "capturedAt": "2026-07-25T00:00:00Z",
+  "synthetic": true,
+  "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+  "liveCaptureAttempted": [
+    {
+      "source": "connectively.us",
+      "result": "not captured",
+      "reason": "HARO successor; queries delivered by email to registered sources only, no public feed"
+    },
+    {
+      "source": "featured.com",
+      "result": "not captured",
+      "reason": "question list requires an authenticated expert account"
+    },
+    {
+      "source": "qwoted.com",
+      "result": "not captured",
+      "reason": "login-gated; public pages bot-blocked"
+    },
+    {
+      "source": "sourcebottle.com",
+      "result": "not captured",
+      "reason": "email digest only; no public JSON/RSS endpoint"
+    },
+    {
+      "source": "helpab2bwriter.com",
+      "result": "not captured",
+      "reason": "email-only distribution"
+    }
+  ],
+  "count": 35,
+  "quoteRequests": [
+    {
+      "id": "qr-001",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "TechCrunch",
+      "journalistName": "Dana Whitfield",
+      "query": "Looking for product leaders who killed a feature that users actively asked for. Want the decision framework and what the churn actually looked like 90 days later.",
+      "topics": [
+        "product management",
+        "b2b saas",
+        "startup"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-29T23:59:59Z",
+      "deadlineDaysFromCapture": 4,
+      "requirements": "Named attribution, title + company, must have been VP Product or above at the time. 150-250 words.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-002",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "The Information",
+      "journalistName": "Marcus Oyelaran",
+      "query": "Reporting on the shift from seat-based to usage-based pricing at dev-tools companies. Need founders or CFOs who have made the switch and can share directional revenue impact.",
+      "topics": [
+        "b2b saas",
+        "devtools",
+        "pricing"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-31T23:59:59Z",
+      "deadlineDaysFromCapture": 6,
+      "requirements": "On the record. Directional numbers acceptable (percentages, not absolutes). Must be a company with >$1M ARR.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-003",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Ars Technica",
+      "journalistName": "Priya Raghunathan",
+      "query": "Post-quantum cryptography rollouts: seeking engineers who have shipped ML-KEM or ML-DSA into a production TLS stack. What broke?",
+      "topics": [
+        "security",
+        "cryptography",
+        "infrastructure"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-30T23:59:59Z",
+      "deadlineDaysFromCapture": 5,
+      "requirements": "Technical depth required. Willing to be quoted with employer named. Happy to do a 20-min call instead of written.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-004",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Smashing Magazine",
+      "journalistName": "Tomás Aguilar",
+      "query": "Writing a piece on testing philosophy in 2026. Want practitioners who abandoned a heavy unit-test suite for integration/E2E and can explain the tradeoff honestly.",
+      "topics": [
+        "testing",
+        "javascript",
+        "developer experience"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-03T23:59:59Z",
+      "deadlineDaysFromCapture": 9,
+      "requirements": "Written answers fine. Include a link to your own writing on the topic if you have one.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-005",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "CSS-Tricks",
+      "journalistName": "Nell Bergström",
+      "query": "Seeking front-end devs with real numbers on Core Web Vitals improvements after moving to a streaming/RSC architecture.",
+      "topics": [
+        "web performance",
+        "javascript",
+        "frontend"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-01T23:59:59Z",
+      "deadlineDaysFromCapture": 7,
+      "requirements": "Before/after LCP + INP numbers required. Screenshot of the field data is a plus.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-006",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Forbes",
+      "journalistName": "Grant Halloway",
+      "query": "Column on developer-led growth. Looking for marketing leaders at technical companies on why the traditional MQL funnel stopped working for them.",
+      "topics": [
+        "content marketing",
+        "b2b saas",
+        "growth"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-28T23:59:59Z",
+      "deadlineDaysFromCapture": 3,
+      "requirements": "Must be CMO/VP Marketing. Short bio + headshot. 100 words max per answer.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-007",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Search Engine Land",
+      "journalistName": "Iris Kowalczyk",
+      "query": "Story on how AI Overviews changed organic click-through for technical/documentation content. Need site owners with GSC data willing to share ranges.",
+      "topics": [
+        "seo",
+        "content marketing",
+        "ai"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-30T23:59:59Z",
+      "deadlineDaysFromCapture": 5,
+      "requirements": "GSC screenshots (can be anonymised). Site must get >50k organic sessions/mo.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-008",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "The Register",
+      "journalistName": "Colin Fairweather",
+      "query": "Chasing comment on the operational cost of running your own edge/CDN vs buying it. Anyone who has done the build-vs-buy math recently?",
+      "topics": [
+        "infrastructure",
+        "cloud",
+        "devops"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-29T23:59:59Z",
+      "deadlineDaysFromCapture": 4,
+      "requirements": "Can be on background if the numbers are specific. Prefer someone who has done both.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-009",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Product Hunt Daily",
+      "journalistName": "Sasha Vermeulen",
+      "query": "Round-up of analytics tooling for small teams. Want honest takes on what you actually stopped using and why.",
+      "topics": [
+        "b2b saas",
+        "product management",
+        "devtools"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-04T23:59:59Z",
+      "deadlineDaysFromCapture": 10,
+      "requirements": "Two to three sentences. Founder or IC both fine.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-010",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "VentureBeat",
+      "journalistName": "Aaron Delacroix",
+      "query": "Looking for engineering leaders on how AI coding assistants changed code review load. Especially interested in teams where review time went UP.",
+      "topics": [
+        "ai",
+        "developer experience",
+        "engineering management"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-31T23:59:59Z",
+      "deadlineDaysFromCapture": 6,
+      "requirements": "Named quote. Team size and stack. Anecdote preferred over opinion.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-011",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Wired",
+      "journalistName": "Jules Ferreira",
+      "query": "Feature on internet outage reporting. Seeking network engineers who have written a public post-mortem and can talk about the internal politics of publishing one.",
+      "topics": [
+        "infrastructure",
+        "security",
+        "engineering management"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-02T23:59:59Z",
+      "deadlineDaysFromCapture": 8,
+      "requirements": "Must have a published post-mortem you can link to. 20-min call.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-012",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Indie Hackers Newsletter",
+      "journalistName": "Bea Onwuka",
+      "query": "Solo founders: what is the smallest thing you shipped that produced the largest revenue jump? Numbers welcome, vanity metrics not.",
+      "topics": [
+        "indie hacker",
+        "startup",
+        "b2b saas"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-06T23:59:59Z",
+      "deadlineDaysFromCapture": 12,
+      "requirements": "MRR figure required (can be a range). Screenshot optional but boosts selection odds.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-013",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Fast Company",
+      "journalistName": "Ronan Beaumont",
+      "query": "Piece on remote-first engineering culture at scale. Want managers who tried and abandoned synchronous standups.",
+      "topics": [
+        "engineering management",
+        "startup",
+        "remote work"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-01T23:59:59Z",
+      "deadlineDaysFromCapture": 7,
+      "requirements": "Company of 50+ people. Named attribution.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-014",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "InfoQ",
+      "journalistName": "Hana Steinberg",
+      "query": "Looking for practitioners on SQLite-at-the-edge architectures — LiteFS, Turso, D1. Especially failure modes at scale.",
+      "topics": [
+        "databases",
+        "infrastructure",
+        "devtools"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-31T23:59:59Z",
+      "deadlineDaysFromCapture": 6,
+      "requirements": "Production experience only, no side projects. Technical detail expected.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-015",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Content Marketing Institute",
+      "journalistName": "Delia Marchetti",
+      "query": "Seeking content leads who measure distribution rather than publishing volume. What is on your dashboard?",
+      "topics": [
+        "content marketing",
+        "seo",
+        "b2b saas"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-03T23:59:59Z",
+      "deadlineDaysFromCapture": 9,
+      "requirements": "Name your actual metrics. A dashboard screenshot is ideal.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-016",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Stack Overflow Blog",
+      "journalistName": "Emeka Boateng",
+      "query": "How did your team decide between a monorepo and polyrepo in 2026, and would you make the same call again?",
+      "topics": [
+        "developer experience",
+        "devtools",
+        "engineering management"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-05T23:59:59Z",
+      "deadlineDaysFromCapture": 11,
+      "requirements": "Written, 200 words. Include repo count and team size.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-017",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Protocol Beat (newsletter)",
+      "journalistName": "Marta Lindqvist",
+      "query": "Sourcing comment on BGP security after recent route-leak incidents. Prefer people who operate an ASN.",
+      "topics": [
+        "security",
+        "infrastructure",
+        "networking"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-28T23:59:59Z",
+      "deadlineDaysFromCapture": 3,
+      "requirements": "Must operate or have operated a production ASN. Can be anonymous with verification.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-018",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "MarTech",
+      "journalistName": "Yusuf Rahimi",
+      "query": "Story on attribution after third-party cookie deprecation. Want marketers using server-side or first-party-only measurement.",
+      "topics": [
+        "content marketing",
+        "growth",
+        "analytics"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-30T23:59:59Z",
+      "deadlineDaysFromCapture": 5,
+      "requirements": "Named quote, company named. Willing to describe the stack.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-019",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Increment",
+      "journalistName": "Sophie Ardanuy",
+      "query": "Issue on incident response. Looking for anyone whose on-call rotation went from hell to humane — what specifically changed?",
+      "topics": [
+        "engineering management",
+        "devops",
+        "infrastructure"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-08T23:59:59Z",
+      "deadlineDaysFromCapture": 14,
+      "requirements": "Longer form (400-600 words) — this is a contributed-essay slot, not a quote.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-020",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "The New Stack",
+      "journalistName": "Bram Vos",
+      "query": "Seeking users of open-source product analytics who self-host. What does the operational burden actually look like?",
+      "topics": [
+        "b2b saas",
+        "devops",
+        "analytics"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-31T23:59:59Z",
+      "deadlineDaysFromCapture": 6,
+      "requirements": "Self-hosted only. Instance size + team headcount devoted to it.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-021",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Lenny's Newsletter (guest post pitch)",
+      "journalistName": "Editorial desk",
+      "query": "Open call: teardown-style pieces on a pricing or packaging change with the actual before/after data.",
+      "topics": [
+        "product management",
+        "b2b saas",
+        "pricing"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-15T23:59:59Z",
+      "deadlineDaysFromCapture": 21,
+      "requirements": "Full draft, not a pitch. Data must be real and shareable.",
+      "difficulty": "hard",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-022",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Business Insider",
+      "journalistName": "Nadine Okoro",
+      "query": "Reporting on developer-tool spend cuts. Want engineering or finance leaders who consolidated their SaaS stack this year.",
+      "topics": [
+        "b2b saas",
+        "devtools",
+        "startup"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-29T23:59:59Z",
+      "deadlineDaysFromCapture": 4,
+      "requirements": "Named. Approximate savings figure. No vendor-supplied quotes.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-023",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "A List Apart",
+      "journalistName": "Ivo Kruger",
+      "query": "Accessibility in component libraries — seeking maintainers who retrofitted a11y into an existing design system.",
+      "topics": [
+        "frontend",
+        "design",
+        "accessibility"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-07T23:59:59Z",
+      "deadlineDaysFromCapture": 13,
+      "requirements": "Written, with code examples. Public repo strongly preferred.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-024",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Hacker Noon",
+      "journalistName": "Zainab Al-Hassan",
+      "query": "Looking for indie devs monetising open source in 2026 — sponsorware, dual license, hosted. What actually paid?",
+      "topics": [
+        "indie hacker",
+        "open source",
+        "startup"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-04T23:59:59Z",
+      "deadlineDaysFromCapture": 10,
+      "requirements": "Revenue range required. Two to four paragraphs.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-025",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Modern Retail",
+      "journalistName": "Teddy Pashkov",
+      "query": "Sourcing DTC operators on headless commerce migrations that did NOT pay off.",
+      "topics": [
+        "ecommerce",
+        "web performance",
+        "startup"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-30T23:59:59Z",
+      "deadlineDaysFromCapture": 5,
+      "requirements": "Must be willing to say what went wrong on the record.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-026",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "SaaStr Blog",
+      "journalistName": "Corinne Bettencourt",
+      "query": "Seeking founders on their first enterprise deal — what the security review actually demanded.",
+      "topics": [
+        "b2b saas",
+        "security",
+        "startup"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-02T23:59:59Z",
+      "deadlineDaysFromCapture": 8,
+      "requirements": "ACV range. What compliance artifacts you had to produce.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-027",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Dev Interrupted (podcast + blog)",
+      "journalistName": "Kai Lindenbaum",
+      "query": "Guest slot: engineering leaders on measuring developer productivity without weaponising the metrics.",
+      "topics": [
+        "engineering management",
+        "developer experience",
+        "devtools"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-10T23:59:59Z",
+      "deadlineDaysFromCapture": 16,
+      "requirements": "45-min recorded conversation. Director+ level.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-028",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "The Verge",
+      "journalistName": "Ashlyn Moreau",
+      "query": "Comment wanted on browser-level AI features and what they do to web analytics accuracy.",
+      "topics": [
+        "analytics",
+        "ai",
+        "frontend"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-28T23:59:59Z",
+      "deadlineDaysFromCapture": 3,
+      "requirements": "Fast turnaround — same-day reply needed. Two sentences is fine.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-029",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Growth Unhinged (newsletter)",
+      "journalistName": "Editorial desk",
+      "query": "Looking for B2B teams who got real pipeline from podcast guesting. Want the tracking methodology, not just vibes.",
+      "topics": [
+        "content marketing",
+        "b2b saas",
+        "growth"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-06T23:59:59Z",
+      "deadlineDaysFromCapture": 12,
+      "requirements": "Show your attribution model. Named company.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-030",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Console.dev (newsletter)",
+      "journalistName": "Editorial desk",
+      "query": "Rolling call for developer tools to feature. Maintainers welcome to submit.",
+      "topics": [
+        "devtools",
+        "open source",
+        "developer experience"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-24T23:59:59Z",
+      "deadlineDaysFromCapture": 30,
+      "requirements": "Working tool, public docs, no waitlist-only products.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-031",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "TLDR Newsletter",
+      "journalistName": "Editorial desk",
+      "query": "Rolling submissions for technical deep-dives with original data or benchmarks.",
+      "topics": [
+        "devtools",
+        "infrastructure",
+        "ai"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-24T23:59:59Z",
+      "deadlineDaysFromCapture": 30,
+      "requirements": "Original analysis only. No vendor content marketing.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-032",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Nieman Lab",
+      "journalistName": "Owen Kirchner",
+      "query": "Looking for publishers on how AI crawlers changed their robots.txt and bot-blocking posture.",
+      "topics": [
+        "seo",
+        "security",
+        "content marketing"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-01T23:59:59Z",
+      "deadlineDaysFromCapture": 7,
+      "requirements": "Named organisation. Willing to share the robots.txt diff.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-033",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Sifted",
+      "journalistName": "Amara Diallo",
+      "query": "European SaaS founders on go-to-market differences vs the US. Especially anyone who tried US-first and retreated.",
+      "topics": [
+        "b2b saas",
+        "startup",
+        "growth"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-03T23:59:59Z",
+      "deadlineDaysFromCapture": 9,
+      "requirements": "EU-headquartered. Named quote.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-034",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Practical Ecommerce",
+      "journalistName": "Rosalind Tan",
+      "query": "Store owners: what did Core Web Vitals work actually do to your conversion rate?",
+      "topics": [
+        "ecommerce",
+        "web performance",
+        "seo"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-07-31T23:59:59Z",
+      "deadlineDaysFromCapture": 6,
+      "requirements": "Before/after CVR. Platform named.",
+      "difficulty": "easy",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    },
+    {
+      "id": "qr-035",
+      "synthetic": true,
+      "note": "SYNTHETIC / illustrative only. Not captured from any live source. HARO's successors (Connectively, Featured, Qwoted, SourceBottle, Help a B2B Writer) are email-only, login-gated or bot-blocked, so no zero-API-key public capture exists. Shapes and tone are modelled on real HARO-style queries; the outlet names are real publications but the journalists, queries and deadlines are invented and must never be presented to a user as a real opportunity.",
+      "outlet": "Software Engineering Daily",
+      "journalistName": "Jonah Rittenberg",
+      "query": "Guest booking: episodes on observability cost control. Prefer practitioners over vendors.",
+      "topics": [
+        "devops",
+        "infrastructure",
+        "engineering management"
+      ],
+      "postedAt": "2026-07-25T00:00:00Z",
+      "deadline": "2026-08-14T23:59:59Z",
+      "deadlineDaysFromCapture": 20,
+      "requirements": "60-min recorded interview. No product pitches.",
+      "difficulty": "medium",
+      "responseMethod": "email-via-platform",
+      "sourcePlatform": "synthetic (HARO-style)"
+    }
+  ]
+}
