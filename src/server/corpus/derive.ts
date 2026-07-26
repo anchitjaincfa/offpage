@@ -191,11 +191,19 @@ const REFERRING_URL_KEYS = [
   "referringUrl",
   "referrerUrl",
   "refUrl",
-  "sourceUrl",
-  "html_url",
   "permalink",
   "pageUrl",
 ] as const;
+
+/**
+ * The page that carries the link. For Hacker News and Wikipedia this is exactly
+ * right — `sourceUrl` is the HN item or the Wikipedia article.
+ *
+ * Used only as a fallback, and only when the record carries no `referrer` token:
+ * for Common Crawl `sourceUrl` is the *index query* we issued, so promoting it
+ * to "referring domain" would label every referral `commoncrawl.org`.
+ */
+const CONTAINING_PAGE_KEYS = ["sourceUrl", "html_url"] as const;
 
 const REFERRING_DOMAIN_KEYS = [
   "referringDomain",
@@ -204,8 +212,10 @@ const REFERRING_DOMAIN_KEYS = [
   "host",
   "hostname",
   "domain",
-  "referrer",
 ] as const;
+
+/** The raw referral token (`ref=` / `utm_source=` value), which is often not a domain. */
+const REFERRER_TOKEN_KEYS = ["referrer", "utmSource", "ref"] as const;
 
 const LABEL_KEYS = ["title", "name", "label", "page", "referrer"] as const;
 
@@ -244,28 +254,71 @@ export function registrableDomainOf(value: string | undefined): string | null {
   return getDomain(value);
 }
 
+/**
+ * The site's brand word, taken from its registrable domain (`posthog.com` →
+ * `posthog`).
+ *
+ * Needed because a referral token is frequently a campaign name rather than a
+ * host: `posthog-newsletter` on posthog.com and `kentcdodds` on kentcdodds.com
+ * are the site's own distribution, but neither parses as a domain, so the
+ * eTLD+1 comparison alone would wave them through as third-party pickup.
+ *
+ * Guarded at four characters so a short brand cannot start matching unrelated
+ * tokens by coincidence.
+ */
+function brandToken(registrableDomain: string | null): string | null {
+  if (!registrableDomain) return null;
+  const label = registrableDomain.split(".")[0]?.toLowerCase() ?? "";
+  return label.length >= 4 ? label : null;
+}
+
+function normalizeToken(value: string): string {
+  return value.toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
 function toEvidence(
   hit: Record<string, unknown>,
   fallbackUrl: string,
   siteRegistrableDomain: string | null,
 ): DerivedEvidence {
   const sourceUrl = firstString(hit, SOURCE_URL_KEYS) ?? fallbackUrl;
-  const referringUrl = firstString(hit, REFERRING_URL_KEYS);
-  const referringDomainRaw = firstString(hit, REFERRING_DOMAIN_KEYS);
+  const referrerToken = firstString(hit, REFERRER_TOKEN_KEYS);
+  const referringUrl =
+    firstString(hit, REFERRING_URL_KEYS) ??
+    // Only trust the containing page when there is no referral token to explain.
+    (referrerToken ? undefined : firstString(hit, CONTAINING_PAGE_KEYS));
+
   const referringDomain =
-    registrableDomainOf(referringDomainRaw) ??
+    registrableDomainOf(firstString(hit, REFERRING_DOMAIN_KEYS)) ??
+    registrableDomainOf(referrerToken) ??
     registrableDomainOf(referringUrl) ??
     undefined;
 
   const explicitFlag = firstBoolean(hit, SELF_CREATED_FLAG_KEYS);
-  // The Common Crawl referral miner records this: a `ref=` value that is the
-  // site's own marketing plumbing (`newsletter`, `footer`, …) rather than a
-  // third party. False means "this is not an external domain", i.e. self-ish.
-  const looksExternal = firstBoolean(hit, ["looksLikeExternalDomain"]);
+
+  /**
+   * The Common Crawl referral miner sets `isNamedSource: false` for values that
+   * are the site's own marketing plumbing (`newsletter`, `email`, `footer`, …)
+   * rather than a third party.
+   *
+   * NOT `looksLikeExternalDomain`, which only asks whether the value is
+   * domain-SHAPED. 28 of the 57 captured referrals — `weeklyfoo`,
+   * `tldrnewsletter`, `twir` — are real external newsletters whose tokens are
+   * bare names, and treating those as self-created would erase the single
+   * strongest signal this product has.
+   */
+  const namedSource = firstBoolean(hit, ["isNamedSource"]);
+
+  const brand = brandToken(siteRegistrableDomain);
+  const tokenIsOwnBrand =
+    brand !== null &&
+    referrerToken !== undefined &&
+    normalizeToken(referrerToken).includes(brand);
 
   const selfCreated =
     explicitFlag === true ||
-    looksExternal === false ||
+    namedSource === false ||
+    tokenIsOwnBrand ||
     (siteRegistrableDomain !== null &&
       referringDomain !== undefined &&
       referringDomain === siteRegistrableDomain);
