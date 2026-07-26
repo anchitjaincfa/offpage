@@ -54,9 +54,9 @@ export const NAV_ITEMS: readonly NavItem[] = [
     icon: "opportunities",
     status: "ready",
   },
-  { href: "/outbox", label: "Outbox", icon: "outbox", status: "planned" },
-  { href: "/placements", label: "Placements", icon: "placements", status: "planned" },
-  { href: "/reports", label: "Reports", icon: "reports", status: "planned" },
+  { href: "/outbox", label: "Outbox", icon: "outbox", status: "ready" },
+  { href: "/placements", label: "Placements", icon: "placements", status: "ready" },
+  { href: "/reports", label: "Reports", icon: "reports", status: "ready" },
   { href: "/ops", label: "Ops", icon: "ops", status: "planned" },
 ];
 

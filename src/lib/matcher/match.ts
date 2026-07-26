@@ -534,8 +534,12 @@ export function buildRationale(args: {
   const discriminative = score.contributions.filter((entry) =>
     isDiscriminative(args.index, entry.term),
   );
-  const ranked = discriminative.length > 0 ? discriminative : score.contributions;
-  const top = ranked.slice(0, RATIONALE_TERM_LIMIT);
+  // No fallback to the full contribution list. Falling back produced rationales like
+  // "Covers 'zero', 'know' and 'need'" — technically the terms that scored, but they
+  // read as nonsense and make every other number on the screen look invented. If we
+  // have nothing discriminative to point at, we say nothing rather than something
+  // meaningless, and let the remaining evidence carry the claim.
+  const top = discriminative.slice(0, RATIONALE_TERM_LIMIT);
   const displayTerms = top.map((entry) => surfaces.get(entry.term) ?? entry.term);
   const topTerms = new Set(top.map((entry) => entry.term));
 
@@ -554,9 +558,12 @@ export function buildRationale(args: {
   }
   if (evidence.length === 0) evidence.push("it appears in the description");
 
-  const parts: string[] = [
-    `Covers ${quoteList(displayTerms)} — ${evidence.join(" and ")}.`,
-  ];
+  // Lead with the terms when we have discriminative ones; otherwise state the evidence
+  // on its own rather than quoting filler.
+  const parts: string[] =
+    displayTerms.length > 0
+      ? [`Covers ${quoteList(displayTerms)} — ${evidence.join(" and ")}.`]
+      : [`Topically related — ${evidence.join(" and ")}.`];
 
   const guests = opportunity.guestEvidence;
   if (guests !== null && guests.sampled > 0) {

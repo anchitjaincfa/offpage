@@ -348,6 +348,154 @@
   }
 }
 
+/* ---------------------------------------------------------------------------
+ * Print
+ *
+ * The audit report is a document, and the browser is already a typesetter. There
+ * is no PDF library in this build: `Print → Save as PDF` produces the deliverable,
+ * and these rules are what make its output a report rather than a screenshot of
+ * an application.
+ *
+ * Three things have to happen:
+ *   1. The app chrome leaves. Anything marked `data-print="hide"` is removed, and
+ *      the two-column shell collapses so the vacated rail leaves no empty gutter.
+ *   2. The palette is forced light. A reader printing in dark mode would otherwise
+ *      get either an inverted page or, with `print-color-adjust: economy`, white
+ *      text on white paper.
+ *   3. Sections stop breaking across pages where a break would separate a claim
+ *      from the evidence under it.
+ * ------------------------------------------------------------------------- */
+
+@media print {
+  :root,
+  :root[data-theme="dark"],
+  :root[data-theme="light"] {
+    color-scheme: light;
+
+    --background: #ffffff;
+    --surface: #ffffff;
+    --surface-muted: oklch(0.968 0.005 264);
+    --surface-inset: oklch(0.975 0.004 264);
+    --overlay: transparent;
+
+    --foreground: oklch(0.17 0.02 268);
+    --muted: oklch(0.958 0.005 264);
+    --muted-foreground: oklch(0.42 0.02 266);
+    --subtle-foreground: oklch(0.52 0.017 266);
+
+    --border: oklch(0.82 0.008 264);
+    --border-strong: oklch(0.7 0.01 264);
+    --input: oklch(0.82 0.008 264);
+
+    --primary: oklch(0.45 0.2 285);
+    --primary-foreground: #ffffff;
+    --primary-soft: oklch(0.955 0.03 285);
+    --primary-soft-foreground: oklch(0.35 0.17 285);
+
+    --observed: oklch(0.55 0.15 155);
+    --observed-soft: oklch(0.95 0.05 155);
+    --observed-foreground: oklch(0.35 0.13 155);
+
+    --weak: oklch(0.7 0.15 78);
+    --weak-soft: oklch(0.96 0.06 82);
+    --weak-foreground: oklch(0.42 0.12 70);
+
+    --noevidence: oklch(0.52 0.2 22);
+    --noevidence-soft: oklch(0.96 0.04 22);
+    --noevidence-foreground: oklch(0.4 0.18 22);
+
+    --incomplete: oklch(0.55 0.02 264);
+    --incomplete-soft: oklch(0.95 0.006 264);
+    --incomplete-foreground: oklch(0.4 0.02 264);
+
+    --elev-1: none;
+    --elev-2: none;
+    --elev-3: none;
+  }
+
+  @page {
+    margin: 14mm 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  /* Verdict swatches and evidence-map cells carry meaning; keep their fills. */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    box-shadow: none !important;
+  }
+
+  [data-print="hide"] {
+    display: none !important;
+  }
+
+  /* The rail is hidden in print, so the shell must stop reserving its column. */
+  [data-app-shell] {
+    display: block !important;
+  }
+
+  main {
+    overflow: visible !important;
+  }
+
+  /* Wide content scrolls on screen; on paper it simply has to fit. */
+  .report-document [class*="overflow-x-auto"],
+  .report-document [class*="overflow-auto"] {
+    overflow: visible !important;
+  }
+
+  .report-document {
+    max-width: none !important;
+    padding: 0 !important;
+    font-size: 10.5pt;
+  }
+
+  .report-section {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .report-section h2 {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  .report-document table {
+    font-size: 9pt;
+  }
+
+  .report-document thead {
+    display: table-header-group;
+  }
+
+  .report-document tr,
+  .report-document li,
+  .report-document figure,
+  .report-document blockquote {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /*
+   * A printed evidence receipt is useless unless its destination is on the page.
+   * Scoped to prose only: doing this inside the evidence-map cells would print a
+   * query URL in every square and destroy the grid.
+   */
+  .report-document p > a[href^="http"]::after,
+  .report-document dd > a[href^="http"]::after,
+  .report-document li > a[href^="http"]::after,
+  .report-document figcaption > a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 7.5pt;
+    word-break: break-all;
+    color: var(--muted-foreground);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

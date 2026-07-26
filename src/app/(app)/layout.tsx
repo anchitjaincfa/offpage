@@ -15,9 +15,18 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
   const { snapshot } = await getShellData();
 
   return (
-    <div className="min-h-dvh lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
+    // `data-app-shell` is the hook the print stylesheet uses to collapse the two
+    // column grid: the rail is hidden on paper, and without this the report would
+    // print with an empty 15.5rem gutter down the left of every page.
+    <div
+      data-app-shell
+      className="min-h-dvh lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]"
+    >
       {/* Rail — desktop */}
-      <aside className="sticky top-0 z-30 hidden h-dvh flex-col border-r border-border bg-surface lg:flex">
+      <aside
+        data-print="hide"
+        className="sticky top-0 z-30 hidden h-dvh flex-col border-r border-border bg-surface lg:flex"
+      >
         <div className="flex items-center gap-2 px-4 pt-5 pb-4">
           <Link
             href="/"
@@ -54,7 +63,10 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
 
       <div className="flex min-w-0 flex-col">
         {/* Rail — mobile */}
-        <header className="sticky top-0 z-30 border-b border-border bg-surface lg:hidden">
+        <header
+          data-print="hide"
+          className="sticky top-0 z-30 border-b border-border bg-surface lg:hidden"
+        >
           <div className="flex items-center gap-3 px-4 pt-3">
             <Link href="/" className="text-sm font-semibold tracking-tight">
               Offpage
