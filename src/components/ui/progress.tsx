@@ -4,10 +4,10 @@ import { cn } from "@/lib/utils";
 
 const progressTones = {
   primary: "bg-primary",
-  earned: "bg-earned",
-  faint: "bg-faint",
-  invisible: "bg-invisible",
-  unknown: "bg-unknown",
+  OBSERVED: "bg-observed",
+  WEAK: "bg-weak",
+  NO_EVIDENCE_FOUND: "bg-noevidence",
+  INCOMPLETE: "bg-incomplete",
 } as const;
 
 export type ProgressTone = keyof typeof progressTones;

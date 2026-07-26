@@ -53,21 +53,21 @@
   --destructive-soft: oklch(0.958 0.03 25);
 
   /* Verdict ladder */
-  --earned: oklch(0.6 0.15 155);
-  --earned-soft: oklch(0.955 0.04 155);
-  --earned-foreground: oklch(0.42 0.13 155);
+  --observed: oklch(0.6 0.15 155);
+  --observed-soft: oklch(0.955 0.04 155);
+  --observed-foreground: oklch(0.42 0.13 155);
 
-  --faint: oklch(0.75 0.15 78);
-  --faint-soft: oklch(0.96 0.05 82);
-  --faint-foreground: oklch(0.5 0.12 70);
+  --weak: oklch(0.75 0.15 78);
+  --weak-soft: oklch(0.96 0.05 82);
+  --weak-foreground: oklch(0.5 0.12 70);
 
-  --invisible: oklch(0.58 0.2 22);
-  --invisible-soft: oklch(0.96 0.035 22);
-  --invisible-foreground: oklch(0.47 0.18 22);
+  --noevidence: oklch(0.58 0.2 22);
+  --noevidence-soft: oklch(0.96 0.035 22);
+  --noevidence-foreground: oklch(0.47 0.18 22);
 
-  --unknown: oklch(0.6 0.02 264);
-  --unknown-soft: oklch(0.95 0.006 264);
-  --unknown-foreground: oklch(0.45 0.02 264);
+  --incomplete: oklch(0.6 0.02 264);
+  --incomplete-soft: oklch(0.95 0.006 264);
+  --incomplete-foreground: oklch(0.45 0.02 264);
 
   /* Chart series — deliberately distinct from the verdict ladder */
   --chart-1: oklch(0.53 0.2 285);
@@ -125,21 +125,21 @@
     --destructive-foreground: oklch(0.16 0.02 25);
     --destructive-soft: oklch(0.31 0.09 25);
 
-    --earned: oklch(0.72 0.16 155);
-    --earned-soft: oklch(0.28 0.07 155);
-    --earned-foreground: oklch(0.86 0.13 155);
+    --observed: oklch(0.72 0.16 155);
+    --observed-soft: oklch(0.28 0.07 155);
+    --observed-foreground: oklch(0.86 0.13 155);
 
-    --faint: oklch(0.8 0.15 82);
-    --faint-soft: oklch(0.31 0.07 78);
-    --faint-foreground: oklch(0.89 0.13 85);
+    --weak: oklch(0.8 0.15 82);
+    --weak-soft: oklch(0.31 0.07 78);
+    --weak-foreground: oklch(0.89 0.13 85);
 
-    --invisible: oklch(0.66 0.19 22);
-    --invisible-soft: oklch(0.3 0.09 22);
-    --invisible-foreground: oklch(0.86 0.11 22);
+    --noevidence: oklch(0.66 0.19 22);
+    --noevidence-soft: oklch(0.3 0.09 22);
+    --noevidence-foreground: oklch(0.86 0.11 22);
 
-    --unknown: oklch(0.66 0.02 274);
-    --unknown-soft: oklch(0.28 0.014 274);
-    --unknown-foreground: oklch(0.8 0.015 274);
+    --incomplete: oklch(0.66 0.02 274);
+    --incomplete-soft: oklch(0.28 0.014 274);
+    --incomplete-foreground: oklch(0.8 0.015 274);
 
     --chart-1: oklch(0.66 0.19 285);
     --chart-2: oklch(0.7 0.14 205);
@@ -189,21 +189,21 @@
   --destructive-foreground: oklch(0.16 0.02 25);
   --destructive-soft: oklch(0.31 0.09 25);
 
-  --earned: oklch(0.72 0.16 155);
-  --earned-soft: oklch(0.28 0.07 155);
-  --earned-foreground: oklch(0.86 0.13 155);
+  --observed: oklch(0.72 0.16 155);
+  --observed-soft: oklch(0.28 0.07 155);
+  --observed-foreground: oklch(0.86 0.13 155);
 
-  --faint: oklch(0.8 0.15 82);
-  --faint-soft: oklch(0.31 0.07 78);
-  --faint-foreground: oklch(0.89 0.13 85);
+  --weak: oklch(0.8 0.15 82);
+  --weak-soft: oklch(0.31 0.07 78);
+  --weak-foreground: oklch(0.89 0.13 85);
 
-  --invisible: oklch(0.66 0.19 22);
-  --invisible-soft: oklch(0.3 0.09 22);
-  --invisible-foreground: oklch(0.86 0.11 22);
+  --noevidence: oklch(0.66 0.19 22);
+  --noevidence-soft: oklch(0.3 0.09 22);
+  --noevidence-foreground: oklch(0.86 0.11 22);
 
-  --unknown: oklch(0.66 0.02 274);
-  --unknown-soft: oklch(0.28 0.014 274);
-  --unknown-foreground: oklch(0.8 0.015 274);
+  --incomplete: oklch(0.66 0.02 274);
+  --incomplete-soft: oklch(0.28 0.014 274);
+  --incomplete-foreground: oklch(0.8 0.015 274);
 
   --chart-1: oklch(0.66 0.19 285);
   --chart-2: oklch(0.7 0.14 205);
@@ -254,21 +254,21 @@
   --color-destructive-foreground: var(--destructive-foreground);
   --color-destructive-soft: var(--destructive-soft);
 
-  --color-earned: var(--earned);
-  --color-earned-soft: var(--earned-soft);
-  --color-earned-foreground: var(--earned-foreground);
+  --color-observed: var(--observed);
+  --color-observed-soft: var(--observed-soft);
+  --color-observed-foreground: var(--observed-foreground);
 
-  --color-faint: var(--faint);
-  --color-faint-soft: var(--faint-soft);
-  --color-faint-foreground: var(--faint-foreground);
+  --color-weak: var(--weak);
+  --color-weak-soft: var(--weak-soft);
+  --color-weak-foreground: var(--weak-foreground);
 
-  --color-invisible: var(--invisible);
-  --color-invisible-soft: var(--invisible-soft);
-  --color-invisible-foreground: var(--invisible-foreground);
+  --color-noevidence: var(--noevidence);
+  --color-noevidence-soft: var(--noevidence-soft);
+  --color-noevidence-foreground: var(--noevidence-foreground);
 
-  --color-unknown: var(--unknown);
-  --color-unknown-soft: var(--unknown-soft);
-  --color-unknown-foreground: var(--unknown-foreground);
+  --color-incomplete: var(--incomplete);
+  --color-incomplete-soft: var(--incomplete-soft);
+  --color-incomplete-foreground: var(--incomplete-foreground);
 
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);

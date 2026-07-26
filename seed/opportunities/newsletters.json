@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-07-26T05:49:03Z",
+  "capturedAt": "2026-07-26T06:01:55Z",
   "synthetic": false,
   "sources": [
     {
@@ -22,171 +22,6 @@
   "substackCount": 9,
   "newsletters": [
     {
-      "id": "nl-hadoopweekly-com",
-      "name": "hadoopweekly.com Archive",
-      "url": "http://www.hadoopweekly.com/archive.html",
-      "domain": "hadoopweekly.com",
-      "topic": "Big Data",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-aiweekly-co",
-      "name": "aiweekly.co Archive",
-      "url": "http://aiweekly.co/issues",
-      "domain": "aiweekly.co",
-      "topic": "Data Science",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-datascienceweekly-org",
-      "name": "datascienceweekly.org Archive",
-      "url": "http://www.datascienceweekly.org/newsletters",
-      "domain": "datascienceweekly.org",
-      "topic": "Data Science",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-mysqlnewsletter-com",
-      "name": "mysqlweekly.com",
-      "url": "http://mysqlnewsletter.com/",
-      "domain": "mysqlnewsletter.com",
-      "topic": "Databases",
-      "category": null,
-      "description": "[mysqlweekly.com Archive](http://us6.campaign-archive1.com/home/?u=009fd87839a759e30570956a2&id=9bd9fc13c5)",
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-leanstack-io",
-      "name": "Leanstack Weekly",
-      "url": "http://leanstack.io/weekly",
-      "domain": "leanstack.io",
-      "topic": "DevOps",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-webopsweekly-com",
-      "name": "Web Operations Weekly",
-      "url": "http://webopsweekly.com/",
-      "domain": "webopsweekly.com",
-      "topic": "DevOps",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-statuscode-com",
-      "name": "statuscode.org Archive",
-      "url": "http://statuscode.com/issues",
-      "domain": "statuscode.com",
-      "topic": "Development",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-thechangelog-com",
-      "name": "thechangelog.com Weekly Archive",
-      "url": "http://thechangelog.com/weekly/archive/",
-      "domain": "thechangelog.com",
-      "topic": "Development",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-brentvatne-ca",
-      "name": "React Native newsletter",
-      "url": "http://brentvatne.ca/react-native-newsletter/",
-      "domain": "brentvatne.ca",
-      "topic": "Frontend/Webdesign",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-fullweb-io",
-      "name": "FullWeb Weekly",
-      "url": "http://fullweb.io/",
-      "domain": "fullweb.io",
-      "topic": "General",
-      "category": null,
-      "description": "the newsletter for fullstack developers",
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
-      "id": "nl-us3-campaign-archive1-com",
-      "name": "Elixir Fountain Archive",
-      "url": "http://us3.campaign-archive1.com/home/?u=2c36695b74400d6399fb3fa1a&id=4e339ab495",
-      "domain": "us3.campaign-archive1.com",
-      "topic": "Languages",
-      "category": null,
-      "description": null,
-      "substackSubdomain": null,
-      "platform": null,
-      "sourceList": "jondot/awesome-weekly",
-      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
-      "sourceRepo": "https://github.com/jondot/awesome-weekly",
-      "capturedAt": "2026-07-26T05:49:03Z"
-    },
-    {
       "id": "nl-aidevboard-com",
       "name": "AI Dev Jobs Weekly",
       "url": "https://aidevboard.com",
@@ -199,7 +34,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-airaroundai-substack-com",
@@ -214,7 +49,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-startupdigest-com",
@@ -229,7 +64,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-wpmail-me",
@@ -244,7 +79,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-cloudstudy-net",
@@ -259,7 +94,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-azureweekly-info",
@@ -274,7 +109,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-serversforhackers-com",
@@ -289,7 +124,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-weekly-statuscode-com",
@@ -304,7 +139,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-docker-com",
@@ -319,7 +154,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-kube-events",
@@ -334,7 +169,22 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-hadoopweekly-com",
+      "name": "hadoopweekly.com Archive",
+      "url": "http://www.hadoopweekly.com/archive.html",
+      "domain": "hadoopweekly.com",
+      "topic": "Big Data",
+      "category": "Big Data",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-buildblockchain-tech",
@@ -349,7 +199,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-cryptoweekly-co",
@@ -364,7 +214,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-taprun-com",
@@ -379,7 +229,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-unvalidatedideas-com",
@@ -394,7 +244,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-open-substack-com",
@@ -409,7 +259,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-read-highgrowthengineer-com",
@@ -424,7 +274,37 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-aiweekly-co",
+      "name": "aiweekly.co Archive",
+      "url": "http://aiweekly.co/issues",
+      "domain": "aiweekly.co",
+      "topic": "Data Science",
+      "category": "Data Science",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-datascienceweekly-org",
+      "name": "datascienceweekly.org Archive",
+      "url": "http://www.datascienceweekly.org/newsletters",
+      "domain": "datascienceweekly.org",
+      "topic": "Data Science",
+      "category": "Data Science",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-dbweekly-com",
@@ -439,7 +319,22 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-mysqlnewsletter-com",
+      "name": "mysqlweekly.com",
+      "url": "http://mysqlnewsletter.com/",
+      "domain": "mysqlnewsletter.com",
+      "topic": "Databases",
+      "category": "Databases",
+      "description": "[mysqlweekly.com Archive](http://us6.campaign-archive1.com/home/?u=009fd87839a759e30570956a2&id=9bd9fc13c5)",
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-mongodb-email",
@@ -454,7 +349,67 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-leanstack-io",
+      "name": "Leanstack Weekly",
+      "url": "http://leanstack.io/weekly",
+      "domain": "leanstack.io",
+      "topic": "DevOps",
+      "category": "DevOps",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-webopsweekly-com",
+      "name": "Web Operations Weekly",
+      "url": "http://webopsweekly.com/",
+      "domain": "webopsweekly.com",
+      "topic": "DevOps",
+      "category": "DevOps",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-statuscode-com",
+      "name": "statuscode.org Archive",
+      "url": "http://statuscode.com/issues",
+      "domain": "statuscode.com",
+      "topic": "Development",
+      "category": "Development",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-thechangelog-com",
+      "name": "thechangelog.com Weekly Archive",
+      "url": "http://thechangelog.com/weekly/archive/",
+      "domain": "thechangelog.com",
+      "topic": "Development",
+      "category": "Development",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-vscode-email",
@@ -469,7 +424,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-masteringvim-com",
@@ -484,7 +439,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-indiehackers-com",
@@ -499,7 +454,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-producthunt-com",
@@ -514,7 +469,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-css-weekly-com",
@@ -529,7 +484,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-tailwindweekly-com",
@@ -544,7 +499,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-generative-substack-com",
@@ -559,7 +514,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-nngroup-com",
@@ -574,7 +529,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-hackingui-com",
@@ -589,7 +544,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-embertimes-substack-com",
@@ -604,7 +559,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-zendev-com",
@@ -619,7 +574,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-labnotes-org",
@@ -634,7 +589,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-graphqlweekly-com",
@@ -649,7 +604,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-frontendfoc-us",
@@ -664,7 +619,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-smashingmagazine-com",
@@ -679,7 +634,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-thisweekinreact-com",
@@ -694,7 +649,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-tinyletter-com",
@@ -709,7 +664,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-svelte-news",
@@ -724,7 +679,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-weekly-vue-news",
@@ -739,7 +694,37 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-brentvatne-ca",
+      "name": "React Native newsletter",
+      "url": "http://brentvatne.ca/react-native-newsletter/",
+      "domain": "brentvatne.ca",
+      "topic": "Frontend/Webdesign",
+      "category": "Frontend/Webdesign",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-fullweb-io",
+      "name": "FullWeb Weekly",
+      "url": "http://fullweb.io/",
+      "domain": "fullweb.io",
+      "topic": "General",
+      "category": "General",
+      "description": "the newsletter for fullstack developers",
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-git-github-io",
@@ -754,7 +739,22 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
+    },
+    {
+      "id": "nl-us3-campaign-archive1-com",
+      "name": "Elixir Fountain Archive",
+      "url": "http://us3.campaign-archive1.com/home/?u=2c36695b74400d6399fb3fa1a&id=4e339ab495",
+      "domain": "us3.campaign-archive1.com",
+      "topic": "Languages",
+      "category": "Languages",
+      "description": null,
+      "substackSubdomain": null,
+      "platform": null,
+      "sourceList": "jondot/awesome-weekly",
+      "sourceUrl": "https://raw.githubusercontent.com/jondot/awesome-weekly/master/README.md",
+      "sourceRepo": "https://github.com/jondot/awesome-weekly",
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-leadershipintech-com",
@@ -769,7 +769,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-newsletter-mktodyssey-com",
@@ -784,7 +784,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-mailchi-mp",
@@ -799,7 +799,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-mobiledevweekly-com",
@@ -814,7 +814,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-console-substack-com",
@@ -829,7 +829,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-newsletter-productivity-directory",
@@ -844,7 +844,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-cpp-libhunt-com",
@@ -859,7 +859,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-csharpdigest-net",
@@ -874,7 +874,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-csharpinsights-com",
@@ -889,7 +889,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-clojuremorsels-com",
@@ -904,7 +904,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-elixir-libhunt-com",
@@ -919,7 +919,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-plataformatec-com-br",
@@ -934,7 +934,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-bigtechdigest-substack-com",
@@ -949,7 +949,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-golangweekly-com",
@@ -964,7 +964,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-groovy-lang-org",
@@ -979,7 +979,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-baeldung-com",
@@ -994,7 +994,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-kotlin-libhunt-com",
@@ -1009,7 +1009,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-luadigest-immortalin-com",
@@ -1024,7 +1024,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-nodeweekly-com",
@@ -1039,7 +1039,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-objc-io",
@@ -1054,7 +1054,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-info-jetbrains-com",
@@ -1069,7 +1069,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-mathdatasimplified-com",
@@ -1084,7 +1084,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-rweekly-org",
@@ -1099,7 +1099,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-womenonrailsinternational-substack-com",
@@ -1114,7 +1114,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-weeklyrust-substack-com",
@@ -1129,7 +1129,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-scala-libhunt-com",
@@ -1144,7 +1144,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-andybargh-com",
@@ -1159,7 +1159,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-resilienceroundup-com",
@@ -1174,7 +1174,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-shift-security-left-curated-co",
@@ -1189,7 +1189,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-blog-bytebytego-com",
@@ -1204,7 +1204,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     },
     {
       "id": "nl-saasbites-substack-com",
@@ -1219,7 +1219,7 @@
       "sourceList": "zudochkin/awesome-newsletters",
       "sourceUrl": "https://raw.githubusercontent.com/zudochkin/awesome-newsletters/master/README.md",
       "sourceRepo": "https://github.com/zudochkin/awesome-newsletters",
-      "capturedAt": "2026-07-26T05:49:03Z"
+      "capturedAt": "2026-07-26T06:01:55Z"
     }
   ]
 }

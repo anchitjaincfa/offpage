@@ -1,0 +1,73 @@
+[
+  {
+    "index": "CC-MAIN-2026-25",
+    "domain": "posthog.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=posthog.com%2F*&output=json",
+    "status": "200",
+    "bytes": 3562414,
+    "attempts": 1
+  },
+  {
+    "index": "CC-MAIN-2026-25",
+    "domain": "kentcdodds.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+    "status": "200",
+    "bytes": 125675,
+    "attempts": 1
+  },
+  {
+    "index": "CC-MAIN-2026-25",
+    "domain": "blog.cloudflare.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=blog.cloudflare.com%2F*&output=json",
+    "status": "200",
+    "cached": true
+  },
+  {
+    "index": "CC-MAIN-2026-21",
+    "domain": "posthog.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=posthog.com%2F*&output=json",
+    "status": "200",
+    "bytes": 3006326,
+    "attempts": 1
+  },
+  {
+    "index": "CC-MAIN-2026-21",
+    "domain": "kentcdodds.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+    "status": "200",
+    "bytes": 81920,
+    "attempts": 3
+  },
+  {
+    "index": "CC-MAIN-2026-21",
+    "domain": "blog.cloudflare.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=blog.cloudflare.com%2F*&output=json",
+    "status": "200",
+    "bytes": 5905748,
+    "attempts": 1
+  },
+  {
+    "index": "CC-MAIN-2026-17",
+    "domain": "posthog.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=posthog.com%2F*&output=json",
+    "status": "200",
+    "bytes": 458752,
+    "attempts": 4
+  },
+  {
+    "index": "CC-MAIN-2026-17",
+    "domain": "kentcdodds.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+    "status": "200",
+    "bytes": 112483,
+    "attempts": 1
+  },
+  {
+    "index": "CC-MAIN-2026-17",
+    "domain": "blog.cloudflare.com",
+    "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=blog.cloudflare.com%2F*&output=json",
+    "status": "200",
+    "bytes": 3095362,
+    "attempts": 1
+  }
+]

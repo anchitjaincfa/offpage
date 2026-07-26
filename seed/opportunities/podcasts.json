@@ -15,8 +15,8 @@
   ],
   "dedupedBy": "feedUrl",
   "totalShows": 304,
-  "enrichedShows": 48,
-  "enrichmentOk": 47,
+  "enrichedShows": 93,
+  "enrichmentOk": 92,
   "failedTopicQueries": [],
   "synthetic": false,
   "podcasts": [
@@ -2632,7 +2632,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=ecommerce&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "El podcast donde expertos en Shopify, CRO y marketing de retención con Klaviyo comparten estrategias reales para escalar marcas de ecommerce. Dirigido esta temporada por Andrés Álvarez y Obeth Seguinot de ED Digital, agencia líder en mercadeo de retención y Klaviyo junto a Alejandro Moreno de GetMore, agencia referente en Shopify y CRO.",
+        "homepage": "http://ecommerceconshopify.com",
+        "ownerName": "Andrés Alvarez & Obeth Seguinot",
+        "ownerEmail": "ed@ed-digital.com",
+        "totalItemsInFeed": 366,
+        "lastPublishedAt": "Wed, 8 Jul 2026 16:00:00 +0000",
+        "recentEpisodeTitles": [
+          "Estrategias avanzadas de bienvenida con Zero Party Data",
+          "Cómo aumentar el valor promedio en e-commerce con estrategias de datos",
+          "Estrategias de Automatización en E-Commerce",
+          "Marketing Masterclass: Técnicas para aumentar tus ventas a través de redes sociales",
+          "La clave del éxito de Need Beauty: construir comunidad y contenido que venden",
+          "Cómo Colchones Atlas creció 3x en el Buen Fin",
+          "E-commerce 2026: Innovación y Oportunidades con Shopify",
+          "Como vender 1 millón en el Buen Fin con Shopify y Whatsapp"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1593424985",
@@ -2658,7 +2684,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=startup&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Get your creative juices flowing with The Startup Ideas Podcast. Published twice a week, we bring you free startup ideas to inspire your next venture. Hosted by Greg Isenberg, CEO of Late Checkout and former advisor to Reddit and TikTok. Subscribe so you don't miss out. For more startup ideas, we created a database of 30+ startup ideas you can take at https://gregisenberg.com/30startupideas",
+        "homepage": "https://www.gregisenberg.com/",
+        "ownerName": "Greg Isenberg",
+        "ownerEmail": "rafa@latecheckout.studio",
+        "totalItemsInFeed": 360,
+        "lastPublishedAt": "Fri, 24 Jul 2026 18:00:00 -0000",
+        "recentEpisodeTitles": [
+          "How I run a team of AI Agents 24/7",
+          "FDE: The $1M/Year AI Job Explained",
+          "The $1,000/hour Solo AI business (Full Course)",
+          "Making $$$ with Loop Engineering",
+          "Grok 4.5 is a bigger deal than Fable",
+          "We Tested OpenAI's GPT 5.6 for a Month",
+          "AI Agents are the new SaaS",
+          "“Learn AI” Is Bad Advice. Learn These Instead"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Making $$$ with Loop Engineering"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1494509618",
@@ -2684,7 +2738,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=content%20marketing&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "I love all topics around Content Marketing and PR.",
+        "homepage": "https://www.contentmentoring.com",
+        "ownerName": "Ceyhun Yakup Özkardes-Cheung",
+        "ownerEmail": "podcasts39+10846a38@anchor.fm",
+        "totalItemsInFeed": 355,
+        "lastPublishedAt": "Wed, 09 Mar 2022 21:00:00 GMT",
+        "recentEpisodeTitles": [
+          "Luis and Fancy Camejo Interview - Content Marketing Mastery",
+          "How to SEO optimize your content",
+          "How to create attractive content?",
+          "How to give your content a boost?",
+          "Origin of the name ColderIce",
+          "How to be everywhere?",
+          "EU GDPR Rules",
+          "Why you have to think about your digital touch points!"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Luis and Fancy Camejo Interview - Content Marketing Mastery"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1058718804",
@@ -2712,7 +2794,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=ecommerce&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Join hosts Jason \"Retailgeek\" Goldberg, Chief Commerce Strategy Officer at Publicis, and Scot Wingo, CEO of ReFiBuy and Co-Founder of ChannelAdvisor, as they discuss the latest e-commerce and digital shopper marketing news and trends.",
+        "homepage": "http://jasonandscot.com",
+        "ownerName": "Jason Goldberg",
+        "ownerEmail": "jason@retailgeek.com",
+        "totalItemsInFeed": 347,
+        "lastPublishedAt": "Fri, 10 Jul 2026 00:30:00 +0000",
+        "recentEpisodeTitles": [
+          "EP 341- Agentic Commerce with Travis Hess, CEO of Commerce",
+          "EP 340 — Ron Johnson, the Man Who Built the Apple Store",
+          "You May Also Enjoy: RetailPlaybook: Optimizing Amazon/Alexa, Walmart/Sparky and other Retail Shopper Agents w/ Andrew Bell",
+          "EP339 - The Non-Agentic Episode",
+          "EP338 - Amazon Q1 2026 Earnings",
+          "EP337 - Agentic Commerce at Citi's Global Consumer & Retail Conference",
+          "EP336 - Amazon Q4 Earnings",
+          "EP335 - Kevin Ertell The Strategy Trap"
+        ],
+        "guestPattern": {
+          "matches": [
+            "EP 341- Agentic Commerce with Travis Hess, CEO of Commerce",
+            "You May Also Enjoy: RetailPlaybook: Optimizing Amazon/Alexa, Walmart/Sparky and other Retail Shopper Agents w/ Andrew Bell"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1199607462",
@@ -2739,7 +2850,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=ecommerce&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "eCommerce Evolution is hosted by Brett Curry, CEO of OMG Commerce. Tune in for fresh interviews with the merchants, vendors, and experts shaping the eCommerce industry. We take an in-depth look at what's new and what's next in eCommerce.",
+        "homepage": "http://ecommerceevolution.libsyn.com/podcast",
+        "ownerName": "Brett Curry",
+        "ownerEmail": null,
+        "totalItemsInFeed": 345,
+        "lastPublishedAt": "Thu, 09 Jul 2026 15:00:00 -0400",
+        "recentEpisodeTitles": [
+          "What 300 Store Owners Reveal for 2026: Amazon's Slide, AI's Letdown & a Skill Worth 50% More Profit",
+          "The Subscription Playbook: 7 Plays to Cut Churn, Lift LTV, and Unlock Zero-CAC Revenue",
+          "The $270 Billion Checkout Problem (And How to Recover Your Share)",
+          "How to Build an Agentic Marketing Team (And Why It's the Skill That Keeps You Unfireable)",
+          "Stop Running YouTube Ads Like Meta Ads: The DTC Playbook for 2026",
+          "YouTube Shorts, TikTok Blitzes, and Attention Battles: What's Actually Working",
+          "Geo Holdouts, Halo Effects, and the Real Results of Your Ad Spend — With Olivia Kory of Haus Analytics",
+          "How Baseball Lifestyle Grew from $2M to $150M with Customer Experience"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Geo Holdouts, Halo Effects, and the Real Results of Your Ad Spend — With Olivia Kory of Haus Analytics",
+            "How Baseball Lifestyle Grew from $2M to $150M with Customer Experience"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1450325643",
@@ -2764,7 +2904,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=startup&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The \"No BS\" version of how startups are really built, taught by actual startup Founders who have lived through all of it. Hosts Wil Schroter and Ryan Rutan talk candidly about the intense struggles Founders face both personally and professionally as they try to turn their idea into something that will change the world.",
+        "homepage": "https://www.startups.com/community/startup-therapy",
+        "ownerName": "Startups.com",
+        "ownerEmail": null,
+        "totalItemsInFeed": 342,
+        "lastPublishedAt": "Mon, 20 Jul 2026 09:00:00 -0700",
+        "recentEpisodeTitles": [
+          "The Death of the Technical Cofounder",
+          "We Do What Other's Won't",
+          "Everyone is a startup... Again",
+          "Where were you when I was broke?",
+          "What if I'm the Best, but don't know it?",
+          "Founders Don't Retire",
+          "The Right Time to Start is Right Now",
+          "The Most Expensive Equity Doesn't go to Investors"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1232368853",
@@ -2790,7 +2956,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=seo&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "CADA LUNES NUEVO EPISODIO. Podcast dedicado al posicionamiento SEO y marketing digital. Entrevistas y actualidad en un tono desenfadado para que aprendas todo lo necesario para optimizar tu web.",
+        "homepage": "https://campamentoweb.com",
+        "ownerName": "Campamento Web - SEO",
+        "ownerEmail": "campamentoweb@gmail.com",
+        "totalItemsInFeed": 340,
+        "lastPublishedAt": "Mon, 20 Jul 2026 11:45:00 GMT",
+        "recentEpisodeTitles": [
+          "⛺️ Search Console ya mide tu Instagram, TikTok, YouTube y \"X\" - Actualidad SEO #325",
+          "⛺ Los Nichos de Directorio que Funcionan en 2026, con Luis Vega #324",
+          "⛺ ¿Cómo hacer Linkbuilding en 2026 para la IA y Google? - Entrevista con Sico de Andrés #323",
+          "⛺ El CEO de Google no descarta reemplazar la búsqueda tradicional - Actualidad SEO",
+          "Ya podemos medir apariciones de IA en Search Console - Actualidad SEO",
+          "El SEO para Medios ha cambiado con la IA: así se adapta \"El Español\", con Álvaro Mazariegos",
+          "Así Hemos Posicionado TOP 1 en la IA con Casos Reales (PASO A PASO)",
+          "Google revoluciona todo: resumen de Google I/O 2026 - Actualidad SEO"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-366931951",
@@ -2817,7 +3009,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=startup&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The original podcast for bootstrapped and mostly bootstrapped startups, this show follow the stories of founders as they start, acquire, and grow SaaS companies. Hear when they fail, struggle, succeed, and take you with them through the tumultuous life of a SaaS founder. If you like Mixergy, This Week in Startups, or SaaStr, you’ll enjoy Startup for the Rest of Us.",
+        "homepage": "https://www.startupsfortherestofus.com/",
+        "ownerName": "Rob Walling",
+        "ownerEmail": "questions@startupsfortherestofus.com",
+        "totalItemsInFeed": 329,
+        "lastPublishedAt": "Tue, 21 Jul 2026 10:00:50 +0000",
+        "recentEpisodeTitles": [
+          "Episode 842 | What is the Future of SaaS in an AI World? (Rob Solo)",
+          "Episode 841 | One-time Payments, Growing a Step 2 Business, Positioning, and More Listener Questions (Rob Solo)",
+          "Episode 840 | 5 PM Revisited, Starting Over After Failure, Never Shipping, and More Listener Questions (Rob Solo)",
+          "Episode 839 | The Journey Growing Help Scout to $35M ARR",
+          "Episode 838 | 6 Key Takeaways From a TinySeed Batch Kick-Off",
+          "Episode 837 | How Do You Learn Product? and Optimizing Your Trial Funnel (with Ruben Gamez)",
+          "Episode 836 | The 5 A.I. Moats Acquirers Value Most",
+          "Episode 835 | The Right Way to Use AI in Your Startup Marketing"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Episode 837 | How Do You Learn Product? and Optimizing Your Trial Funnel (with Ruben Gamez)"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1518194256",
@@ -2844,7 +3064,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=ecommerce&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Join Susan Bradley on The Ecommerce Roadmap. Each week, we'll take you behind the scenes of real stores where you're going to learn actionable strategies and tips that will fast-track the growth and profitability of your ecommerce business. An ecommerce podcast for Shopify store owners. A data-driven balance of strategy and actionable tactics to help you build profitable, predictable sales. The goal in every episode: transform you into a marketing-first store owner of a thriving ecommerce business. Susan Bradley is a successful ecommerce entrepreneur and strategist who has built, grown, and sold multiple seven-figure businesses. As the creator of the proven Reliable Revenue® framework, her data-over-feelings approach has helped thousands of store owners build sustainable ecommerce businesses. Join Susan weekly for actionable training including how to grow your Shopify store traffic and r",
+        "homepage": "https://thesocialsalesgirls.com/",
+        "ownerName": "Susan Bradley",
+        "ownerEmail": "susan@thesocialsalesgirls.com",
+        "totalItemsInFeed": 331,
+        "lastPublishedAt": "Tue, 21 Jul 2026 06:00:00 +0000",
+        "recentEpisodeTitles": [
+          "329: 3 Things You Must Know Before You Take a Business Loan",
+          "328: How a Handmade Business Owner planned for her best sales ever",
+          "327: How a Maker Scaled Her Sales and Replaced Her Teaching Salary in 4 Months",
+          "326: Want a better Conversion Rate? Start here.",
+          "325: 3 powerful website fixes to turn more Browsers into Buyers",
+          "324: How to Sell Your Art Online: What One Botanical Artist Did to Grow 521%",
+          "323: Why you're not getting Sales - it's NOT your Conversion Rate",
+          "322: Tired of Starting from Zero Every Month? This free Training will change that."
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1236907421",
@@ -2869,7 +3115,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=startup&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "We help founders make something people want. The Y Combinator Podcast is where builders talk about building. From the earliest days of an idea to scaling a company that changes the world, YC partners and founders share real stories, lessons, and tactics from the frontlines.",
+        "homepage": "http://www.ycombinator.com",
+        "ownerName": "Y Combinator",
+        "ownerEmail": "content@YCombinator.com",
+        "totalItemsInFeed": 320,
+        "lastPublishedAt": "Fri, 17 Jul 2026 14:43:48 GMT",
+        "recentEpisodeTitles": [
+          "World Models, Explained",
+          "How To Better Understand Your Users",
+          "Why Domain Experts Are Winning In The Age Of AI",
+          "How To Pick A Startup Idea",
+          "\"The CEO Must Be the Chief AI Officer\"",
+          "How to Build an AI-Native Services Company",
+          "How To Build Superintelligence Inside Your Company",
+          "How The Best Companies Defend Against Mediocrity And Rot"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1338507150",
@@ -2894,7 +3166,42 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=product%20management&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "A Product Management Podcast in Hebrew",
+        "homepage": "https://soundcloud.com/productpodcast",
+        "ownerName": "מוצרלה | Mozzarella- A Product Management Podcast",
+        "ownerEmail": "mozzarellaproduct@gmail.com",
+        "totalItemsInFeed": 317,
+        "lastPublishedAt": "Wed, 01 Jul 2026 18:10:20 +0000",
+        "recentEpisodeTitles": [
+          "317 - Mozzarella.ai #28 - The Autonomous Agents (feat. Oren Saban)",
+          "316 - The PLG Paradox: Why Growth Strategy Fail (feat. Shir Averbuch)",
+          "315 - Mozzarella.ai #27 - Agent Customization and Performance (feat. Ran Ribenzaft)",
+          "314 - CPO Series #7 - Scale (feat. Ronny Maate)",
+          "313 - Mozzarella.ai #26 - Does Your AI-Powered OS Work? (feat. Tammuz and David)",
+          "312 - Backlog management (feat. Meital Kochawi Levin)",
+          "311 - Mozzarella.ai #25 - Cracking a New Category In The Agents Race (feat. Aviv Shamny)",
+          "310 - Mozzarella.ai #24 - Getting End-Users to Adopt Your B2B Product (feat. Jonathan Gilat)"
+        ],
+        "guestPattern": {
+          "matches": [
+            "317 - Mozzarella.ai #28 - The Autonomous Agents (feat. Oren Saban)",
+            "316 - The PLG Paradox: Why Growth Strategy Fail (feat. Shir Averbuch)",
+            "315 - Mozzarella.ai #27 - Agent Customization and Performance (feat. Ran Ribenzaft)",
+            "314 - CPO Series #7 - Scale (feat. Ronny Maate)",
+            "313 - Mozzarella.ai #26 - Does Your AI-Powered OS Work? (feat. Tammuz and David)",
+            "312 - Backlog management (feat. Meital Kochawi Levin)",
+            "311 - Mozzarella.ai #25 - Cracking a New Category In The Agents Race (feat. Aviv Shamny)",
+            "310 - Mozzarella.ai #24 - Getting End-Users to Adopt Your B2B Product (feat. Jonathan Gilat)"
+          ],
+          "matchCount": 8,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-924016917",
@@ -2974,7 +3281,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=product%20management&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The only marketing podcast for people sick of marketing bullsh*t—with zero fluff and 1M+ downloads—voted \"#1 marketing podcast worth your time\" by Ahrefs. Running strong for seven years and 250+ episodes covering evergreen topics: * Customer research * Marketing strategy * Product marketing * Content marketing * Brand positioning * B2B marketing * Digital media * Advertising * Messaging * Branding No-nonsense marketer Louis Grenier serves real, actionable insights every week from industry big names like Seth Godin or Joanna Wiebe to underground talent you've probably never heard of. Tune in to learn how to stand the f*ck out and market... without selling your soul.",
+        "homepage": "https://podcast.everyonehatesmarketers.com",
+        "ownerName": "Louis Grenier",
+        "ownerEmail": "louis@everyonehatesmarketers.com",
+        "totalItemsInFeed": 309,
+        "lastPublishedAt": "Tue, 21 May 2024 06:00:00 +0100",
+        "recentEpisodeTitles": [
+          "Professionalism is Killing Your Brand: Here's the Cure",
+          "Funnels Don't Build Businesses: Here's What Does",
+          "How to Build a Content Strategy That \"Drives Pipeline\"",
+          "25 Years of (Product-Led) Growth: Actionable B2B Lessons From Leah Tharin",
+          "Know Your \"Enemies\" — A Practical Guide to Competitive Intelligence",
+          "How to Make Products That Stick (With PepsiCo's Chief Design Officer)",
+          "Stop Wrestling With Pricing: How to Set Prices Customers Want",
+          "How to Find SPICY Angles That The Right People Cannot Ignore"
+        ],
+        "guestPattern": {
+          "matches": [
+            "How to Make Products That Stick (With PepsiCo's Chief Design Officer)",
+            "Stop Wrestling With Pricing: How to Set Prices Customers Want"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1455836400",
@@ -3000,7 +3336,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=content%20marketing&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "We help entrepreneurs sell more with less effort and less stress... no matter what you sell! We cover topics on sales copy, content marketing, advertising, website sales letters, email marketing, headlines, ad writing and more. WARNING: we are not here to teach copywriters the finer points of copywriting... we're here to make it easy for normal people to use words and pictures to make more sales and get results. And, we have a lot of fun doing it!",
+        "homepage": "https://www.podomatic.com/podcasts/thejimedwardsmethod",
+        "ownerName": "Sales Copywriting and Content Marketing Hacks",
+        "ownerEmail": "ebookcoach@gmail.com",
+        "totalItemsInFeed": 309,
+        "lastPublishedAt": "Thu, 23 Jul 2026 13:17:48 +0000",
+        "recentEpisodeTitles": [
+          "Episode 312: Ways to Inject Urgency Into an Evergreen Offer Without Lying",
+          "Episode 311: Perfecting Your Follow Up Sequence (emails) to be Evergreen",
+          "Episode 310: Ever Green Content Marketing - Build a Training and Keep Selling It",
+          "Episode 309:  Is Your Live Training Worth a Price?",
+          "Episode 308: Webinar Builder That Make You Money with Jim Edwards",
+          "Episode 307: How Do You Not Get Replaced by AI?",
+          "Episode 306: Webinar Builder That Makes You Money with Jim Edwards",
+          "Episode 305: Marketing Pitch When Teaching on Webinars / Video Live QA Sessions etc..."
+        ],
+        "guestPattern": {
+          "matches": [
+            "Episode 308: Webinar Builder That Make You Money with Jim Edwards",
+            "Episode 306: Webinar Builder That Makes You Money with Jim Edwards"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1481605350",
@@ -3026,7 +3391,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=seo&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "This is your go-to podcast for answers about how you can grow your local business online - easily and quickly! Brought to you by local SEO experts Magnified Media in Walnut Creek, California, in each 10 minute episode our digital marketing expert Adam Duran answers your questions on how you can get more leads for your business - fast! Remember, if you’re not taking care of this part of your business RIGHT NOW, you can bet your competitors are! Join us each week for answers to your questions on how best to harness the power of the internet to grow your business.",
+        "homepage": "https://www.facebook.com/Local-SEO-in-10-104182060966991/",
+        "ownerName": "Magnified Media",
+        "ownerEmail": "localseoin10@magnifiedmedia.net",
+        "totalItemsInFeed": 303,
+        "lastPublishedAt": "Fri, 24 Jul 2026 16:00:00 GMT",
+        "recentEpisodeTitles": [
+          "Is Your Business Ready When Google’s AI Calls?📞",
+          "The Five-Minute Rule",
+          "The 10-Minute Weekly Local SEO Routine",
+          "Don't Guess Your GEO, Test It 🧪",
+          "The Hidden Asset That Increases Business Value",
+          "How to Build a Top 3 Article with ChatGPT",
+          "Missing Calls? You’re Missing Customers",
+          "Zero-Click Search and AI: What Business Owners Need to Know"
+        ],
+        "guestPattern": {
+          "matches": [
+            "How to Build a Top 3 Article with ChatGPT"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1294442001",
@@ -3053,7 +3446,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=content%20marketing&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Maximize the return from every piece of content that you create! This podcast will teach you how to repurpose your content like a pro. Whether you're a podcaster, blogger or video content creator - creating great content is never easy. Neither is keeping up with the ever growing array of social media platforms. Content repurposing is a critical activity to ensure that your content finds it's audience and your message is heard. Amy Woods, Founder of Content 10x, reveals everything you need to know about content repurposing in biweekly episodes released every other Thursday! Find out more at www.content10x.com",
+        "homepage": "https://www.content10x.com/",
+        "ownerName": "Amy Woods",
+        "ownerEmail": null,
+        "totalItemsInFeed": 300,
+        "lastPublishedAt": "Thu, 23 Jul 2026 02:00:00 +0100",
+        "recentEpisodeTitles": [
+          "How to Measure Your B2B Content Strategy (Without Drowning in Data)",
+          "Why Content Repurposing and Distribution Should Be Built Into Your B2B Content Strategy",
+          "How to Decide What B2B Content to Create and Where to Publish It",
+          "How Do You Build a B2B Content Strategy Around Clear Messaging and Positioning?",
+          "How Does Competitor Analysis Fit Into Your B2B Content Strategy?",
+          "How Do You Align a B2B Content Strategy to Business Goals?",
+          "What Is a B2B Content Strategy (And Why Does It Matter)",
+          "The B2B Content Operations Benchmark: Does Your Content Strategy, Operations, and Team Really Measure Up?"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1271691895",
@@ -3080,7 +3499,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=product%20management&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The FYI - For Your Innovation Podcast offers an intellectual discussion on recent developments across disruptive innovation—driven by research, news, controversies, companies, and technological breakthroughs. Hosted by ARK Invest, ARK and guests provide a unique perspective on how to best understand disruptive innovation.",
+        "homepage": "https://ark-invest.com",
+        "ownerName": null,
+        "ownerEmail": null,
+        "totalItemsInFeed": 300,
+        "lastPublishedAt": "Wed, 22 Jul 2026 16:00:00 -0400",
+        "recentEpisodeTitles": [
+          "Can China’s Kimi K3 Beat OpenAI, Anthropic, And Grok? | The Brainstorm 141",
+          "How Businesses Can Gamify Loyalty With Lucra's Dylan Robbins",
+          "What Is The Best AI Model In 2026? | The Brainstorm 140",
+          "Did Tesla Just Release The “Perfect\" Car? | The Brainstorm 139",
+          "SpaceX Starfall And Apple Price Hikes | The Brainstorm 138",
+          "Some Of The Smartest World Cup Bets Weren't In Sportsbooks | The Brainstorm 137",
+          "SpaceX IPO, Anthropic Fable 5, And Roku | The Brainstorm EP 136",
+          "Betting On The Unconventional With Draper Associates’ Andy Tang"
+        ],
+        "guestPattern": {
+          "matches": [
+            "How Businesses Can Gamify Loyalty With Lucra's Dylan Robbins",
+            "Betting On The Unconventional With Draper Associates’ Andy Tang"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-315114957",
@@ -3132,7 +3580,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=ecommerce&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Stop reading the headlines and start understanding the frameworks. The Watson Weekly is the premier resource for eCommerce executives, delivering sharp, independent strategy on the industry's most critical developments. Join 20-year veteran Rick Watson as he cuts through the noise to help you understand not just what is happening, but why it matters to your business. Broadcasting three times a week: Mondays: Strategic deep dives into earnings, mergers, and market shifts. Wednesdays: Candid interviews with C-Suite luminaries and tech innovators. Fridays: Join the Watson Weekend for Spirited debates on controversial topics with co-host Jessica Lesesky. From AI implementation and marketplace dynamics to supply chain logistics and retail operations, we cover the entire commerce landscape. Whether you are a CEO, VP, or operator, this is your competitive advantage in audio form.",
+        "homepage": "https://www.watsonweekly.com/",
+        "ownerName": "Watson Weekly",
+        "ownerEmail": null,
+        "totalItemsInFeed": 300,
+        "lastPublishedAt": "Wed, 22 Jul 2026 06:00:00 -0400",
+        "recentEpisodeTitles": [
+          "Inside Lowe's AI Portfolio: Shop, Sell, Work",
+          "Shopify Just Evicted Every Vape Seller",
+          "The $40 Billion Retail Tax Nobody Sends You a Bill For",
+          "July 13th, 2026: Nike Posted a Record Quarter, Shopify Reviews, Walmart's Ad Platform, and Target's Marketplace",
+          "Taylor Swift Got Married and Every Brand Crashed the Reception",
+          "The Different Storefront Is Dead: Shopify Design at the Enterprise",
+          "July 6th, 2026: Shopify, Amazon, UPS, Walmart, FedEx and PayPal",
+          "The Bold and the Cold of 2026 So Far"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1602872827",
@@ -3186,7 +3660,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=seo&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Hey there fellow entrepreneur! Welcome to Simple SEO & Marketing. Do you want to grow your business with sustainable traffic sources? Have you heard about the power of Search Engine Optimization- and want to take advantage of it to get more traffic- more eyeballs- on your business? But when it comes down to it- does SEO feel complicated and hard to implement? Are you tired of wondering what in the heck to do with your website to get more traffic to that bad boy and more leads knocking on your door? What if I could tell you that there was a simple, proven system for using SEO, blogging, and copywriting to get leads from your website—and not just any leads—high-converting leads? Hey! I’m Faith Hanan. Wife, mama, copywriter, SEO strategist and Barrel racer. And For the last 8 years I’ve been figuring out what works and what doesn’t work in the world of online marketing to get organic traffi",
+        "homepage": "https://jumpstart-your-dreams-faith-hanan.podbean.com",
+        "ownerName": "Faith Hanan Marketing Strategist, Copywriter, Christian Business Coach, Barrel Racer",
+        "ownerEmail": null,
+        "totalItemsInFeed": 291,
+        "lastPublishedAt": "Thu, 23 Jul 2026 05:00:00 -0500",
+        "recentEpisodeTitles": [
+          "Ep 291 // Should You Show Your Prices on Your Website? The Honest Answer",
+          "Ep 290 // The 3 Unexpected Things I Fix Before I Ever Touch Website Copy",
+          "Ep 289 // 4 Homepage Mistakes That Quietly Cost You Qualified Leads",
+          "Ep 288 // 4 Biblical Truths About Freedom for Your Life & Business",
+          "Ep 287 // June Recap: Systems, AI, and BIG Answered Prayers.",
+          "Ep 286 // 5 Website Pages That Matter More Than Another Blog Post",
+          "Ep 285 // 4 Ways to Tell If You Need Better SEO, Better Copy, or Both",
+          "Ep 284 // 4 Reasons Why Your Email List Isn't Turning Into Sales"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1206165808",
@@ -3213,7 +3713,41 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=indie%20hacker&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Courtland and Channing Allen interview the ambitious indie hackers who are turning their ideas and side projects into profitable online businesses. Explore the latest strategies and tools founders are using to capitalize on new opportunities, escape the 9-to-5 grind, and create their own personal revenue-generating machines. The future is indie!",
+        "homepage": "https://www.indiehackers.com",
+        "ownerName": "Courtland Allen",
+        "ownerEmail": null,
+        "totalItemsInFeed": 290,
+        "lastPublishedAt": "Thu, 15 Jun 2023 12:11:05 -0700",
+        "recentEpisodeTitles": [
+          "#283 – Making $8k/mo Targeting $100M/yr with Lukas and Liz Hermann of StageTimer.io",
+          "#282 – Media vs Tech, Twitter Monsters, and Making Millions From Content with Steph Smith of a16z",
+          "#281 – Seth Godin on Indie Hacking, Doing Hard Things, and Finding Significance in a Changing World",
+          "#280 – Replacing Yourself as CEO, Living on a Boat, and Crowdfunding to Survive with Alex MacCaw of Reflect",
+          "#279 – Staying Indie vs Raising VC, Getting an MBA, and Disrupting the App Store with Emma Lawler of Velvet",
+          "#278 – Growing a Portfolio of AI Products Past $300k After a 7-Figure Exit with Danny Postma",
+          "#277 – Addictive Products, Embracing A.I., and Crossing $26k/mo with Lane Wagner of Boot.dev",
+          "#276 – SaaS Trends, Crowdfunding a Book, and Life After Success with Rob Walling of TinySeed"
+        ],
+        "guestPattern": {
+          "matches": [
+            "#283 – Making $8k/mo Targeting $100M/yr with Lukas and Liz Hermann of StageTimer.io",
+            "#282 – Media vs Tech, Twitter Monsters, and Making Millions From Content with Steph Smith of a16z",
+            "#280 – Replacing Yourself as CEO, Living on a Boat, and Crowdfunding to Survive with Alex MacCaw of Reflect",
+            "#279 – Staying Indie vs Raising VC, Getting an MBA, and Disrupting the App Store with Emma Lawler of Velvet",
+            "#278 – Growing a Portfolio of AI Products Past $300k After a 7-Figure Exit with Danny Postma",
+            "#277 – Addictive Products, Embracing A.I., and Crossing $26k/mo with Lane Wagner of Boot.dev",
+            "#276 – SaaS Trends, Crowdfunding a Book, and Life After Success with Rob Walling of TinySeed"
+          ],
+          "matchCount": 7,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1042074412",
@@ -3240,7 +3774,37 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=content%20marketing&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Can't get traction with your marketing? Not sure how to turn your content into sales? Tune in for practical, education and advice on how you can attract, convert and keep your ideal clients using smart content marketing. Your hosts are Suzi Dafnis, HerBusiness.com and Michelle Falzon, We Are Content. Shownotes at: www.contentsellspodcast.com Instagram: @herbusiness Facebook: www.herbusinessgroup.com",
+        "homepage": "http://www.contentsellspodcast.com",
+        "ownerName": "HerBusiness",
+        "ownerEmail": "HerBusinessPodcast@herbusiness.com",
+        "totalItemsInFeed": 281,
+        "lastPublishedAt": "Mon, 15 Dec 2025 20:00:00 +0000",
+        "recentEpisodeTitles": [
+          "277 - The Last One - Goodbye To Content Sells!",
+          "276 - Transforming Objections Into Benefits: How to Turn Hesitation Into a YES",
+          "275 - The Social Proof System: How to Capture, Create & Publish Proof That Sells Your Offers (Big or Small)",
+          "274 – Ad Expert Shares What's New With Facebook and Instagram – with Stacey Hughes",
+          "273 - How to Grow Your Podcast With Award-Winning Producer & Broadcaster Gab Burke",
+          "272 - How to Build a Repeatable Process for Making High-Converting Offers (Part 2)",
+          "271 - Grow Your Business With Stories That Sell with Kendall Cherry",
+          "270 - How to Build a Repeatable Process for Making High-Converting Offers"
+        ],
+        "guestPattern": {
+          "matches": [
+            "274 – Ad Expert Shares What's New With Facebook and Instagram – with Stacey Hughes",
+            "273 - How to Grow Your Podcast With Award-Winning Producer & Broadcaster Gab Burke",
+            "271 - Grow Your Business With Stories That Sell with Kendall Cherry"
+          ],
+          "matchCount": 3,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1458889590",
@@ -3320,7 +3884,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=content%20marketing&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The bcjr Podcast equips entrepreneurs with the tools to leverage content creation, personal branding, and video podcasts to drive business growth. In every episode, Host and Top 20 Podcaster Bill Corcoran Jr. breaks down how to strategically create and use content to command attention and build undeniable authority in your industry.",
+        "homepage": "http://www.billcorcoranjr.com",
+        "ownerName": "Bill Corcoran Jr.",
+        "ownerEmail": "letstalk@onthestacks.com",
+        "totalItemsInFeed": 276,
+        "lastPublishedAt": "Wed, 22 Jul 2026 20:30:00 -0400",
+        "recentEpisodeTitles": [
+          "5 Ways to Get Your Business Found in AI Search Results | Ep.281",
+          "Content Marketing for Personal Injury Attorneys: Rank on Google, AI & Grow Your Law Firm | Ep.280",
+          "Top 5 Content Marketing Mistakes Keeping Your Business From Getting Found Online | Ep.279",
+          "How My Podcast Ranked #1 on Google and Got Cited by AI in Less Than 24 Hours | Ep.278",
+          "How to Repurpose One Podcast Episode Into 100 Pieces of Content To Fuel Your Marketing | Ep.277",
+          "Beyond SEO: Content Is Key To Business Discoverability in 2026 with AI and Social Search | Ep.276",
+          "Personal Branding & Video Podcasts: Build Trust & Grow Your Business | Ep.275",
+          "How To Use Video Podcasts for Content Marketing and Business Growth | Ep.274"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Beyond SEO: Content Is Key To Business Discoverability in 2026 with AI and Social Search | Ep.276"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1523421550",
@@ -3345,7 +3937,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=product%20management&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Great technical leadership requires more than just great coding skills. It requires a variety of other skills that are not well-defined, and they are not something that we can fully learn in any school or book. Hear from experienced technical leaders sharing their journey and philosophy for building great technical teams and achieving technical excellence. Find out what makes them great and how to apply those lessons to your work and team.",
+        "homepage": "https://techleadjournal.dev",
+        "ownerName": "Henry Suryawirawan",
+        "ownerEmail": "henry.ken@gmail.com",
+        "totalItemsInFeed": 276,
+        "lastPublishedAt": "Mon, 13 Jul 2026 12:00:00 GMT",
+        "recentEpisodeTitles": [
+          "Ex-Gojek CTO: Why the Age of AI Rewards Builders as Judgment Becomes Expensive",
+          "The AI Productivity Paradox: Why 10X Output Doesn't Mean 10X Business Outcome",
+          "The Hidden Stories Sabotaging Your Culture Change",
+          "Creator of Meta's Hack: Your AI Will Always Cheat — Here's How to Stop It",
+          "Eric Ries: Why Good Tech Companies Go Bad, and How to Stop It",
+          "Why Your AI Strategy Is Failing: The AI Paradox of Optimizing Coding Alone",
+          "The Future of Code Review: Stop Reviewing Line-by-Line, Start Governing AI Agents",
+          "FeatureOps: The Safety Net You Need When Shipping with AI"
+        ],
+        "guestPattern": {
+          "matches": [
+            "FeatureOps: The Safety Net You Need When Shipping with AI"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1626967354",
@@ -3372,7 +3992,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=b2b%20saas&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "We talk about building software companies in Europe. In the ARRtist on AIR podcast, successful B2B SaaS founders, top investors, leading industry partners and experts provide their hard learnings, valuable tips and insights beyond the obvious. In the interviews, we talk to them about how software founders can increase ARR, how to scale an organisation, and which go-to-market strategies lead to success in the DACH market. How to improve the most important KPIs in SaaS and for B2B software? What added value do venture capital and private equity investors offer? Or is it worth bootstrapping a SaaS startup? In short: This podcast will help you scale B2B SaaS companies - informative, entertaining and straightforward.",
+        "homepage": "https://arrtist.net/",
+        "ownerName": "Jannis Bandorski, Julius Göllner and Matthias Ernst (Founder of B2B SaaS network ARRtist)",
+        "ownerEmail": "podcast@arrtist.net",
+        "totalItemsInFeed": 275,
+        "lastPublishedAt": "Tue, 20 Jan 2026 07:38:53 +0000",
+        "recentEpisodeTitles": [
+          "276: Von zwei Informatikern zu 15.000 Kunden - Clockodo´s SaaS Journey",
+          "275: Tägliche Relevanz: Wie re:cap sich von transaktionaler Debt-Finanzierung zur Fintech-Plattform entwickelt",
+          "274: Composable Software: Hellgate mit einem neuen Ansatz, Enterprise Kunden im Paymentbereich zu gewinnen",
+          "273: Wie man aus Daten Produkte baut: Die Strategie hinter Statista und ECDB",
+          "271: Pennylane vs. DATEV? How a French unicorn wants to shake up the German accounting market",
+          "270: Voice meets AI: So verkürzt Found die Zeit fürs Active Sourcing um 90 %",
+          "269: Current Benchmarks in SaaS and AI Pricing",
+          "268: Wie denkt ein AI-native Gründer über Software in 2025?"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1566762744",
@@ -3399,7 +4045,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=seo&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Learn how to think like a marketer and grow like a business. Hosted by a professional growth marketer, this podcast simplifies proven marketing, SEO, and conversion strategies for Etsy sellers. Discover how to stand out in a sea of shops, attract more traffic, improve your listings, and scale your Etsy business with confidence.",
+        "homepage": "https://www.growmyetsyshop.com/",
+        "ownerName": "Jered Robinson",
+        "ownerEmail": "growmyetsyshop@gmail.com",
+        "totalItemsInFeed": 274,
+        "lastPublishedAt": "Fri, 24 Jul 2026 17:31:00 +0000",
+        "recentEpisodeTitles": [
+          "Answering Questions From Real Etsy Sellers",
+          "I Know Why Your Etsy Shop Isn't Growing",
+          "Replay - How to Use Price Anchoring to Sell More on Etsy",
+          "The Copywriting Test That Can Save Your Etsy Website",
+          "The Etsy Listing Fix That Can Improve Conversions",
+          "Your Etsy Dashboard Is Telling You What to Fix",
+          "The New Etsy Ads Update: How to Control Spend, Boost ROAS, and Scale Smarter",
+          "5 Steps to Make Your Customer The Hero"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1539990265",
@@ -3748,7 +4420,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=b2b%20saas&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "If you're interested in B2B Revenue Leadership this is the show for you. From the founder of The Brutal Truth about Sales & Selling and The Sales Questions PodCast. This PodCast is Focused on Leadership in the B2B Space to drive revenue by using the most modern and scientific approaches. If you are a CEO, VC, CRO, CMO or want to be one some day this PodCast is for you. If you like Tim Ferriss, Bill Burr, Dave Ramsey, Serial, Reply All, The Art of Charm, HBR, WTF, Startup, Motley Fool, Money, Gimlet, TEDTalk, NPR, EOFIRE, The TOP, Ziglar, Hustler, Advanced Selling, SaaSTR, VC, Salesman Red, Sales Gravy jeb blunt jocko GaryVEE you will like this.",
+        "homepage": "http://b2brevenue.libsyn.com/podcast",
+        "ownerName": "B2B Sales, Marketing and Growth Hacking",
+        "ownerEmail": "briangburns@me.com",
+        "totalItemsInFeed": 100,
+        "lastPublishedAt": "Wed, 12 Mar 2025 11:02:10 +0000",
+        "recentEpisodeTitles": [
+          "THE #1 THING HOLDING YOU AND YOUR COMPANY BACK AND HOW TO FIX IT",
+          "THE SECRET TO GETTING REPS TO PRACTICE AND IMPROVE THEIR SALES SKILLS",
+          "HOW TO EXECUTE A TOP DOWN EXECUTIVE SALE IN B2B ENTERPRISE",
+          "HOW THIS LEADER TEACHES HIS REP TO ENGAGE WITH PROSPECTS",
+          "HOW THIS LEADER HELPS HIS TEAM CLOSE HUGE ENTERPRISE DEALS",
+          "THE SECRETS TO SELLING TO THE CFO AND CLOSING THE DEAL",
+          "HOW THIS LEADER STAYS FOCUSED AND EFFECTIVE IN STARTUP",
+          "HOW TO LEAD A TEAM WITH NO INBOUND AND IN THE TOUGHEST MARKET"
+        ],
+        "guestPattern": {
+          "matches": [
+            "HOW THIS LEADER TEACHES HIS REP TO ENGAGE WITH PROSPECTS",
+            "HOW TO LEAD A TEAM WITH NO INBOUND AND IN THE TOUGHEST MARKET"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1745714967",
@@ -3880,7 +4581,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=b2b%20saas&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "A show for CEO's, CMO's CRO's and Venture Capitalists If you are in a B2B Leadership role this is the podcast for you. The founder of \"The Brutal Truth About Sales & Selling\" interviews the most thought-provoking guests. We will cover what is working today in Sales & Marketing. If you like Tim Ferriss, Bill Burr, Dave Ramsey, Serial, Reply All, The Art of Charm, HBR, WTF, Startup, Motley Fool, Money, Gimlet, TEDTalk, NPR, EOFIRE, The TOP, Ziglar, Hustler, Advanced Selling, Salesman Red, Sales Gravy jeb blunt jocko GaryVEE SaaStr VC you will like this.",
+        "homepage": "http://www.b2bRevenue.com",
+        "ownerName": "B2B Revenue b2bRevenue.com Brian G. Burns",
+        "ownerEmail": "briangburns@me.com",
+        "totalItemsInFeed": 217,
+        "lastPublishedAt": "Wed, 12 Mar 2025 11:02:45 +0000",
+        "recentEpisodeTitles": [
+          "WHY THIS LEADER SEES THE CRO ROLE VERY DIFFERENT AND HOW IT WORKS",
+          "THE SECRET TO GETTING REPS TO PRACTICE AND IMPROVE THEIR SALES SKILLS",
+          "HOW THIS LEADER HELPS HIS TEAM CLOSE HUGE ENTERPRISE DEALS",
+          "HOW THIS LEADER TEACHES HIS REP TO ENGAGE WITH PROSPECTS",
+          "HOW TO GET YOUR SALES TEAM FOCUSED AND ON TRACK IN B2B SALES",
+          "THE SECRETS TO SELLING TO THE CFO AND CLOSING THE DEAL",
+          "HOW THIS LEADER GETS THE MOST OUT OF HIS TEAM IN B2B SALES",
+          "HOW TO BOOTSTRAP REVENUE AT A EARLY STAGE STARTUP"
+        ],
+        "guestPattern": {
+          "matches": [
+            "HOW THIS LEADER TEACHES HIS REP TO ENGAGE WITH PROSPECTS"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-689329574",
@@ -4173,7 +4902,37 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=devtools&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "We investigate what it takes to grow developer tools and AI DevTools. Topics include developer marketing, DevRel, developer advocacy and developer experience. Featuring founders and key people from the likes of Vercel, ElevenLabs and OpenAI. Scaling DevTools is sponsored by WorkOS.",
+        "homepage": "http://scalingdevtools.com",
+        "ownerName": "Scaling DevTools",
+        "ownerEmail": "jack@scalingdevtools.com",
+        "totalItemsInFeed": 194,
+        "lastPublishedAt": "Fri, 10 Jul 2026 14:04:15 +0100",
+        "recentEpisodeTitles": [
+          "Kim Maida on the DevRel Flywheel, AI, and Measuring What Matters",
+          "Robby Russell on Oh My Zsh, Developer Experience, and Open Source",
+          "Swyx and Louis Knight-Webb @ AI Engineer Europe: DevTools, code mode, and the future of AI engineering",
+          "Acquiring a startup: what to do AFTER the deal closes - with Dan Moore from FusionAuth",
+          "Joel Griffith from browserless: from GitHub issue to bootstrapped business",
+          "Cloudflare devs @ AI Engineers Europe (Sunil Pai, Matt Carey & Thomas Ankcorn)",
+          "Making AI multiplayer with Maggie Appleton from GitHub Next @ AIE Europe",
+          "AI broke traditional infra - with Kyle from Depot.dev @ AIE Europe"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Acquiring a startup: what to do AFTER the deal closes - with Dan Moore from FusionAuth",
+            "Making AI multiplayer with Maggie Appleton from GitHub Next @ AIE Europe",
+            "AI broke traditional infra - with Kyle from Depot.dev @ AIE Europe"
+          ],
+          "matchCount": 3,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1459030723",
@@ -4200,7 +4959,41 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=b2b%20saas&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The Finite by Clarity podcast is the leading B2B marketing podcast, sitting down with the world's most innovative B2B marketers in the tech, software & SaaS sectors to talk all things B2B marketing & B2B growth. Our B2B Marketing Podcast podcast explores the latest trends and challenges in B2B marketing by interviewing leading senior marketers from across B2B technology, software & SaaS companies. In each episode of the Finite By Clarity B2B Marketing podcast, our host Jodi Norris sits down to talk B2B marketing with an innovative and ambitious senior marketers and CMOs from a B2B technology companies, exploring trends, challenges and practical tips. Listen to the B2B marketing podcast on your preferred platform, or visit our library of episodes at clarity.global.",
+        "homepage": "https://www.clarity.global/podcast/finite-by-clarity",
+        "ownerName": "Jodi Norris",
+        "ownerEmail": null,
+        "totalItemsInFeed": 190,
+        "lastPublishedAt": "Mon, 20 Jul 2026 05:00:00 +0100",
+        "recentEpisodeTitles": [
+          "#189 - Why Most Marketing Should Fail with Amanda Cole, CMO at Bloomreach",
+          "#188 - Enterprise Agility and Scaling Effectiveness with Carol Carpenter, CMO at Cohesity",
+          "Mini-episode: Big News at Finite!",
+          "#187 - Attracting B2B tech investors with Liam McLaughlin, Managing Partner, Europe at Clarity",
+          "#186 - Positioning for Category Leadership and True Differentiation, with Matt Hodkinson, Co-Founder and CEO at Tylt",
+          "#185 - Is SaaS Really Dead? AI Agents, Vibe Coding and Repositioning with Antony Cousins, VP Marketing at Meltwater",
+          "#184 - Disruptive Technology, Adaptation and Hyper‑Growth with Caitlin Allen, SVP of Market and Chair at Simbe Robotics",
+          "#183 - The 2026 CMO: AI, Smaller Teams and the New Rules of Marketing Leadership with Kat Wendelstadt, CMO at Electric Twin"
+        ],
+        "guestPattern": {
+          "matches": [
+            "#189 - Why Most Marketing Should Fail with Amanda Cole, CMO at Bloomreach",
+            "#188 - Enterprise Agility and Scaling Effectiveness with Carol Carpenter, CMO at Cohesity",
+            "#187 - Attracting B2B tech investors with Liam McLaughlin, Managing Partner, Europe at Clarity",
+            "#186 - Positioning for Category Leadership and True Differentiation, with Matt Hodkinson, Co-Founder and CEO at Tylt",
+            "#185 - Is SaaS Really Dead? AI Agents, Vibe Coding and Repositioning with Antony Cousins, VP Marketing at Meltwater",
+            "#184 - Disruptive Technology, Adaptation and Hyper‑Growth with Caitlin Allen, SVP of Market and Chair at Simbe Robotics",
+            "#183 - The 2026 CMO: AI, Smaller Teams and the New Rules of Marketing Leadership with Kat Wendelstadt, CMO at Electric Twin"
+          ],
+          "matchCount": 7,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1490056807",
@@ -4307,7 +5100,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=devtools&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "A podcast about developer tools and the people who make them. Join us as we embark on a journey to explore modern developer tooling and interview the people who make it possible. We love talking to the creators front-end frameworks (React, Solid, Svelte, Vue, Angular, etc), JavaScript and TypeScript runtimes (Node, Deno, Bun), Languages (Unison, Elixor, Rust, Zig), web tech (WASM, Web Containers, WebGPU, WebGL), database providers (Turso, Planetscale, Supabase, EdgeDB), and platforms (SST, AWS, Vercel, Netlify, Fly.io).",
+        "homepage": "https://devtools.fm",
+        "ownerName": "Andrew Lisowski, Justin Bennett",
+        "ownerEmail": "hosts@devtools.fm",
+        "totalItemsInFeed": 176,
+        "lastPublishedAt": "Mon, 22 Jun 2026 03:05:51 GMT",
+        "recentEpisodeTitles": [
+          "Jacob Beckerman - Macro",
+          "Rita Kozlov and Steve Faulkner - Cloudflare",
+          "Jeff Dickey - Mise, HK, Fnox, and Aube",
+          "Sam Goodwin - Alchemy",
+          "Elio Struyf - Front Matter CMS, Demo Time",
+          "Alem Tuzlak - Tanstack Dev Tools and Tanstack AI",
+          "Paolo Ricciuti - Svelte, TMCP",
+          "Mark Erikson - Redux, Replay.io"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1059205805",
@@ -4468,7 +5287,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=b2b%20saas&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Die Funky Flywheels Show ist der Podcast für ambitionierte B2B-SaaS- & AI-Executives und Investoren, die moderne High-Performance-Unternehmen aufbauen wollen. Die meisten Unternehmen scheitern nicht an fehlender Ambition. Sondern daran, dass Wachstum schneller entsteht als Klarheit. Nach der Arbeit mit über 150 VC-finanzierten Start-ups und Scale-ups zeigen sich immer wieder dieselben Muster: Abhängigkeit von Einzelpersonen statt skalierbarer Systeme Wachstum ohne ganzheitlich strukturierte GTM-Motions Isolierte AI-Initiativen ohne Gesamtverzahnung Teams, die schneller wachsen als ihre Führungssysteme Moderne Skalierungsprobleme gehen deutlich über den reinen Vertrieb hinaus. AI, Executive Performance, Entscheidungsqualität, organisatorische Klarheit und intelligente Operating Systems verändern fundamental, wie leistungsfähige Unternehmen aufgebaut und geführt werden. Genau darum geht es",
+        "homepage": "https://www.rowing8.com",
+        "ownerName": "Björn W. Schäfer | Entrepreneur, Business Angel & Book Author",
+        "ownerEmail": null,
+        "totalItemsInFeed": 161,
+        "lastPublishedAt": "Sun, 19 Jul 2026 08:00:00 +0200",
+        "recentEpisodeTitles": [
+          "SPICED Qualification Scorecard: datenbasiert erkennen, welcher Deal wirklich kommt | Summer Break Best Of - EP 164 | Björn W. Schäfer",
+          "Q1 Board Meeting und bereits deutlich hinter den Zielen | Summer Break Best Of - EP 162 | Björn W. Schäfer",
+          "Sales-Kultur: Vom Zufallsprodukt zum Performance-Element - EP 161 | Björn W. Schäfer",
+          "Wie Sales Leader und CROs zum echten Partner für Finance und Investoren werden: Pipeline Management Beyond Claude Code - EP 160 | Björn W. Schäfer",
+          "Warum mehr Speed dein Wachstum bremst: Die Flywheel Formel (Force - Friction) x Speed - EP 160 | Björn W. Schäfer",
+          "Der gefährlichste Satz im Discovery-Call: „Wir machen das auf jeden Fall!“ - EP 158 | Björn W. Schäfer",
+          "Eigenschaften der Top 1%-Founder und was die Forschung sagt - EP 157 | Olaf Ringelband",
+          "Qualifizierte Pipeline: der wichtigste Frühindikator für Wachstum - EP 156 | Björn W. Schäfer"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1503033992",
@@ -5041,7 +5886,40 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=indie%20hacker&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Lucas and Luna explore the world of solo developers and indie hackers building SaaS side projects into sustainable businesses. Each episode examines a specific founder's journey — from the first line of code to first paying customer, through product-market fit and the grind of customer support alone. Lucas brings the numbers: revenue splits, churn rates, customer acquisition costs, and the real economics of a one-person tech company. Luna pushes on the human side: burnout, motivation, the loneliness of building in public, and the moment when a side project starts earning more than a day job. Together they dissect case studies like Pieter Levels' Nomad List, Marc Köhlbrugge's Bouncy Ball, and TinySeed-funded startups, always with concrete data and honest talk about failure. This is for the developer who has a domain name but hasn't launched, the bootstrapper hitting a growth plateau, and ",
+        "homepage": "https://www.fexingo.com/",
+        "ownerName": "Fexingo",
+        "ownerEmail": "business_podcasts@fexingo.com",
+        "totalItemsInFeed": 130,
+        "lastPublishedAt": "Sat, 25 Jul 2026 22:47:56 +0000",
+        "recentEpisodeTitles": [
+          "How a Solo Dev Hit 10K MRR With an Open Source Product",
+          "How a Solo Dev Hit 10K MRR With a Product Sold Only at Retail Stores",
+          "How a Solo Dev Hit 10K MRR Selling Only via SMS",
+          "How a Solo Dev Hit 10K MRR by Selling Only on Gumroad",
+          "How a Solo Dev Hit 10K MRR With a Product Selling Only at Conferences",
+          "How a Solo Dev Hit 10K MRR With an API-First Product",
+          "How a Solo Dev Hit 10K MRR With a Product That Sells Only on Hacker News",
+          "How a Solo Dev Hit 10K MRR With a Product Built for Non-Techies"
+        ],
+        "guestPattern": {
+          "matches": [
+            "How a Solo Dev Hit 10K MRR With an Open Source Product",
+            "How a Solo Dev Hit 10K MRR With a Product Sold Only at Retail Stores",
+            "How a Solo Dev Hit 10K MRR With a Product Selling Only at Conferences",
+            "How a Solo Dev Hit 10K MRR With an API-First Product",
+            "How a Solo Dev Hit 10K MRR With a Product That Sells Only on Hacker News",
+            "How a Solo Dev Hit 10K MRR With a Product Built for Non-Techies"
+          ],
+          "matchCount": 6,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1657968325",
@@ -5257,7 +6135,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=developer%20experience&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Le podcast qui aide les développeur.se.s à gagner en expérience, sans parler code. Dans Developer Experience, je discute avec des développeur.se.s et tech leaders de leur expérience et leurs apprentissages pour permettre aux profils tech de construire leur vision et monter plus vite en compétences. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
+        "homepage": "https://podcast.ausha.co/developer-experience",
+        "ownerName": "Donatien Delalu",
+        "ownerEmail": "gestion@donatienleon.com",
+        "totalItemsInFeed": 111,
+        "lastPublishedAt": "Fri, 24 Jul 2026 05:00:00 +0000",
+        "recentEpisodeTitles": [
+          "[BEST-OF] Rémi : Du code au management, puis l'envie de tout recommencer",
+          "Sylvain : \"Je ne suis pas fait pour partir de zéro. Je suis fait pour accélérer.\"",
+          "[EXTRAIT] De 8 à 25 PM : construire l'orga produit qui permet de scaler — Sylvain Ramousse",
+          "Guillaume : Quand faire circuler le savoir devient un avantage compétitif",
+          "[EXTRAIT] Se rendre visible pour apprendre, pas pour briller — Guillaume Grillat",
+          "[BEST OF] Thomas : Le piège du perfectionnisme qui tue les startups",
+          "Adrien : Construire une équipe de 30 personnes depuis le début et les leçons de l’hypercroissance",
+          "[EXTRAIT] Ce que l'IA ne peut pas (encore) faire à votre place — Adrien Blandin"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-396900791",
@@ -5789,7 +6693,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=developer%20experience&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Minnie Driver questions everything... and her acclaim as an actor and musician is undoubtedly rooted in her enraptured observations of the world around her. Now, Minnie sits down with experts and trailblazers across disciplines and asks them the same seven mini questions, showing even small questions can uncover larger truths about happiness, failure, love, loss and belonging. In interviewing a range of characters, Minnie questions... how are we the same? How are we different? How do we become who we are? Minnie questions... because it is the questions we ask that help us understand the world around us, and ourselves.",
+        "homepage": "https://www.iheart.com/podcast/1119-minnie-questions-with-min-79666915/",
+        "ownerName": "iHeartPodcasts",
+        "ownerEmail": "applepodcast@howstuffworks.com",
+        "totalItemsInFeed": 85,
+        "lastPublishedAt": "Wed, 30 Apr 2025 07:15:00 +0000",
+        "recentEpisodeTitles": [
+          "Richard E. Grant",
+          "Henry Driver (the Sequel!)",
+          "Governor Andy Beshear",
+          "Re-Release: Michelle Zauner",
+          "Re-Release: Alan Cumming",
+          "Governor Gretchen Whitmer",
+          "Kweku Mandela",
+          "Re-Release: Colman Domingo"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1329033399",
@@ -6135,7 +7065,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=developer%20experience&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "The podcast where deep conversations meet expansive ideas. Hosted by journalist and psychedelic therapist Rana Rahimpour, Obsicast dives into the transformative realms of spirituality, psychedelics, esoteric science, and mental health. Each episode features thought-provoking dialogues with experts, visionaries, and storytellers from around the globe, bridging ancient wisdom with modern perspectives.",
+        "homepage": "https://castbox.fm/ch/3148030",
+        "ownerName": "rana rahimpour",
+        "ownerEmail": "obsicast@gmail.com",
+        "totalItemsInFeed": 67,
+        "lastPublishedAt": "Fri, 14 Nov 2025 11:29:05 GMT",
+        "recentEpisodeTitles": [
+          "Become Awake in Your Dreams: Charlie Morley on the Power & Science of Lucid Dreaming",
+          "Psilocybin & Schizophrenia — Ben’s Story",
+          "One Psilocybin Session Changed Everything",
+          "Psychedelic Cannabis: The Hidden Medicine That Can Rival Ayahuasca — with Rich Tyo",
+          "Psychedelic Healing, Iranian Rituals & Love | Dr. Ahoo Yara at Breaking Convention 2025",
+          "Why Every Hospital Needs a Shaman | Dr. Simon Ruffell",
+          "From Suicidal to Thriving: How Psychedelics Are Changing Lives",
+          "War on Drugs or War on Wisdom? | Two Maestros Meet Eye to Eye"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Psychedelic Cannabis: The Hidden Medicine That Can Rival Ayahuasca — with Rich Tyo"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1734995830",
@@ -6733,7 +7691,41 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=devtools&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Interviews with interesting people in the devtools space. From security to dev focused infrastructure, and from homomorphic encryption to privacy and decentralization, we discuss the technical details around devtools.",
+        "homepage": "https://podcast.console.dev",
+        "ownerName": "Console",
+        "ownerEmail": "hello@console.dev",
+        "totalItemsInFeed": 45,
+        "lastPublishedAt": "Thu, 6 Jul 2023 06:00:00 +0000",
+        "recentEpisodeTitles": [
+          "Cloud infra, with Kurt Mackey (Fly.io) - S04E11",
+          "Serverless databases, with Monica Sarbu (Xata) - S04E10",
+          "Creating Julia, with Jeff Bezanson (JuliaHub) - S04E09",
+          "WebAssembly, with Matt Butcher (Fermyon) - S04E08",
+          "Why engineering sucks, with Eli Schleifer (Trunk) - S04E07",
+          "Frontend platforms, with Matt Biilmann (Netlify) - S04E06",
+          "Devrel, with Christina Warren (GitHub) - S04E05",
+          "Shell scripting, with Steve Lee (Microsoft) - S04E04"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Cloud infra, with Kurt Mackey (Fly.io) - S04E11",
+            "Serverless databases, with Monica Sarbu (Xata) - S04E10",
+            "Creating Julia, with Jeff Bezanson (JuliaHub) - S04E09",
+            "WebAssembly, with Matt Butcher (Fermyon) - S04E08",
+            "Why engineering sucks, with Eli Schleifer (Trunk) - S04E07",
+            "Frontend platforms, with Matt Biilmann (Netlify) - S04E06",
+            "Shell scripting, with Steve Lee (Microsoft) - S04E04"
+          ],
+          "matchCount": 7,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1355438749",
@@ -6809,7 +7801,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=indie%20hacker&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Welcome to the Culture of Code Podcast! Each week, we interview successful solo SaaS founders and indie hackers who share their journeys, insights, and strategies for building thriving businesses in the tech industry. Join us as we uncover the secrets to their success and inspire your own journey!",
+        "homepage": "https://podcasters.spotify.com/pod/show/cultureofcodepodcast",
+        "ownerName": "Felix Thea",
+        "ownerEmail": "cultureofcode@gmail.com",
+        "totalItemsInFeed": 42,
+        "lastPublishedAt": "Thu, 08 May 2025 17:31:31 GMT",
+        "recentEpisodeTitles": [
+          "The Untapped SaaS Launch Strategy That Made Me $65K in 48 Hours",
+          "This Indiehacker Built a $300K a Year Saas After Years of Failure",
+          "I Built a $12k/Month Shopify App Business in 12 Months",
+          "I Launched an AI Presentation SaaS Startup in 4 Hours - Now with 20K Users",
+          "He Makes $9K/Month With a Google Sheets Add-On (SaaS)",
+          "This Notion Integration Makes $37K/Month! (How He Did It)",
+          "I became a software engineer in one year | bootcamp, ADHD, and landing the job",
+          "i quit my stable career at 36 to learn data science..."
+        ],
+        "guestPattern": {
+          "matches": [
+            "I Launched an AI Presentation SaaS Startup in 4 Hours - Now with 20K Users",
+            "He Makes $9K/Month With a Google Sheets Add-On (SaaS)"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-348690336",
@@ -7125,7 +8146,42 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=indie%20hacker&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Welcome to the Code and Conquer Podcast, hosted by Tobias Arweiler, indie hacker and founder of Ice Bear Labs. Join us as we dive into the fascinating world of indie hackers, exploring their journeys, challenges, and triumphs. Every episode features a one-on-one conversation with a unique entrepreneur, focusing on their experiences, wisdom, and insights. From $0 MRR to successful startups, learn from these inspiring stories and discover what it takes to turn your dreams into reality. Grab a cup of coffee, relax, and get ready for an hour of captivating conversation. Subscribe now! 😎🚀🎧",
+        "homepage": "https://codeandconquer.fm",
+        "ownerName": "Tobias Arweiler",
+        "ownerEmail": "tobias@icebearlabs.com",
+        "totalItemsInFeed": 35,
+        "lastPublishedAt": "Fri, 07 Feb 2025 08:00:00 GMT",
+        "recentEpisodeTitles": [
+          "#033 Building a $15K/Month MVP Agency with Janu Lingeswaran",
+          "#032 Scaling Down to Scale Up with Alex Suzuki",
+          "#031 The Art of Not Giving Up with Dmytro Krasun",
+          "#30 Selling your startup and buying it back with Steve Ridout",
+          "#029 Building for Tech B2B with Lukas Hermann",
+          "#028 Quitting the Traditional Path to 30k MRR with Ali Salah",
+          "#027 From 0 to 100k MRR with Marie Martens",
+          "#026 Baking productized services with Alex Szczurek"
+        ],
+        "guestPattern": {
+          "matches": [
+            "#033 Building a $15K/Month MVP Agency with Janu Lingeswaran",
+            "#032 Scaling Down to Scale Up with Alex Suzuki",
+            "#031 The Art of Not Giving Up with Dmytro Krasun",
+            "#30 Selling your startup and buying it back with Steve Ridout",
+            "#029 Building for Tech B2B with Lukas Hermann",
+            "#028 Quitting the Traditional Path to 30k MRR with Ali Salah",
+            "#027 From 0 to 100k MRR with Marie Martens",
+            "#026 Baking productized services with Alex Szczurek"
+          ],
+          "matchCount": 8,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1719459894",
@@ -7151,7 +8207,41 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=developer%20experience&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "All things personal and spiritual development with your sassy host, me , Elise Morgan! I am a former personal trainer, fitness model and IFBB Pro Athlete turned Motivational Speaker, Author and Certified Life Coach. This is your go-to place for real talk on real life topics—mindset, relationships, divorce, dating, fitness, finances, confidence, transformation , spirituality, comeback stories, and so much more. Guiding YOU to transform the way you think, speak, and see yourself so that you can show up in life CONFIDENT HAPPY AND POWERFUL",
+        "homepage": "https://www.elisemorgancoaching.com",
+        "ownerName": "Elise Morgan",
+        "ownerEmail": "elisemorgan@coachelisemorgan.com",
+        "totalItemsInFeed": 33,
+        "lastPublishedAt": "Mon, 23 Jun 2025 04:00:00 GMT",
+        "recentEpisodeTitles": [
+          "EPISODE 33 - INSIDE PSYCHEDELIC THERAPY -REAL SOUL WORK WITH JULIAN BERMUDEZ",
+          "EPISODE 32- WHAT TO DO WHEN YOU FEEL LOST AND STUCK IN LIFE .... WHAT THE FUNK?? WITH MOLLY SMITH",
+          "EPISODE 31- WHO IS HELPING WOMEN ONVER 40 BURN FAT AND BUILD CONFIDENCE? MEET MELISSA NEIL",
+          "EPISODE 30- TATS, TEACHING AND TASTY BAKES WITH MY GUEST PHIL JANUSZEWSKI",
+          "EPISODE 29- LET IT BE EASY! LET IT BE FUN! WITH MY GUEST MARY GOODEN",
+          "EPISODE 28-FROM GRIEVING MOTHER TO THRIVING SOUL LEADER WITH MY GUEST BRENDA STAAT-TOMLINSON",
+          "EPISODE 27- GET THROUGH DIVORCE, THRIVE AND BLOSSOM WITH MY GUEST KIMBERLY LORAH",
+          "EPISODE 26- DEATH, GRIEF AND BETRAYAL WITH MY GUEST NICHOLE HAUGEN"
+        ],
+        "guestPattern": {
+          "matches": [
+            "EPISODE 33 - INSIDE PSYCHEDELIC THERAPY -REAL SOUL WORK WITH JULIAN BERMUDEZ",
+            "EPISODE 32- WHAT TO DO WHEN YOU FEEL LOST AND STUCK IN LIFE .... WHAT THE FUNK?? WITH MOLLY SMITH",
+            "EPISODE 30- TATS, TEACHING AND TASTY BAKES WITH MY GUEST PHIL JANUSZEWSKI",
+            "EPISODE 29- LET IT BE EASY! LET IT BE FUN! WITH MY GUEST MARY GOODEN",
+            "EPISODE 28-FROM GRIEVING MOTHER TO THRIVING SOUL LEADER WITH MY GUEST BRENDA STAAT-TOMLINSON",
+            "EPISODE 27- GET THROUGH DIVORCE, THRIVE AND BLOSSOM WITH MY GUEST KIMBERLY LORAH",
+            "EPISODE 26- DEATH, GRIEF AND BETRAYAL WITH MY GUEST NICHOLE HAUGEN"
+          ],
+          "matchCount": 7,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1863491943",
@@ -7202,7 +8292,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=web%20performance&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Cut through the noise with the B2B Performance Marketing Podcast - straight-talking insights from Louis Halton Davies & Maelien Halton at Web Marketer. Each short, punchy episode tackles real-world B2B advertising challenges, from rising CPLs and Google Ads changes to attribution chaos and CRM integration. Perfect for senior marketers looking to improve lead quality, scale results, and make sense of the data.",
+        "homepage": "https://webmarketeruk.com/podcast-signup/",
+        "ownerName": "Web Marketer",
+        "ownerEmail": "louishd@webmarketeruk.com",
+        "totalItemsInFeed": 31,
+        "lastPublishedAt": "Tue, 16 Jun 2026 23:01:00 GMT",
+        "recentEpisodeTitles": [
+          "30. The AI Advantage - How to Prepare Your B2B Marketing for AI with Better Data and Strategy",
+          "29. Grazing vs Dabbling - The B2B PPC Management Framework That Stops Wasted Optimisation Time",
+          "28. Don't Get Burned - B2B PPC Agency Red Flags Explained",
+          "27. The Many Hats of a Modern B2B Performance Marketer",
+          "26. Top 5 (Anniversary episode)",
+          "25. Fix the Drop - How to recover from a B2B Google Ads performance drop without guesswork",
+          "24. [Topic Request] One Thing To Focus On in B2B Google Ads",
+          "23. Why B2B Marketing Data Enablement Leads to Better (And Faster) Decisions"
+        ],
+        "guestPattern": {
+          "matches": [
+            "30. The AI Advantage - How to Prepare Your B2B Marketing for AI with Better Data and Strategy"
+          ],
+          "matchCount": 1,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1525113509",
@@ -7281,7 +8399,36 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=developer%20experience&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "\"Build To Succeed\" explores the world of building successful tech products by dissecting the experiences of leaders who have brought ideas to life and nurtured them into long-term successes. The show delves into the delicate balance of speed and resourcefulness required in today's business landscape, emphasizing the importance of building \"the right thing, the right way\" – crafting products for longevity while optimizing for business goals. Through interviews with these experienced individuals, listeners will gain insights into navigating the space between launch and long-term growth, making good decisions, and uncovering the patterns that lead to repeated success. Build to Succeed is brought to you by Very Good Ventures.",
+        "homepage": "https://verygood.ventures/",
+        "ownerName": "Very Good Ventures",
+        "ownerEmail": "marketing@verygood.ventures",
+        "totalItemsInFeed": 29,
+        "lastPublishedAt": "Wed, 29 Apr 2026 22:20:41 GMT",
+        "recentEpisodeTitles": [
+          "Steven Stamps — Leadership Lessons for Modern Engineering Teams",
+          "Abdallah Shaban, Google — Fluttering Forward: Innovation and Community in Tech",
+          "Lucas Josefiak, Widgetbook — Role of Design Systems in Software Development",
+          "Thiago Ghisi, Nubank — Scaling Mobile Platforms To Serve 100 Million Customers",
+          "Andrew Tunall, Embrace — From QA-Heavy to AI-Ready: Modernizing Product Delivery",
+          "Transforming UX: The Power of Design Technology",
+          "Frank van Puffelen, Puf — Low-Code, No Fear: Building the Future of Apps With Flutter and LLMs",
+          "Kody Peterson, Foresight Sports — Rebuilding Mobile Architecture With Flutter and 3D Innovation"
+        ],
+        "guestPattern": {
+          "matches": [
+            "Frank van Puffelen, Puf — Low-Code, No Fear: Building the Future of Apps With Flutter and LLMs",
+            "Kody Peterson, Foresight Sports — Rebuilding Mobile Architecture With Flutter and 3D Innovation"
+          ],
+          "matchCount": 2,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1821312666",
@@ -7622,7 +8769,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=web%20performance&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Herzlich Willkommen bei Speedrank, Deinem Podcast mit allen interessanten Infos zu den Themen Suchmaschinenoptimierung (SEO), Online Marketing und Web Performance. Hier verraten wir Dir, welche Trends es im SEO-Bereich gibt, erklären, wie Du Deinen Pagespeed steigern kannst und blicken gemeinsam auf die technischen Aspekte - natürlich einfach und verständlich erläutert. Wir bieten Dir abwechslungsreiche Formate. Zum einen informieren wir Dich in News-Folgen über alle Neuigkeiten zu den Themen SEO und Web Performance. Zum anderen führen wir Interviews mit SEO-Experten aus bestimmten Themenbereichen, um Dir verschiedene Bereiche der Suchmaschinenoptimierung intensiv näherzubringen. Use Cases mit Stimmen von Unternehmen gehören für uns ebenfalls mit dazu. Was funktioniert gut im Bereich Web Performance? Womit haben Unternehmerinnen und Unternehmer in der Praxis gute Erfahrungen gemacht? Wir",
+        "homepage": "https://blog.speedrank.app",
+        "ownerName": "Daniel Flege",
+        "ownerEmail": "speedrank@produktgenuss.de",
+        "totalItemsInFeed": 11,
+        "lastPublishedAt": "Wed, 01 Apr 2020 10:45:00 +0200",
+        "recentEpisodeTitles": [
+          "#010 - Home Office in Zeiten von Corona",
+          "#009 - Schnellere Webseiten dank optimiertem JavaScript",
+          "#008 - konversion.digital night mit Jens Esch",
+          "#007 - Darum solltest Du 2020 Deinen Pagespeed optimieren",
+          "#006 - SEO-Einzelkämpfer mit Denise Kratz von Mailflatrate",
+          "#005 - SEO Day Recap 2019",
+          "#004 - Messenger: Marketing-Kanal der Zukunft? Gast: Janis Schmidt",
+          "#003 - SEO Quickie: Was ist der First Meaningful Paint?"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1395656989",
@@ -8114,7 +9287,33 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=web%20performance&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Stories of people learning web performance.",
+        "homepage": "https://catchingup.dev/_podcasts_/catching-up-with-web-performance/",
+        "ownerName": "Tanner Hodges",
+        "ownerEmail": "news@catchingup.dev",
+        "totalItemsInFeed": 16,
+        "lastPublishedAt": "Thu, 21 Dec 2023 12:07:00 +0000",
+        "recentEpisodeTitles": [
+          "Chris Ferdinandi",
+          "Tammy Everts",
+          "Philip Walton",
+          "Estela Franco",
+          "Karolina Szczur",
+          "Jack Franklin",
+          "Kashyap Kondamudi",
+          "Arturo Silva"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 8,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-566985370",
@@ -8872,7 +10071,35 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=devtools&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Software developers, platform engineers, and sysadmin/operators listen to the biweekly Ambassador podcasts in order to learn how to build cloud platforms and create an effective developer experience (DevEx) for deploying container-based applications to Kubernetes. We also discuss best practices for releasing functionality via continuous delivery pipelines, and we investigate the latest developer tooling, API gateway technology (e.g Envoy), and service mesh implementations. We interview practitioners and senior technical leaders from organizations such as HashiCorp, Lyft, TicketMaster, Headstart, and Buoyant.",
+        "homepage": "https://www.getambassador.io/products/edge-stack/api-gateway",
+        "ownerName": "Livin' On the Edge: Ambassador",
+        "ownerEmail": "feeds@soundcloud.com",
+        "totalItemsInFeed": 5,
+        "lastPublishedAt": "Thu, 26 Sep 2024 12:00:17 +0000",
+        "recentEpisodeTitles": [
+          "S4 Ep2: Unlocking Developer Velocity: API Design and Blackbird’s Game-Changing Tools",
+          "K8s and the cloud- chat with Civos kunal kushwaha",
+          "S3 Ep 16: K8s Monitoring & Observability with Grafana's Vasil Kaftandzhiev",
+          "S3 Ep15: Women in APIs & API Strategies feat. Claire Barrett",
+          "S3 Ep 14: The Four P’s of Platform Engineering for Prosperity Insights feat. Erik Wilde"
+        ],
+        "guestPattern": {
+          "matches": [
+            "K8s and the cloud- chat with Civos kunal kushwaha",
+            "S3 Ep 16: K8s Monitoring & Observability with Grafana's Vasil Kaftandzhiev",
+            "S3 Ep15: Women in APIs & API Strategies feat. Claire Barrett",
+            "S3 Ep 14: The Four P’s of Platform Engineering for Prosperity Insights feat. Erik Wilde"
+          ],
+          "matchCount": 4,
+          "sampleSize": 5,
+          "likelyAcceptsGuests": true
+        }
+      }
     },
     {
       "id": "pod-1581344862",
@@ -9028,7 +10255,27 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=devtools&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "Two-Shot is a podcast where we break down the toughest question in AI with the innovators shaping its future. The show is hosted by Julia Neagu, CEO & co-founder of Quotient AI. Each episode invites a guest to a straight-to-the-point, no-softball, deep(er) dive about the areas they're most passionate about. Two Shot welcomes builders, researchers, and tech enthusiasts.",
+        "homepage": "https://www.quotientai.co",
+        "ownerName": "Quotient AI",
+        "ownerEmail": "julia@quotientai.co",
+        "totalItemsInFeed": 2,
+        "lastPublishedAt": "Wed, 06 Nov 2024 04:41:32 GMT",
+        "recentEpisodeTitles": [
+          "Two-Shot: {Shreya Shankar}{PhD Student, UC Berkeley EECS}",
+          "Two-Shot: {John Berryman} {Principal Consultant, Arcturus Labs} {ex-GitHub Copilot}"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 2,
+          "likelyAcceptsGuests": false
+        }
+      }
     },
     {
       "id": "pod-1499544329",
@@ -9335,7 +10582,27 @@
       "source": "itunes-search-api",
       "sourceUrl": "https://itunes.apple.com/search?term=web%20performance&entity=podcast&limit=50&country=US",
       "capturedAt": "2026-07-26T05:44:43Z",
-      "feedEnrichment": null
+      "feedEnrichment": {
+        "status": "OK",
+        "httpStatus": "200",
+        "fetchedAt": "2026-07-26T05:53:34Z",
+        "description": "NextGen Tech Breakdown is a deep technology podcast focused on explaining modern internet systems, https://volumeshader.com/, AI-powered platforms, browser-based simulations, and hidden experimental websites that test device performance. We aim to make advanced computing concepts understandable for everyone, from beginners to tech enthusiasts. Each episode explores real tools used for stress testing, performance analysis, and system evaluation. Whether it’s GPU shader rendering, AI automation, or web-based simulation engines, we break it down in a clear and engaging way. Hosted on Ausha. See ausha.co/privacy-policy for more information.",
+        "homepage": "https://podcast.ausha.co/nextgen-tech-breakdown-ai-tools-gpu-benchmarks-web-performance-experiments",
+        "ownerName": "Bbb Bbb",
+        "ownerEmail": "bbb160064@gmail.com",
+        "totalItemsInFeed": 1,
+        "lastPublishedAt": "Fri, 17 Apr 2026 09:43:57 +0000",
+        "recentEpisodeTitles": [
+          "VolumeShader Analysis - Understanding Browser-Based GPU Stress Testing"
+        ],
+        "guestPattern": {
+          "matches": [],
+          "matchCount": 0,
+          "sampleSize": 1,
+          "likelyAcceptsGuests": false
+        }
+      }
     }
-  ]
+  ],
+  "enrichmentStrategy": "pass 1: top 48 shows by trackCount; pass 2: round-robin across the 10 matched topics for breadth. Feeds fetched live at ~1 req/sec."
 }

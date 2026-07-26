@@ -113,7 +113,41 @@ export const hasPodcastIndex = Boolean(
 );
 export const hasOpenPageRank = Boolean(env.OPENPAGERANK_API_KEY);
 
-/** True when the app has no database and must serve fixtures instead. */
+/**
+ * Data source mode. Explicit, never inferred from "is the database missing?".
+ *
+ * Inferring the mode hides outages: a broken `DATABASE_URL` would silently look
+ * identical to a deliberate corpus deployment, and the app would serve an empty
+ * scaffold while claiming to be fine.
+ *
+ *  - `corpus` — serve the shipped, timestamped crawl snapshots. The default, and
+ *    what the public demo runs. Live crawling is offered as a best-effort extra.
+ *  - `live`   — crawl and probe real domains on demand. Requires a database.
+ */
+export type OffpageMode = "corpus" | "live";
+
+function readMode(value: string | undefined): OffpageMode {
+  const v = clean(value)?.toLowerCase();
+  if (v === "live") return "live";
+  if (v === "corpus") return "corpus";
+  return hasDatabase ? "live" : "corpus";
+}
+
+export const OFFPAGE_MODE: OffpageMode = readMode(process.env.OFFPAGE_MODE);
+export const isCorpusMode = OFFPAGE_MODE === "corpus";
+export const isLiveMode = OFFPAGE_MODE === "live";
+
+/**
+ * The single workspace this deployment serves.
+ *
+ * Chosen by the server and never accepted from a request, a URL, a cookie or a job
+ * payload. Tenancy in this build is enforced at the repository layer rather than by
+ * Postgres RLS, which is only sound because exactly one workspace exists per
+ * database — see docs/SECURITY.md.
+ */
+export const DEMO_WORKSPACE_ID = "00000000-0000-4000-8000-000000000001";
+
+/** @deprecated Use `OFFPAGE_MODE`. Retained only so older call sites keep compiling. */
 export const isDemoMode = !hasDatabase;
 
 const DEFAULT_APP_URL = "http://localhost:3000";
@@ -138,7 +172,7 @@ export const crawlerUserAgent =
 export function envSummary() {
   return {
     nodeEnv: env.NODE_ENV,
-    demoMode: isDemoMode,
+    mode: OFFPAGE_MODE,
     hasDatabase,
     hasAnthropic,
     hasSessionSecret,

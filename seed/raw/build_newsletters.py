@@ -119,7 +119,7 @@ if __name__ == "__main__":
             "url": r["url"],
             "domain": host,
             "topic": r["subcategory"] or r["category"],
-            "category": r["category"],
+            "category": r["category"] or r["subcategory"],
             "description": r["description"],
             "substackSubdomain": sub,
             "platform": "substack" if sub else None,

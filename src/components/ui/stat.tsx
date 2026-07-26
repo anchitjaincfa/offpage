@@ -6,10 +6,10 @@ import { cn } from "@/lib/utils";
 const statTones = {
   default: "text-foreground",
   primary: "text-primary",
-  earned: "text-earned-foreground",
-  faint: "text-faint-foreground",
-  invisible: "text-invisible-foreground",
-  unknown: "text-unknown-foreground",
+  OBSERVED: "text-observed-foreground",
+  WEAK: "text-weak-foreground",
+  NO_EVIDENCE_FOUND: "text-noevidence-foreground",
+  INCOMPLETE: "text-incomplete-foreground",
 } as const;
 
 export type StatTone = keyof typeof statTones;
@@ -96,8 +96,8 @@ export function Stat({
                 direction === 0
                   ? "text-muted-foreground"
                   : isGood
-                    ? "text-earned-foreground"
-                    : "text-invisible-foreground",
+                    ? "text-observed-foreground"
+                    : "text-noevidence-foreground",
               )}
             >
               <DeltaIcon className="size-3.5" aria-hidden="true" />
