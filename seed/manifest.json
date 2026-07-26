@@ -1,7 +1,7 @@
 {
   "product": "Offpage",
   "corpusVersion": "0.1.0",
-  "generatedAt": "2026-07-26T06:32:28Z",
+  "generatedAt": "2026-07-26T07:31:45Z",
   "captureDate": "2026-07-25",
   "requiresApiKeys": false,
   "userAgent": "OffpageBot/0.1 (+https://github.com/anchitjaincfa/offpage)",
@@ -9,11 +9,11 @@
     "files": 9,
     "sites": 3,
     "posts": 170,
-    "probeRuns": 502,
+    "probeRuns": 692,
     "podcasts": 304,
     "newsletters": 80,
     "quoteRequests": 35,
-    "bytes": 1690437
+    "bytes": 2037591
   },
   "files": [
     {
@@ -55,10 +55,10 @@
     {
       "path": "probes/cloudflare.json",
       "kind": "probe-results",
-      "records": 154,
+      "records": 204,
       "recordType": "probeRuns",
-      "bytes": 499640,
-      "capturedAt": "2026-07-26T06:07:16Z",
+      "bytes": 610343,
+      "capturedAt": "2026-07-26T06:55:44Z",
       "provenance": "live-captured",
       "synthetic": false,
       "sourceUrl": null,
@@ -67,10 +67,10 @@
     {
       "path": "probes/kentcdodds.json",
       "kind": "probe-results",
-      "records": 174,
+      "records": 244,
       "recordType": "probeRuns",
-      "bytes": 243884,
-      "capturedAt": "2026-07-26T06:07:16Z",
+      "bytes": 375360,
+      "capturedAt": "2026-07-26T06:55:44Z",
       "provenance": "live-captured",
       "synthetic": false,
       "sourceUrl": null,
@@ -79,10 +79,10 @@
     {
       "path": "probes/posthog.json",
       "kind": "probe-results",
-      "records": 174,
+      "records": 244,
       "recordType": "probeRuns",
-      "bytes": 261443,
-      "capturedAt": "2026-07-26T06:07:16Z",
+      "bytes": 366418,
+      "capturedAt": "2026-07-26T06:55:44Z",
       "provenance": "live-captured",
       "synthetic": false,
       "sourceUrl": null,
@@ -163,16 +163,16 @@
   "probes": {
     "byProbeAcrossAllSites": {
       "hn-algolia": {
-        "HIT": 37,
-        "MISS": 41
+        "HIT": 64,
+        "MISS": 109
       },
       "wikipedia-exturlusage": {
         "HIT": 2,
         "MISS": 171
       },
       "wayback-cdx": {
-        "HIT": 74,
-        "MISS": 1
+        "HIT": 168,
+        "MISS": 2
       },
       "commoncrawl-referrals": {
         "HIT": 33,
@@ -186,19 +186,19 @@
       {
         "site": "cloudflare",
         "domain": "blog.cloudflare.com",
-        "postsProbed": 25,
-        "probeRuns": 154,
+        "postsProbed": 50,
+        "probeRuns": 204,
         "summary": {
           "hn-algolia": {
-            "HIT": 25,
-            "MISS": 1
+            "HIT": 45,
+            "MISS": 6
           },
           "wikipedia-exturlusage": {
             "HIT": 1,
             "MISS": 50
           },
           "wayback-cdx": {
-            "HIT": 25
+            "HIT": 50
           },
           "commoncrawl-referrals": {
             "HIT": 16,
@@ -214,9 +214,9 @@
               "hn-algolia",
               "wayback-cdx"
             ],
-            "posts": 25,
-            "selection": "newest 25 posts in the inventory, by publishedAt descending",
-            "reason": "one HTTP request per post; capped to stay polite"
+            "posts": 50,
+            "selection": "every post in the inventory",
+            "reason": "one HTTP request per post; the initial capture stopped at the newest 25 per site and the remainder were filled in by seed/raw/probes_fill.py at 0.3s spacing (HN) and 2 workers with a 120s timeout (Wayback)"
           },
           "perSiteRequestProbes": {
             "probes": [
@@ -232,25 +232,27 @@
               "github-issues"
             ],
             "posts": 0
-          }
+          },
+          "postsWithEveryPerPostProbe": 50,
+          "postsInInventory": 50
         }
       },
       {
         "site": "kentcdodds",
         "domain": "kentcdodds.com",
-        "postsProbed": 25,
-        "probeRuns": 174,
+        "postsProbed": 60,
+        "probeRuns": 244,
         "summary": {
           "hn-algolia": {
-            "HIT": 8,
-            "MISS": 18
+            "HIT": 13,
+            "MISS": 48
           },
           "wikipedia-exturlusage": {
             "HIT": 1,
             "MISS": 60
           },
           "wayback-cdx": {
-            "HIT": 25
+            "HIT": 60
           },
           "commoncrawl-referrals": {
             "HIT": 9,
@@ -266,9 +268,9 @@
               "hn-algolia",
               "wayback-cdx"
             ],
-            "posts": 25,
-            "selection": "newest 25 posts in the inventory, by publishedAt descending",
-            "reason": "one HTTP request per post; capped to stay polite"
+            "posts": 60,
+            "selection": "every post in the inventory",
+            "reason": "one HTTP request per post; the initial capture stopped at the newest 25 per site and the remainder were filled in by seed/raw/probes_fill.py at 0.3s spacing (HN) and 2 workers with a 120s timeout (Wayback)"
           },
           "perSiteRequestProbes": {
             "probes": [
@@ -284,25 +286,27 @@
               "github-issues"
             ],
             "posts": 0
-          }
+          },
+          "postsWithEveryPerPostProbe": 60,
+          "postsInInventory": 60
         }
       },
       {
         "site": "posthog",
         "domain": "posthog.com",
-        "postsProbed": 25,
-        "probeRuns": 174,
+        "postsProbed": 60,
+        "probeRuns": 244,
         "summary": {
           "hn-algolia": {
-            "HIT": 4,
-            "MISS": 22
+            "HIT": 6,
+            "MISS": 55
           },
           "wikipedia-exturlusage": {
             "MISS": 61
           },
           "wayback-cdx": {
-            "HIT": 24,
-            "MISS": 1
+            "HIT": 58,
+            "MISS": 2
           },
           "commoncrawl-referrals": {
             "HIT": 8,
@@ -318,9 +322,9 @@
               "hn-algolia",
               "wayback-cdx"
             ],
-            "posts": 25,
-            "selection": "newest 25 posts in the inventory, by publishedAt descending",
-            "reason": "one HTTP request per post; capped to stay polite"
+            "posts": 60,
+            "selection": "every post in the inventory",
+            "reason": "one HTTP request per post; the initial capture stopped at the newest 25 per site and the remainder were filled in by seed/raw/probes_fill.py at 0.3s spacing (HN) and 2 workers with a 120s timeout (Wayback)"
           },
           "perSiteRequestProbes": {
             "probes": [
@@ -336,7 +340,9 @@
               "github-issues"
             ],
             "posts": 0
-          }
+          },
+          "postsWithEveryPerPostProbe": 60,
+          "postsInInventory": 60
         }
       }
     ]
@@ -798,7 +804,7 @@
       "url": "https://hn.algolia.com/api/v1/search",
       "status": "LIVE",
       "keyRequired": false,
-      "note": "No blocking observed."
+      "note": "170 post-scope queries plus 3 domain-scope queries at ~0.3-0.6s spacing. No blocking observed and no request failed."
     },
     {
       "source": "Wikipedia exturlusage",
@@ -812,7 +818,7 @@
       "url": "https://web.archive.org/cdx/search/cdx",
       "status": "LIVE-SLOW",
       "keyRequired": false,
-      "note": "Never blocked, but each CDX call takes 15-25s. A 45s curl timeout with 4 concurrent workers produced 43 spurious timeouts (curl exit 000); those were all re-run sequentially at a 120s timeout and every one resolved to a real HIT/MISS. Repaired runs carry repairedAt/repairAttempts. Lesson for the product: treat a Wayback timeout as 'unknown', never as 'no evidence'."
+      "note": "Never blocked, but each CDX call takes 15-25s. A 45s curl timeout with 4 concurrent workers produced 43 spurious timeouts (curl exit 000); those were all re-run sequentially at a 120s timeout and every one resolved to a real HIT/MISS. Repaired runs carry repairedAt/repairAttempts. Lesson for the product: treat a Wayback timeout as 'unknown', never as 'no evidence'. The 95-post coverage fill applied that lesson from the start (120s timeout, 2 workers, retry before recording anything) and all 95 resolved to a real HIT/MISS with zero ERROR or BLOCKED; filled runs carry filledAt/attempts."
     },
     {
       "source": "Common Crawl CDX",
@@ -870,7 +876,7 @@
     "Common Crawl coverage is a sample, not a census — a MISS means 'no evidence in these three crawls', never 'nobody linked to it'.",
     "Newsletter URLs from the awesome-lists were not liveness-checked; some are years stale.",
     "GitHub issue search is a raw substring match and includes false positives.",
-    "hn-algolia and wayback-cdx cost one request per post and were run on the newest 25 posts per site. wikipedia-exturlusage and commoncrawl-referrals come from a single domain-wide response and were derived for EVERY post at no extra request cost. See probeCoverage inside each seed/probes/<slug>.json.",
+    "hn-algolia and wayback-cdx cost one request per post. The first capture stopped at the newest 25 posts per site; seed/raw/probes_fill.py then ran the remaining 95 posts for real, so all 170 posts now carry an executed run for both probes and none is left unprobed. wikipedia-exturlusage and commoncrawl-referrals come from a single domain-wide response and were derived for EVERY post at no extra request cost. See probeCoverage inside each seed/probes/<slug>.json.",
     "hn-algolia post queries use a free-text search of the post URL, so a hit is not guaranteed to be an exact-URL submission; each post-scope hit carries an exactUrlMatch boolean.",
     "Wikipedia exturlusage matched 283 blog.cloudflare.com URLs at the domain level but only 1 of the 50 inventoried posts - Wikipedia cites older Cloudflare posts than the recent window captured here. The domain-level run retains all 283 as evidence."
   ]
