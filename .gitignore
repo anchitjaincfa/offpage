@@ -39,3 +39,7 @@ yarn-error.log*
 !.vscode/extensions.json
 *.pem
 seed/raw/__pycache__/
+
+# Intermediate capture artifacts (43MB of raw sitemaps/CDX dumps).
+# The curated, timestamped corpus in seed/{sites,probes,opportunities} is what ships.
+seed/raw/

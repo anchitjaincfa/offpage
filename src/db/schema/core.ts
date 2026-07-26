@@ -22,11 +22,11 @@ import {
   index,
   integer,
   jsonb,
+  primaryKey,
   smallint,
   text,
   timestamp,
   unique,
-  uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
 
@@ -68,7 +68,7 @@ export const memberships = offpage.table(
     ...timestamps,
   },
   (t) => [
-    unique("memberships_pk").on(t.workspaceId, t.userId),
+    primaryKey({ name: "memberships_pk", columns: [t.workspaceId, t.userId] }),
     index("memberships_user_idx").on(t.userId, t.workspaceId),
   ],
 );
@@ -155,7 +155,12 @@ export const postUrlAliases = offpage.table(
     firstSeenAt: timestamp("first_seen_at", { withTimezone: true }).notNull(),
     lastSeenAt: timestamp("last_seen_at", { withTimezone: true }).notNull(),
   },
-  (t) => [unique("post_url_aliases_pk").on(t.workspaceId, t.postId, t.urlSha256)],
+  (t) => [
+    primaryKey({
+      name: "post_url_aliases_pk",
+      columns: [t.workspaceId, t.postId, t.urlSha256],
+    }),
+  ],
 );
 
 /**
@@ -270,7 +275,10 @@ export const crawlPostObservations = offpage.table(
     observedAt: timestamp("observed_at", { withTimezone: true }).notNull(),
   },
   (t) => [
-    unique("crawl_post_observations_pk").on(t.workspaceId, t.crawlRunId, t.postId),
+    primaryKey({
+      name: "crawl_post_observations_pk",
+      columns: [t.workspaceId, t.crawlRunId, t.postId],
+    }),
   ],
 );
 

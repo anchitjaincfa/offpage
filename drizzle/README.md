@@ -20,8 +20,10 @@ schema does not and drizzle-kit therefore could not have emitted:
    rely on `MATCH SIMPLE`, the Postgres default: the constraint is satisfied whenever any
    referencing column is NULL.
 2. **Value constraints.** `text(..., { enum: [...] })` is a compile-time-only type in
-   Drizzle; here each one becomes a `CHECK (col IN (...))`. Every `*_sha256 bytea`
-   column additionally carries `CHECK (octet_length(col) = 32)`.
+   Drizzle; here each one becomes a `CHECK (col IN (...))`. Every SHA-256 digest column
+   additionally carries `CHECK (octet_length(col) = 32)` — that means every `*_sha256`
+   column *and* `probe_public_cache.cache_key` / `probe_workspace_cache.cache_key`,
+   which are digests despite the name.
 
 ## Keeping it in sync — manually
 
@@ -79,15 +81,25 @@ Do **not** use `npm run db:push` against a database this file has been applied t
 `drizzle-kit push` diffs against the TS schema only, and would drop every composite
 foreign key and `CHECK` constraint above as "not in the schema".
 
-## Known gap: `pitches.match_id`
+## Composite primary keys
 
-`matches` is the one tenant table that does **not** declare `UNIQUE (workspace_id, id)`
-in `src/db/schema/growth.ts` — it only has `matches_uq` on
-`(workspace_id, audit_id, post_id, workspace_opportunity_id, matcher_version)`. A
-composite FK is therefore impossible, and `pitches.match_id` falls back to a plain
-`REFERENCES offpage.matches (id)`. A pitch can consequently name a match belonging to
-another workspace; nothing in the database prevents it.
+Five tables have no surrogate `id` and are keyed entirely by their natural key:
+`memberships`, `post_url_aliases`, `crawl_post_observations`, `audit_posts` and
+`probe_workspace_cache`. Each declares its `*_pk` constraint as a real
+`PRIMARY KEY (…)` in both this file and `src/db/schema/*.ts`
+(`primaryKey({ name, columns })`). They were briefly `UNIQUE` instead, which left
+those tables with no primary key at all — harmless for correctness but invisible to
+tooling, replication and `information_schema` consumers. All member columns are
+`NOT NULL`, so `PRIMARY KEY` is the strictly stronger and correct declaration.
 
-The fix is a one-line addition to the TS (`unique("matches_ws_id_uq").on(t.workspaceId, t.id)`)
-plus the corresponding constraint and composite FK here. It has deliberately not been
-applied, so the TS schema remains the single source of truth for what it declares.
+`audit_probe_cells` depends on this: its composite FK targets
+`audit_posts (workspace_id, audit_id, post_id)`.
+
+## `pitches.match_id` is tenant-scoped
+
+`matches` declares `matches_ws_id_uq UNIQUE (workspace_id, id)` purely so
+`pitches` can reference it through `FOREIGN KEY (workspace_id, match_id)`. Without
+that unique constraint the FK would have to degrade to a single-column
+`REFERENCES offpage.matches (id)`, which lets a pitch name a match belonging to
+another workspace. If you ever remove `matches_ws_id_uq`, the pitch FK must be
+re-examined in the same commit.

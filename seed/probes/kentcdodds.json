@@ -1,0 +1,4464 @@
+{
+  "site": "kentcdodds",
+  "domain": "kentcdodds.com",
+  "capturedAt": "2026-07-26T06:07:16Z",
+  "postsProbed": [
+    "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+    "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+    "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+    "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+    "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+    "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+    "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+    "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+    "https://kentcdodds.com/blog/2025-in-review",
+    "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+    "https://kentcdodds.com/blog/ai-is-taking-your-job",
+    "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+    "https://kentcdodds.com/blog/2023-in-review",
+    "https://kentcdodds.com/blog/launching-epic-web",
+    "https://kentcdodds.com/blog/stop-being-a-junior",
+    "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+    "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+    "https://kentcdodds.com/blog/2022-in-review",
+    "https://kentcdodds.com/blog/my-car-accident",
+    "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+    "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+    "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+    "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+    "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+    "https://kentcdodds.com/blog/why-i-love-remix"
+  ],
+  "postsProbedCount": 25,
+  "synthetic": false,
+  "summary": {
+    "hn-algolia": {
+      "HIT": 8,
+      "MISS": 18
+    },
+    "wikipedia-exturlusage": {
+      "HIT": 1,
+      "MISS": 25
+    },
+    "wayback-cdx": {
+      "HIT": 25
+    },
+    "commoncrawl-referrals": {
+      "HIT": 5,
+      "MISS": 21
+    },
+    "github-issues": {
+      "HIT": 1
+    }
+  },
+  "probeRuns": [
+    {
+      "probe": "hn-algolia",
+      "scope": "domain",
+      "postUrl": null,
+      "target": "kentcdodds.com",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 75,
+      "hits": [
+        {
+          "objectID": "15565875",
+          "title": "Write tests. Not too many. Mostly integration",
+          "url": "https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c",
+          "points": 362,
+          "num_comments": 331,
+          "author": "wslh",
+          "created_at": "2017-10-27T05:14:09Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=15565875"
+        },
+        {
+          "objectID": "19048126",
+          "title": "Write tests. Not too many. Mostly integration (2017)",
+          "url": "https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c",
+          "points": 331,
+          "num_comments": 152,
+          "author": "AlexanderDhoore",
+          "created_at": "2019-01-31T19:51:57Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=19048126"
+        },
+        {
+          "objectID": "15733339",
+          "title": "When I use classes, when I don’t, what I do instead and why",
+          "url": "https://blog.kentcdodds.com/classes-complexity-and-functional-programming-a8dd86903747",
+          "points": 131,
+          "num_comments": 93,
+          "author": "galfarragem",
+          "created_at": "2017-11-19T10:55:17Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=15733339"
+        },
+        {
+          "objectID": "34267434",
+          "title": "I Migrated from a Postgres Cluster to Distributed SQLite with LiteFS",
+          "url": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "points": 129,
+          "num_comments": 59,
+          "author": "Fudgel",
+          "created_at": "2023-01-05T21:59:45Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=34267434"
+        },
+        {
+          "objectID": "16909013",
+          "title": "Migrating to React’s New Context API",
+          "url": "https://blog.kentcdodds.com/migrating-to-reacts-new-context-api-b15dc7a31ea0",
+          "points": 115,
+          "num_comments": 38,
+          "author": "stablemap",
+          "created_at": "2018-04-24T01:09:50Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=16909013"
+        },
+        {
+          "objectID": "28818829",
+          "title": "How I built a modern website in 2021",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 92,
+          "num_comments": 154,
+          "author": "pbowyer",
+          "created_at": "2021-10-10T14:47:07Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=28818829"
+        },
+        {
+          "objectID": "19436412",
+          "title": "Goodbye Medium",
+          "url": "https://kentcdodds.com/blog/goodbye-medium",
+          "points": 55,
+          "num_comments": 22,
+          "author": "gk1",
+          "created_at": "2019-03-19T21:54:33Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=19436412"
+        },
+        {
+          "objectID": "47320571",
+          "title": "Offloading FFmpeg with Cloudflare",
+          "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "points": 46,
+          "num_comments": 21,
+          "author": "heftykoo",
+          "created_at": "2026-03-10T08:41:37Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=47320571"
+        },
+        {
+          "objectID": "15843926",
+          "title": "Learn React Fundamentals and Advanced Patterns",
+          "url": "https://blog.kentcdodds.com/learn-react-fundamentals-and-advanced-patterns-eac90341c9db",
+          "points": 37,
+          "num_comments": 8,
+          "author": "uptown",
+          "created_at": "2017-12-04T14:15:12Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=15843926"
+        },
+        {
+          "objectID": "22482941",
+          "title": "Stop Using IsLoading Booleans",
+          "url": "https://kentcdodds.com/blog/stop-using-isloading-booleans",
+          "points": 28,
+          "num_comments": 4,
+          "author": "valtism",
+          "created_at": "2020-03-04T11:47:03Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22482941"
+        },
+        {
+          "objectID": "23742569",
+          "title": "First Timers Only",
+          "url": "https://kentcdodds.com/blog/first-timers-only",
+          "points": 26,
+          "num_comments": 4,
+          "author": "gtirloni",
+          "created_at": "2020-07-05T22:14:53Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23742569"
+        },
+        {
+          "objectID": "36136979",
+          "title": "Stop Being a Junior",
+          "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "points": 18,
+          "num_comments": 23,
+          "author": "jack335",
+          "created_at": "2023-05-31T11:20:15Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=36136979"
+        },
+        {
+          "objectID": "47598354",
+          "title": "Replace axios with a simple custom fetch wrapper",
+          "url": "https://kentcdodds.com/blog/replace-axios-with-a-simple-custom-fetch-wrapper",
+          "points": 17,
+          "num_comments": 3,
+          "author": "mariuz",
+          "created_at": "2026-04-01T08:32:34Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=47598354"
+        },
+        {
+          "objectID": "21274341",
+          "title": "Maintainability Through Colocation",
+          "url": "https://kentcdodds.com/blog/colocation",
+          "points": 17,
+          "num_comments": 3,
+          "author": "yvonnick",
+          "created_at": "2019-10-16T19:21:12Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=21274341"
+        },
+        {
+          "objectID": "29552965",
+          "title": "Use ternaries rather than and& in JSX",
+          "url": "https://kentcdodds.com/blog/use-ternaries-rather-than-and-and-in-jsx",
+          "points": 5,
+          "num_comments": 1,
+          "author": "h3mb3",
+          "created_at": "2021-12-14T15:58:06Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=29552965"
+        },
+        {
+          "objectID": "27973159",
+          "title": "Write tests. Not too many. Mostly integration",
+          "url": "https://kentcdodds.com/blog/write-tests",
+          "points": 3,
+          "num_comments": 3,
+          "author": "notoriousarun",
+          "created_at": "2021-07-27T14:52:56Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=27973159"
+        },
+        {
+          "objectID": "47213669",
+          "title": "How I used Cursor to Migrate Frameworks",
+          "url": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+          "points": 3,
+          "num_comments": 0,
+          "author": "abraham",
+          "created_at": "2026-03-02T03:50:32Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=47213669"
+        },
+        {
+          "objectID": "34467047",
+          "title": "Fixing a Memory Leak in a Production Node.js App",
+          "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "points": 3,
+          "num_comments": 0,
+          "author": "henryluo",
+          "created_at": "2023-01-21T15:27:56Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=34467047"
+        },
+        {
+          "objectID": "33352728",
+          "title": "Write tests. Not too many. Mostly integration",
+          "url": "https://kentcdodds.com/blog/write-tests",
+          "points": 3,
+          "num_comments": 0,
+          "author": "metadat",
+          "created_at": "2022-10-27T03:28:02Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=33352728"
+        },
+        {
+          "objectID": "32755638",
+          "title": "A review of my time at Remix",
+          "url": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "points": 3,
+          "num_comments": 0,
+          "author": "bennettdams",
+          "created_at": "2022-09-07T19:40:30Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=32755638"
+        },
+        {
+          "objectID": "27853040",
+          "title": "Don't Solve Problems, Eliminate Them",
+          "url": "https://kentcdodds.com/blog/don-t-solve-problems-eliminate-them",
+          "points": 3,
+          "num_comments": 0,
+          "author": "rajeevk",
+          "created_at": "2021-07-16T04:24:34Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=27853040"
+        },
+        {
+          "objectID": "27430428",
+          "title": "Write tests. Not too many. Mostly integration",
+          "url": "https://kentcdodds.com/blog/write-tests",
+          "points": 3,
+          "num_comments": 0,
+          "author": "lobo_tuerto",
+          "created_at": "2021-06-08T03:42:15Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=27430428"
+        },
+        {
+          "objectID": "25432457",
+          "title": "JavaScript to Know for React",
+          "url": "https://kentcdodds.com/blog/javascript-to-know-for-react",
+          "points": 3,
+          "num_comments": 0,
+          "author": "mariuz",
+          "created_at": "2020-12-15T17:25:28Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=25432457"
+        },
+        {
+          "objectID": "28809111",
+          "title": "I built a modern website in 2021 – Kent C. Dodds",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 2,
+          "num_comments": 3,
+          "author": "kiyanwang",
+          "created_at": "2021-10-09T12:02:43Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=28809111"
+        },
+        {
+          "objectID": "28772524",
+          "title": "How I built a modern website in 2021",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 2,
+          "num_comments": 3,
+          "author": "sefrost",
+          "created_at": "2021-10-06T12:53:54Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=28772524"
+        },
+        {
+          "objectID": "39848190",
+          "title": "Stop Being a Junior Software Engineer",
+          "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "points": 2,
+          "num_comments": 1,
+          "author": "sarimkx",
+          "created_at": "2024-03-28T06:03:54Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=39848190"
+        },
+        {
+          "objectID": "33269006",
+          "title": "Colocation: Place code as close to where it's relevant as possible",
+          "url": "https://kentcdodds.com/blog/colocation",
+          "points": 2,
+          "num_comments": 1,
+          "author": "seanwilson",
+          "created_at": "2022-10-19T23:14:12Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=33269006"
+        },
+        {
+          "objectID": "15484398",
+          "title": "Write tests. Not too many. Mostly integration",
+          "url": "https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c",
+          "points": 2,
+          "num_comments": 1,
+          "author": "ggurgone",
+          "created_at": "2017-10-16T16:26:21Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=15484398"
+        },
+        {
+          "objectID": "37614170",
+          "title": "Fixing a Memory Leak in a Production Node.js App",
+          "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "points": 2,
+          "num_comments": 0,
+          "author": "rrampage",
+          "created_at": "2023-09-22T16:34:35Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=37614170"
+        },
+        {
+          "objectID": "34486090",
+          "title": "Fixing a Memory Leak in a Production Node.js App",
+          "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "points": 2,
+          "num_comments": 0,
+          "author": "kiyanwang",
+          "created_at": "2023-01-23T06:22:25Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=34486090"
+        },
+        {
+          "objectID": "32530292",
+          "title": "Avoid Nesting when you're Testing",
+          "url": "https://kentcdodds.com/blog/avoid-nesting-when-youre-testing",
+          "points": 2,
+          "num_comments": 0,
+          "author": "h3mb3",
+          "created_at": "2022-08-20T08:16:34Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=32530292"
+        },
+        {
+          "objectID": "29752166",
+          "title": "AHA – Avoid Hasty Abstractions",
+          "url": "https://kentcdodds.com/blog/aha-programming",
+          "points": 2,
+          "num_comments": 0,
+          "author": "kinjba11",
+          "created_at": "2021-12-31T20:23:04Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=29752166"
+        },
+        {
+          "objectID": "29208873",
+          "title": "Remix",
+          "url": "https://kentcdodds.com/blog/why-i-love-remix",
+          "points": 2,
+          "num_comments": 0,
+          "author": "jjdeveloper",
+          "created_at": "2021-11-13T10:37:11Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=29208873"
+        },
+        {
+          "objectID": "25805678",
+          "title": "Misunderstanding ES6 Modules, Upgrading Babel, Tears, and a Solution",
+          "url": "https://kentcdodds.com/blog/misunderstanding-es6-modules-upgrading-babel-tears-and-a-solution",
+          "points": 2,
+          "num_comments": 0,
+          "author": "shekhardesigner",
+          "created_at": "2021-01-16T21:29:32Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=25805678"
+        },
+        {
+          "objectID": "25564093",
+          "title": "Where to put React state (diagram)",
+          "url": "https://kentcdodds.com/static/f14c2d3af9a01a178dd70ab1e2449180/3145a/where-to-put-state.png",
+          "points": 2,
+          "num_comments": 0,
+          "author": "jesperlang",
+          "created_at": "2020-12-28T22:38:33Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=25564093"
+        },
+        {
+          "objectID": "23591128",
+          "title": "Stop Mocking Fetch",
+          "url": "https://kentcdodds.com/blog/stop-mocking-fetch",
+          "points": 2,
+          "num_comments": 0,
+          "author": "kiyanwang",
+          "created_at": "2020-06-21T10:17:58Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23591128"
+        },
+        {
+          "objectID": "23577134",
+          "title": "Stop Mocking Fetch",
+          "url": "https://kentcdodds.com/blog/stop-mocking-fetch",
+          "points": 2,
+          "num_comments": 0,
+          "author": "pspeter3",
+          "created_at": "2020-06-19T18:00:37Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23577134"
+        },
+        {
+          "objectID": "23235075",
+          "title": "Podcast: Web-Based Spaceship Simulator Controls",
+          "url": "https://kentcdodds.com/chats-with-kent-podcast/seasons/03/episodes/alex-anderson-creates-web-based-spaceship-controls",
+          "points": 2,
+          "num_comments": 0,
+          "author": "alexanderson",
+          "created_at": "2020-05-19T14:15:20Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23235075"
+        },
+        {
+          "objectID": "23206531",
+          "title": "Avoid Hasty Abstractions (2019)",
+          "url": "https://kentcdodds.com/blog/aha-programming",
+          "points": 2,
+          "num_comments": 0,
+          "author": "davidjnelson",
+          "created_at": "2020-05-16T19:36:27Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23206531"
+        },
+        {
+          "objectID": "22471971",
+          "title": "Inversion of Control",
+          "url": "https://kentcdodds.com/blog/inversion-of-control",
+          "points": 2,
+          "num_comments": 0,
+          "author": "fagnerbrack",
+          "created_at": "2020-03-03T05:12:15Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22471971"
+        },
+        {
+          "objectID": "22462703",
+          "title": "Make Your Test Fail",
+          "url": "https://kentcdodds.com/blog/make-your-test-fail",
+          "points": 2,
+          "num_comments": 0,
+          "author": "kiyanwang",
+          "created_at": "2020-03-02T08:36:45Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22462703"
+        },
+        {
+          "objectID": "22292308",
+          "title": "Application State Management with React",
+          "url": "https://kentcdodds.com/blog/application-state-management-with-react",
+          "points": 2,
+          "num_comments": 0,
+          "author": "brlewis",
+          "created_at": "2020-02-10T19:26:18Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22292308"
+        },
+        {
+          "objectID": "21624942",
+          "title": "Inversion of Control: Principle to improve your reusable code",
+          "url": "https://kentcdodds.com/blog/inversion-of-control",
+          "points": 2,
+          "num_comments": 0,
+          "author": "AdrienLemaire",
+          "created_at": "2019-11-25T02:18:12Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=21624942"
+        },
+        {
+          "objectID": "20774269",
+          "title": "JavaScript to Know for React",
+          "url": "https://kentcdodds.com/blog/javascript-to-know-for-react",
+          "points": 2,
+          "num_comments": 0,
+          "author": "saranshk",
+          "created_at": "2019-08-23T03:14:49Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=20774269"
+        },
+        {
+          "objectID": "20563685",
+          "title": "Aha Programming",
+          "url": "https://kentcdodds.com/blog/aha-programming",
+          "points": 2,
+          "num_comments": 0,
+          "author": "mpweiher",
+          "created_at": "2019-07-30T11:02:05Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=20563685"
+        },
+        {
+          "objectID": "19405145",
+          "title": "How to Contribute to Open Source",
+          "url": "https://kentcdodds.com/blog/introducing-how-to-contribute-to-open-source/",
+          "points": 2,
+          "num_comments": 0,
+          "author": "tosh",
+          "created_at": "2019-03-15T23:02:56Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=19405145"
+        },
+        {
+          "objectID": "16331397",
+          "title": "Spelunking in node_modules",
+          "url": "https://blog.kentcdodds.com/spelunking-in-node-modules-bf165af19968",
+          "points": 2,
+          "num_comments": 0,
+          "author": "fagnerbrack",
+          "created_at": "2018-02-08T10:58:19Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=16331397"
+        },
+        {
+          "objectID": "16301482",
+          "title": "But really, what is a JavaScript test?",
+          "url": "https://blog.kentcdodds.com/but-really-what-is-a-javascript-test-46fe5f3fad77",
+          "points": 2,
+          "num_comments": 0,
+          "author": "skellertor",
+          "created_at": "2018-02-04T05:18:41Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=16301482"
+        },
+        {
+          "objectID": "15585030",
+          "title": "Effective Snapshot Testing",
+          "url": "https://blog.kentcdodds.com/effective-snapshot-testing-e0d1a2c28eca",
+          "points": 2,
+          "num_comments": 0,
+          "author": "bpierre",
+          "created_at": "2017-10-30T14:00:41Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=15585030"
+        },
+        {
+          "objectID": "44508781",
+          "title": "React: Don't sync state, derive it",
+          "url": "https://kentcdodds.com/blog/dont-sync-state-derive-it",
+          "points": 1,
+          "num_comments": 0,
+          "author": "RobTonino",
+          "created_at": "2025-07-09T11:42:01Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=44508781"
+        },
+        {
+          "objectID": "43712609",
+          "title": "Colocation (2019)",
+          "url": "https://kentcdodds.com/blog/colocation",
+          "points": 1,
+          "num_comments": 0,
+          "author": "mooreds",
+          "created_at": "2025-04-17T02:46:55Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=43712609"
+        },
+        {
+          "objectID": "42795265",
+          "title": "Stop Being a Junior",
+          "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "points": 1,
+          "num_comments": 0,
+          "author": "SchwKatze",
+          "created_at": "2025-01-22T17:29:32Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=42795265"
+        },
+        {
+          "objectID": "37613724",
+          "title": "How I built a modern website in 2021",
+          "url": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021",
+          "points": 1,
+          "num_comments": 0,
+          "author": "rrampage",
+          "created_at": "2023-09-22T16:00:37Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=37613724"
+        },
+        {
+          "objectID": "35357681",
+          "title": "Making your UI tests resilient to change",
+          "url": "https://kentcdodds.com/blog/making-your-ui-tests-resilient-to-change",
+          "points": 1,
+          "num_comments": 0,
+          "author": "vinnyglennon",
+          "created_at": "2023-03-29T14:20:09Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=35357681"
+        },
+        {
+          "objectID": "33849109",
+          "title": "Avoid the Test User",
+          "url": "https://kentcdodds.com/blog/avoid-the-test-user",
+          "points": 1,
+          "num_comments": 0,
+          "author": "satvikpendem",
+          "created_at": "2022-12-04T00:29:43Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=33849109"
+        },
+        {
+          "objectID": "32196709",
+          "title": "Testing Implementation Details",
+          "url": "https://kentcdodds.com/blog/testing-implementation-details",
+          "points": 1,
+          "num_comments": 0,
+          "author": "sandgiant",
+          "created_at": "2022-07-22T20:25:10Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=32196709"
+        },
+        {
+          "objectID": "30720441",
+          "title": "When to UseMemo and UseCallback",
+          "url": "https://kentcdodds.com/blog/usememo-and-usecallback",
+          "points": 1,
+          "num_comments": 0,
+          "author": "shekhardesigner",
+          "created_at": "2022-03-18T10:29:31Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=30720441"
+        },
+        {
+          "objectID": "29631101",
+          "title": "AHA Programming",
+          "url": "https://kentcdodds.com/blog/aha-programming",
+          "points": 1,
+          "num_comments": 0,
+          "author": "kinjba11",
+          "created_at": "2021-12-20T22:16:35Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=29631101"
+        },
+        {
+          "objectID": "28680674",
+          "title": "Common Mistakes with React Testing Library",
+          "url": "https://kentcdodds.com/blog/common-mistakes-with-react-testing-library/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "oleksiitwork",
+          "created_at": "2021-09-28T09:03:46Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=28680674"
+        },
+        {
+          "objectID": "26681620",
+          "title": "JavaScript Closures",
+          "url": "https://kentcdodds.com/blog/javascript-closures",
+          "points": 1,
+          "num_comments": 0,
+          "author": "kiyanwang",
+          "created_at": "2021-04-03T15:06:47Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=26681620"
+        },
+        {
+          "objectID": "26198134",
+          "title": "Build vs. Buy: Component Libraries Edition",
+          "url": "https://kentcdodds.com/blog/build-vs-buy-component-libraries-edition",
+          "points": 1,
+          "num_comments": 0,
+          "author": "hughcrt",
+          "created_at": "2021-02-19T21:17:03Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=26198134"
+        },
+        {
+          "objectID": "25239252",
+          "title": "Maintainability Through Colocation",
+          "url": "https://kentcdodds.com/blog/colocation",
+          "points": 1,
+          "num_comments": 0,
+          "author": "aberoham",
+          "created_at": "2020-11-28T18:12:26Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=25239252"
+        },
+        {
+          "objectID": "23824985",
+          "title": "Inversion of Control",
+          "url": "https://kentcdodds.com/blog/inversion-of-control",
+          "points": 1,
+          "num_comments": 0,
+          "author": "lowmemcpu",
+          "created_at": "2020-07-13T20:03:02Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23824985"
+        },
+        {
+          "objectID": "23310809",
+          "title": "How to Enable React Concurrent Mode",
+          "url": "https://kentcdodds.com/blog/how-to-enable-react-concurrent-mode",
+          "points": 1,
+          "num_comments": 0,
+          "author": "nnx",
+          "created_at": "2020-05-26T13:25:45Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=23310809"
+        },
+        {
+          "objectID": "22868377",
+          "title": "Stop using client-side route redirects",
+          "url": "https://kentcdodds.com/blog/stop-using-client-side-route-redirects",
+          "points": 1,
+          "num_comments": 0,
+          "author": "pspeter3",
+          "created_at": "2020-04-14T16:59:37Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22868377"
+        },
+        {
+          "objectID": "22803884",
+          "title": "Avoid Nesting when you're Testing",
+          "url": "https://kentcdodds.com/blog/avoid-nesting-when-youre-testing",
+          "points": 1,
+          "num_comments": 0,
+          "author": "haroldhues",
+          "created_at": "2020-04-07T15:07:28Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22803884"
+        },
+        {
+          "objectID": "22511478",
+          "title": "Make Your Test Fail",
+          "url": "https://kentcdodds.com/blog/make-your-test-fail",
+          "points": 1,
+          "num_comments": 0,
+          "author": "giorgioz",
+          "created_at": "2020-03-07T13:39:37Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=22511478"
+        },
+        {
+          "objectID": "19854177",
+          "title": "How to Use React Context Effectively",
+          "url": "https://kentcdodds.com/blog/how-to-use-react-context-effectively",
+          "points": 1,
+          "num_comments": 0,
+          "author": "react_burger38",
+          "created_at": "2019-05-07T22:50:53Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=19854177"
+        },
+        {
+          "objectID": "19772293",
+          "title": "How to Know What to Test",
+          "url": "https://kentcdodds.com/blog/how-to-know-what-to-test",
+          "points": 1,
+          "num_comments": 0,
+          "author": "pcr910303",
+          "created_at": "2019-04-28T17:14:00Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=19772293"
+        },
+        {
+          "objectID": "19728157",
+          "title": "Application State Management with React",
+          "url": "https://kentcdodds.com/blog/application-state-management-with-react",
+          "points": 1,
+          "num_comments": 0,
+          "author": "tosh",
+          "created_at": "2019-04-23T13:03:37Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=19728157"
+        },
+        {
+          "objectID": "18472563",
+          "title": "React/JSX as a server-side templating language",
+          "url": "https://blog.kentcdodds.com/react-jsx-as-a-server-side-templating-language-e238555dbc08",
+          "points": 1,
+          "num_comments": 0,
+          "author": "fagnerbrack",
+          "created_at": "2018-11-16T22:46:52Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=18472563"
+        },
+        {
+          "objectID": "16962108",
+          "title": "Pure Modules",
+          "url": "https://blog.kentcdodds.com/pure-modules-cbef580d1897",
+          "points": 1,
+          "num_comments": 0,
+          "author": "bpierre",
+          "created_at": "2018-04-30T20:40:45Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=16962108"
+        },
+        {
+          "objectID": "16734308",
+          "title": "Introducing the react-testing-library, simple enzyme replacement",
+          "url": "https://blog.kentcdodds.com/introducing-the-react-testing-library-e3a274307e65",
+          "points": 1,
+          "num_comments": 0,
+          "author": "vvoyer",
+          "created_at": "2018-04-02T13:35:08Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=16734308"
+        },
+        {
+          "objectID": "16312761",
+          "title": "React’s ️ new Context API",
+          "url": "https://blog.kentcdodds.com/reacts--new-context-api-70c9fe01596b",
+          "points": 1,
+          "num_comments": 0,
+          "author": "kentcdodds",
+          "created_at": "2018-02-05T22:17:08Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=16312761"
+        },
+        {
+          "objectID": "10551968",
+          "title": "Ng-stats – little utility to show stats about your page's angular digest/watches",
+          "url": "http://kentcdodds.com/ng-stats/",
+          "points": 1,
+          "num_comments": 0,
+          "author": "tilt",
+          "created_at": "2015-11-12T08:30:13Z",
+          "sourceUrl": "https://news.ycombinator.com/item?id=10551968"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=kentcdodds.com&restrictSearchableAttributes=url&tags=story&hitsPerPage=100",
+      "latencyMs": 357,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "target": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fimplementing-hybrid-semantic-lexical-search&tags=story",
+      "latencyMs": 290,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "target": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsimplifying-containers-with-cloudflare-sandboxes&tags=story",
+      "latencyMs": 283,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "target": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmigrating-to-workspaces-and-nx&tags=story",
+      "latencyMs": 282,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "target": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "47320571",
+          "title": "Offloading FFmpeg with Cloudflare",
+          "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "points": 46,
+          "num_comments": 21,
+          "author": "heftykoo",
+          "created_at": "2026-03-10T08:41:37Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=47320571"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Foffloading-ffmpeg-with-cloudflare&tags=story",
+      "latencyMs": 271,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "target": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-semantic-search-on-my-content&tags=story",
+      "latencyMs": 283,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "target": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhelping-you-ask-me-questions-with-ai&tags=story",
+      "latencyMs": 307,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "target": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "47213669",
+          "title": "How I used Cursor to Migrate Frameworks",
+          "url": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+          "points": 3,
+          "num_comments": 0,
+          "author": "abraham",
+          "created_at": "2026-03-02T03:50:32Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=47213669"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-used-cursor-to-migrate-frameworks&tags=story",
+      "latencyMs": 324,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "target": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-dows-start-on-the-covenant-path&tags=story",
+      "latencyMs": 307,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2025-in-review",
+      "target": "https://kentcdodds.com/blog/2025-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2025-in-review&tags=story",
+      "latencyMs": 277,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "target": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-next-chapter-epicai-pro&tags=story",
+      "latencyMs": 290,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "target": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fai-is-taking-your-job&tags=story",
+      "latencyMs": 262,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "target": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-increased-my-visibility&tags=story",
+      "latencyMs": 288,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2023-in-review",
+      "target": "https://kentcdodds.com/blog/2023-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2023-in-review&tags=story",
+      "latencyMs": 288,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/launching-epic-web",
+      "target": "https://kentcdodds.com/blog/launching-epic-web",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flaunching-epic-web&tags=story",
+      "latencyMs": 268,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "target": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3,
+      "hits": [
+        {
+          "objectID": "36136979",
+          "title": "Stop Being a Junior",
+          "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "points": 18,
+          "num_comments": 23,
+          "author": "jack335",
+          "created_at": "2023-05-31T11:20:15Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=36136979"
+        },
+        {
+          "objectID": "39848190",
+          "title": "Stop Being a Junior Software Engineer",
+          "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "points": 2,
+          "num_comments": 1,
+          "author": "sarimkx",
+          "created_at": "2024-03-28T06:03:54Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=39848190"
+        },
+        {
+          "objectID": "42795265",
+          "title": "Stop Being a Junior",
+          "url": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "points": 1,
+          "num_comments": 0,
+          "author": "SchwKatze",
+          "created_at": "2025-01-22T17:29:32Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=42795265"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstop-being-a-junior&tags=story",
+      "latencyMs": 269,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "target": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Frsc-with-dan-abramov-and-joe-savona-live-stream&tags=story",
+      "latencyMs": 300,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "target": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3,
+      "hits": [
+        {
+          "objectID": "34467047",
+          "title": "Fixing a Memory Leak in a Production Node.js App",
+          "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "points": 3,
+          "num_comments": 0,
+          "author": "henryluo",
+          "created_at": "2023-01-21T15:27:56Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=34467047"
+        },
+        {
+          "objectID": "37614170",
+          "title": "Fixing a Memory Leak in a Production Node.js App",
+          "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "points": 2,
+          "num_comments": 0,
+          "author": "rrampage",
+          "created_at": "2023-09-22T16:34:35Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=37614170"
+        },
+        {
+          "objectID": "34486090",
+          "title": "Fixing a Memory Leak in a Production Node.js App",
+          "url": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "points": 2,
+          "num_comments": 0,
+          "author": "kiyanwang",
+          "created_at": "2023-01-23T06:22:25Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=34486090"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffixing-a-memory-leak-in-a-production-node-js-app&tags=story",
+      "latencyMs": 319,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2022-in-review",
+      "target": "https://kentcdodds.com/blog/2022-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2022-in-review&tags=story",
+      "latencyMs": 266,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/my-car-accident",
+      "target": "https://kentcdodds.com/blog/my-car-accident",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmy-car-accident&tags=story",
+      "latencyMs": 276,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "target": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "34267434",
+          "title": "I Migrated from a Postgres Cluster to Distributed SQLite with LiteFS",
+          "url": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "points": 129,
+          "num_comments": 59,
+          "author": "Fudgel",
+          "created_at": "2023-01-05T21:59:45Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=34267434"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs&tags=story",
+      "latencyMs": 293,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "target": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-m-building-epicweb-dev&tags=story",
+      "latencyMs": 325,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "target": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "32755638",
+          "title": "A review of my time at Remix",
+          "url": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "points": 3,
+          "num_comments": 0,
+          "author": "bennettdams",
+          "created_at": "2022-09-07T19:40:30Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=32755638"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fa-review-of-my-time-at-remix&tags=story",
+      "latencyMs": 284,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "target": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fremix-the-yang-to-react-s-yin&tags=story",
+      "latencyMs": 297,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "target": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-help-you-build-better-websites&tags=story",
+      "latencyMs": 301,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "hn-algolia",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+      "target": "https://kentcdodds.com/blog/why-i-love-remix",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "hits": [
+        {
+          "objectID": "29208873",
+          "title": "Remix",
+          "url": "https://kentcdodds.com/blog/why-i-love-remix",
+          "points": 2,
+          "num_comments": 0,
+          "author": "jjdeveloper",
+          "created_at": "2021-11-13T10:37:11Z",
+          "exactUrlMatch": true,
+          "sourceUrl": "https://news.ycombinator.com/item?id=29208873"
+        }
+      ],
+      "queryUrl": "https://hn.algolia.com/api/v1/search?query=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix&tags=story",
+      "latencyMs": 284,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "domain",
+      "postUrl": null,
+      "target": "kentcdodds.com",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 1,
+      "continued": false,
+      "hits": [
+        {
+          "pageId": 3291957,
+          "articleTitle": "Don't repeat yourself",
+          "linkedUrl": "https://kentcdodds.com/blog/aha-programming",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself"
+        }
+      ],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 128,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "target": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "target": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "target": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "target": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "target": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "target": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "target": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "target": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2025-in-review",
+      "target": "https://kentcdodds.com/blog/2025-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "target": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "target": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "target": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2023-in-review",
+      "target": "https://kentcdodds.com/blog/2023-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/launching-epic-web",
+      "target": "https://kentcdodds.com/blog/launching-epic-web",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "target": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "target": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "target": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2022-in-review",
+      "target": "https://kentcdodds.com/blog/2022-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/my-car-accident",
+      "target": "https://kentcdodds.com/blog/my-car-accident",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "target": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "target": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "target": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "target": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "target": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wikipedia-exturlusage",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+      "target": "https://kentcdodds.com/blog/why-i-love-remix",
+      "status": "MISS",
+      "httpStatus": "200",
+      "totalMatches": 0,
+      "hits": [],
+      "queryUrl": "https://en.wikipedia.org/w/api.php?action=query&list=exturlusage&euquery=kentcdodds.com&eulimit=500&format=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "attributed from the single domain-level exturlusage response above (one API call covers all posts)"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "target": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-15T07:26:57Z",
+      "lastSeen": "2026-05-11T11:09:52Z",
+      "firstSeenRaw": "20260415072657",
+      "lastSeenRaw": "20260511110952",
+      "hits": [
+        {
+          "timestamp": "20260415072657",
+          "originalUrl": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CSVAMQMYB35AZ3Q2P67S4RIMASAHZZSQ",
+          "sourceUrl": "https://web.archive.org/web/20260415072657/https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search"
+        },
+        {
+          "timestamp": "20260511110952",
+          "originalUrl": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JQANX42MOSDBKVNTO7ZZBGH33KBFAFT5",
+          "sourceUrl": "https://web.archive.org/web/20260511110952/https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fimplementing-hybrid-semantic-lexical-search&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fimplementing-hybrid-semantic-lexical-search&output=json&limit=-1",
+      "latencyMs": 6529,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "target": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-14T23:01:21Z",
+      "lastSeen": "2026-04-15T06:56:00Z",
+      "firstSeenRaw": "20260314230121",
+      "lastSeenRaw": "20260415065600",
+      "hits": [
+        {
+          "timestamp": "20260314230121",
+          "originalUrl": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QEFMMZTLLCHLXKZWFNCOAZP2QZ6WMP2U",
+          "sourceUrl": "https://web.archive.org/web/20260314230121/https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes"
+        },
+        {
+          "timestamp": "20260415065600",
+          "originalUrl": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GS3HGVTKWAJQCYLKHCZXC75JVOFT6GGL",
+          "sourceUrl": "https://web.archive.org/web/20260415065600/https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsimplifying-containers-with-cloudflare-sandboxes&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsimplifying-containers-with-cloudflare-sandboxes&output=json&limit=-1",
+      "latencyMs": 22678,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "target": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-04-15T07:47:01Z",
+      "lastSeen": "2026-04-15T07:47:01Z",
+      "firstSeenRaw": "20260415074701",
+      "lastSeenRaw": "20260415074701",
+      "hits": [
+        {
+          "timestamp": "20260415074701",
+          "originalUrl": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XTJWYO3DCAQJHZCON73EGMQ3QHI7OEQ4",
+          "sourceUrl": "https://web.archive.org/web/20260415074701/https://kentcdodds.com/blog/migrating-to-workspaces-and-nx"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmigrating-to-workspaces-and-nx&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmigrating-to-workspaces-and-nx&output=json&limit=-1",
+      "latencyMs": 22136,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "target": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-14T22:53:05Z",
+      "lastSeen": "2026-04-15T06:33:29Z",
+      "firstSeenRaw": "20260314225305",
+      "lastSeenRaw": "20260415063329",
+      "hits": [
+        {
+          "timestamp": "20260314225305",
+          "originalUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "7AAHG4DOGAIQYGKETRELZLCZAK3JNHTI",
+          "sourceUrl": "https://web.archive.org/web/20260314225305/https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare"
+        },
+        {
+          "timestamp": "20260314230109",
+          "originalUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LIHGY5GLLCS4D33WBIRTKTN65BYKDNJQ",
+          "sourceUrl": "https://web.archive.org/web/20260314230109/https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare"
+        },
+        {
+          "timestamp": "20260315022301",
+          "originalUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CTGXC2L6NDWYFJVPUNQFYM6IZGS66JNC",
+          "sourceUrl": "https://web.archive.org/web/20260315022301/https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare"
+        },
+        {
+          "timestamp": "20260315101729",
+          "originalUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FPRPLFQ2CE2OP7DIYDW34EJ7ORNZS7PE",
+          "sourceUrl": "https://web.archive.org/web/20260315101729/https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare"
+        },
+        {
+          "timestamp": "20260415063329",
+          "originalUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2DYBTMID4BKSKYMIE3ZY5LKGRGV7ASMM",
+          "sourceUrl": "https://web.archive.org/web/20260415063329/https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Foffloading-ffmpeg-with-cloudflare&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Foffloading-ffmpeg-with-cloudflare&output=json&limit=-1",
+      "latencyMs": 44161,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "target": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-09T00:08:51Z",
+      "lastSeen": "2026-03-09T00:08:51Z",
+      "firstSeenRaw": "20260309000851",
+      "lastSeenRaw": "20260309000851",
+      "hits": [
+        {
+          "timestamp": "20260309000851",
+          "originalUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MMAF2UQ6PC7AEKCRH23XX6J3PHDY5HLQ",
+          "sourceUrl": "https://web.archive.org/web/20260309000851/https://kentcdodds.com/blog/building-semantic-search-on-my-content"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-semantic-search-on-my-content&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-semantic-search-on-my-content&output=json&limit=-1",
+      "latencyMs": 45872,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "target": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-08T23:54:54Z",
+      "lastSeen": "2026-03-08T23:54:54Z",
+      "firstSeenRaw": "20260308235454",
+      "lastSeenRaw": "20260308235454",
+      "hits": [
+        {
+          "timestamp": "20260308235454",
+          "originalUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "65GNH4YKHI44TUMMVOLYQL4SOL3U2XYV",
+          "sourceUrl": "https://web.archive.org/web/20260308235454/https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhelping-you-ask-me-questions-with-ai&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhelping-you-ask-me-questions-with-ai&output=json&limit=-1",
+      "latencyMs": 33295,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "target": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-03-05T06:42:52Z",
+      "lastSeen": "2026-03-09T00:15:41Z",
+      "firstSeenRaw": "20260305064252",
+      "lastSeenRaw": "20260309001541",
+      "hits": [
+        {
+          "timestamp": "20260305064252",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OWACGSBBVZA26TG4ZZLN2K5VMOZUJJIU",
+          "sourceUrl": "https://web.archive.org/web/20260305064252/https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks"
+        },
+        {
+          "timestamp": "20260309001541",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VQ2J6USJLITZS2IZ5HIBCO6RPLVJGEN5",
+          "sourceUrl": "https://web.archive.org/web/20260309001541/https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-used-cursor-to-migrate-frameworks&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-used-cursor-to-migrate-frameworks&output=json&limit=-1",
+      "latencyMs": 11320,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "target": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-01-05T22:22:22Z",
+      "lastSeen": "2026-02-25T19:02:47Z",
+      "firstSeenRaw": "20260105222222",
+      "lastSeenRaw": "20260225190247",
+      "hits": [
+        {
+          "timestamp": "20260105222222",
+          "originalUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GKLNZ65P7LILGGCASRP42ELA4566BSOK",
+          "sourceUrl": "https://web.archive.org/web/20260105222222/https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path"
+        },
+        {
+          "timestamp": "20260108183352",
+          "originalUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4BTKFQ2LOZVY3ZIE5XXKJHWKQ7GDZ4RW",
+          "sourceUrl": "https://web.archive.org/web/20260108183352/https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path"
+        },
+        {
+          "timestamp": "20260125121928",
+          "originalUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JLKQXYYFM3MEJN7ANIYTPRW5YULMZAG6",
+          "sourceUrl": "https://web.archive.org/web/20260125121928/https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path"
+        },
+        {
+          "timestamp": "20260225190247",
+          "originalUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "X3TJT2DVA7IODMUFL4GFMAP42GV2L4W6",
+          "sourceUrl": "https://web.archive.org/web/20260225190247/https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-dows-start-on-the-covenant-path&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-dows-start-on-the-covenant-path&output=json&limit=-1",
+      "latencyMs": 2250,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2025-in-review",
+      "target": "https://kentcdodds.com/blog/2025-in-review",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2026-01-01T04:03:26Z",
+      "lastSeen": "2026-04-15T07:27:43Z",
+      "firstSeenRaw": "20260101040326",
+      "lastSeenRaw": "20260415072743",
+      "hits": [
+        {
+          "timestamp": "20260101040326",
+          "originalUrl": "https://kentcdodds.com/blog/2025-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KLGF7ZUWP5D2TRTXN5IBZZ6AYXAIUBAH",
+          "sourceUrl": "https://web.archive.org/web/20260101040326/https://kentcdodds.com/blog/2025-in-review"
+        },
+        {
+          "timestamp": "20260125123910",
+          "originalUrl": "https://kentcdodds.com/blog/2025-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "E222MF5XWF6VNBM3NBMQ2FKRRCA7CJYD",
+          "sourceUrl": "https://web.archive.org/web/20260125123910/https://kentcdodds.com/blog/2025-in-review"
+        },
+        {
+          "timestamp": "20260206055705",
+          "originalUrl": "https://kentcdodds.com/blog/2025-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CNVN2ZAVBPOQBLC32I3UPJZMTOUUUUG5",
+          "sourceUrl": "https://web.archive.org/web/20260206055705/https://kentcdodds.com/blog/2025-in-review"
+        },
+        {
+          "timestamp": "20260206060816",
+          "originalUrl": "https://kentcdodds.com/blog/2025-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZI52Z66YCWT575C3VQVIJROFEEYZAEFE",
+          "sourceUrl": "https://web.archive.org/web/20260206060816/https://kentcdodds.com/blog/2025-in-review"
+        },
+        {
+          "timestamp": "20260206061105",
+          "originalUrl": "https://kentcdodds.com/blog/2025-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TYUPPH5EDHR2DQJ7PYKCJLTVZIGQ4JGN",
+          "sourceUrl": "https://web.archive.org/web/20260206061105/https://kentcdodds.com/blog/2025-in-review"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2025-in-review&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2025-in-review&output=json&limit=-1",
+      "latencyMs": 15871,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "target": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2025-04-10T13:34:49Z",
+      "lastSeen": "2026-04-15T06:30:07Z",
+      "firstSeenRaw": "20250410133449",
+      "lastSeenRaw": "20260415063007",
+      "hits": [
+        {
+          "timestamp": "20250410133449",
+          "originalUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "BCOH2XIRKGVODALDTH762NRWLIRYCX5Q",
+          "sourceUrl": "https://web.archive.org/web/20250410133449/https://kentcdodds.com/blog/the-next-chapter-epicai-pro"
+        },
+        {
+          "timestamp": "20250410152309",
+          "originalUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "7QZOCGBHDUOZFR6OPISPY2WMDCQQTP6E",
+          "sourceUrl": "https://web.archive.org/web/20250410152309/https://kentcdodds.com/blog/the-next-chapter-epicai-pro"
+        },
+        {
+          "timestamp": "20250411105048",
+          "originalUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "JMCTKUBGINIVS26T7GECR46F5DQXXENH",
+          "sourceUrl": "https://web.archive.org/web/20250411105048/https://kentcdodds.com/blog/the-next-chapter-epicai-pro"
+        },
+        {
+          "timestamp": "20250418222315",
+          "originalUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MDBL3H3PAD34GT5MEMSIIP5IZ4EA6MCO",
+          "sourceUrl": "https://web.archive.org/web/20250418222315/https://kentcdodds.com/blog/the-next-chapter-epicai-pro"
+        },
+        {
+          "timestamp": "20250418230023",
+          "originalUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "P4LMGERGZVW2XK2XWUWYRM2YAEFSZHWS",
+          "sourceUrl": "https://web.archive.org/web/20250418230023/https://kentcdodds.com/blog/the-next-chapter-epicai-pro"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-next-chapter-epicai-pro&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-next-chapter-epicai-pro&output=json&limit=-1",
+      "latencyMs": 4698,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "target": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2024-11-21T16:00:27Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20241121160027",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20241121160027",
+          "originalUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LJQ2KDWHASNBWTZ6UWGXXM6WK74BYIMA",
+          "sourceUrl": "https://web.archive.org/web/20241121160027/https://kentcdodds.com/blog/ai-is-taking-your-job"
+        },
+        {
+          "timestamp": "20241121173245",
+          "originalUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QIG4KTIR2H3RGNPWRHSHY62GQ44EQRTI",
+          "sourceUrl": "https://web.archive.org/web/20241121173245/https://kentcdodds.com/blog/ai-is-taking-your-job"
+        },
+        {
+          "timestamp": "20241203015532",
+          "originalUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZIWWFN3S2TQ64JVGFZ545PBXEASHHAPD",
+          "sourceUrl": "https://web.archive.org/web/20241203015532/https://kentcdodds.com/blog/ai-is-taking-your-job"
+        },
+        {
+          "timestamp": "20241211003721",
+          "originalUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FX4JFMNNEN2RSLWPQ7FRATL4MWUCJSM2",
+          "sourceUrl": "https://web.archive.org/web/20241211003721/https://kentcdodds.com/blog/ai-is-taking-your-job"
+        },
+        {
+          "timestamp": "20250121185740",
+          "originalUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FAONQ343B4C7PKPTFZQXQCFHS37WFPEA",
+          "sourceUrl": "https://web.archive.org/web/20250121185740/https://kentcdodds.com/blog/ai-is-taking-your-job"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fai-is-taking-your-job&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fai-is-taking-your-job&output=json&limit=-1",
+      "latencyMs": 18249,
+      "ranAt": "2026-07-26T06:07:16Z"
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "target": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2024-11-01T16:54:18Z",
+      "lastSeen": "2026-05-19T07:17:15Z",
+      "firstSeenRaw": "20241101165418",
+      "lastSeenRaw": "20260519071715",
+      "hits": [
+        {
+          "timestamp": "20241101165418",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HEM5UZWWA3ULHC7XIGT3ZKXN7YZY3WXX",
+          "sourceUrl": "https://web.archive.org/web/20241101165418/https://kentcdodds.com/blog/how-i-increased-my-visibility"
+        },
+        {
+          "timestamp": "20241203015434",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "HSKOLL2T7VK67HX65MN33ZUQTWDKG4EM",
+          "sourceUrl": "https://web.archive.org/web/20241203015434/https://kentcdodds.com/blog/how-i-increased-my-visibility"
+        },
+        {
+          "timestamp": "20241223155455",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "D7AYADGFEWWSY2TBMNQBZHUVA4SXBCXE",
+          "sourceUrl": "https://web.archive.org/web/20241223155455/https://kentcdodds.com/blog/how-i-increased-my-visibility"
+        },
+        {
+          "timestamp": "20250121091322",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "V65GJGX2R7OQCQF3VWPN6IUTITDW42GV",
+          "sourceUrl": "https://web.archive.org/web/20250121091322/https://kentcdodds.com/blog/how-i-increased-my-visibility"
+        },
+        {
+          "timestamp": "20250121191550",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4DOMLJS5CCTDUY2POGU52GJ7AUTAV3YY",
+          "sourceUrl": "https://web.archive.org/web/20250121191550/https://kentcdodds.com/blog/how-i-increased-my-visibility"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-increased-my-visibility&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-increased-my-visibility&output=json&limit=-1",
+      "latencyMs": 19848,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2023-in-review",
+      "target": "https://kentcdodds.com/blog/2023-in-review",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2024-01-08T11:39:44Z",
+      "lastSeen": "2026-04-15T07:21:00Z",
+      "firstSeenRaw": "20240108113944",
+      "lastSeenRaw": "20260415072100",
+      "hits": [
+        {
+          "timestamp": "20240108113944",
+          "originalUrl": "https://kentcdodds.com/blog/2023-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6CCDANFGLXLRP6QB652EMMJHJC3WCYPP",
+          "sourceUrl": "https://web.archive.org/web/20240108113944/https://kentcdodds.com/blog/2023-in-review"
+        },
+        {
+          "timestamp": "20240302002845",
+          "originalUrl": "https://kentcdodds.com/blog/2023-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "K37OOJFIFHP7O2OKQHQ6TKEDVNFMAPSP",
+          "sourceUrl": "https://web.archive.org/web/20240302002845/https://kentcdodds.com/blog/2023-in-review"
+        },
+        {
+          "timestamp": "20240314224444",
+          "originalUrl": "https://kentcdodds.com/blog/2023-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XZEOGGQIZM6P5UAAMX5FL22Y2O6DFSDE",
+          "sourceUrl": "https://web.archive.org/web/20240314224444/https://kentcdodds.com/blog/2023-in-review"
+        },
+        {
+          "timestamp": "20240623052743",
+          "originalUrl": "https://kentcdodds.com/blog/2023-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OUSDQGO4IKO45HC742BHEE4PTT63KFRN",
+          "sourceUrl": "https://web.archive.org/web/20240623052743/https://kentcdodds.com/blog/2023-in-review"
+        },
+        {
+          "timestamp": "20250121091603",
+          "originalUrl": "https://kentcdodds.com/blog/2023-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5NGQSEYKCWZZXFR6RFN7URSRMNUGZIP6",
+          "sourceUrl": "https://web.archive.org/web/20250121091603/https://kentcdodds.com/blog/2023-in-review"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2023-in-review&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2023-in-review&output=json&limit=-1",
+      "latencyMs": 16707,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/launching-epic-web",
+      "target": "https://kentcdodds.com/blog/launching-epic-web",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2024-01-08T11:39:49Z",
+      "lastSeen": "2026-04-15T07:37:06Z",
+      "firstSeenRaw": "20240108113949",
+      "lastSeenRaw": "20260415073706",
+      "hits": [
+        {
+          "timestamp": "20240108113949",
+          "originalUrl": "https://kentcdodds.com/blog/launching-epic-web",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "RU4M2YJI24RJHUKYS5JJRKP3ZL6G5AK5",
+          "sourceUrl": "https://web.archive.org/web/20240108113949/https://kentcdodds.com/blog/launching-epic-web"
+        },
+        {
+          "timestamp": "20240108130204",
+          "originalUrl": "https://kentcdodds.com/blog/launching-epic-web",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GQT3YL7FK5FEBVEEJ2MXBX3CAV4YZGJD",
+          "sourceUrl": "https://web.archive.org/web/20240108130204/https://kentcdodds.com/blog/launching-epic-web"
+        },
+        {
+          "timestamp": "20240223075210",
+          "originalUrl": "https://kentcdodds.com/blog/launching-epic-web",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "MGYNKS6K24QCJAUCFA3R367FGPYQ5C5D",
+          "sourceUrl": "https://web.archive.org/web/20240223075210/https://kentcdodds.com/blog/launching-epic-web"
+        },
+        {
+          "timestamp": "20240302005349",
+          "originalUrl": "https://kentcdodds.com/blog/launching-epic-web",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "SWTTLVQBGDDV7OPWH4UFJ7L2M4SSYH33",
+          "sourceUrl": "https://web.archive.org/web/20240302005349/https://kentcdodds.com/blog/launching-epic-web"
+        },
+        {
+          "timestamp": "20240324150521",
+          "originalUrl": "https://kentcdodds.com/blog/launching-epic-web",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "Y33WWE7RDWGVFILKBAYWC56LBZOKS3VR",
+          "sourceUrl": "https://web.archive.org/web/20240324150521/https://kentcdodds.com/blog/launching-epic-web"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flaunching-epic-web&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flaunching-epic-web&output=json&limit=-1",
+      "latencyMs": 23043,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "target": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-05-31T02:19:30Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20230531021930",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20230531021930",
+          "originalUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FGEEC4EN6TYILQSNWPJV6ZRCD2ASAWBW",
+          "sourceUrl": "https://web.archive.org/web/20230531021930/https://kentcdodds.com/blog/stop-being-a-junior"
+        },
+        {
+          "timestamp": "20230531112030",
+          "originalUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XEKBT5EFXNJYGQMJZMBGMWI3YYED44BF",
+          "sourceUrl": "https://web.archive.org/web/20230531112030/https://kentcdodds.com/blog/stop-being-a-junior"
+        },
+        {
+          "timestamp": "20230531124017",
+          "originalUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FWQW5MNJ6NSD7YHYGBENPSF6U4OUHMJU",
+          "sourceUrl": "https://web.archive.org/web/20230531124017/https://kentcdodds.com/blog/stop-being-a-junior"
+        },
+        {
+          "timestamp": "20230531180943",
+          "originalUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "USW6IHDX6OQ3GMXMYWJW6PUGFV54TAL4",
+          "sourceUrl": "https://web.archive.org/web/20230531180943/https://kentcdodds.com/blog/stop-being-a-junior"
+        },
+        {
+          "timestamp": "20230601143217",
+          "originalUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5XJTQPWZOU537PZWFHXPYXZ2OZVINVCB",
+          "sourceUrl": "https://web.archive.org/web/20230601143217/https://kentcdodds.com/blog/stop-being-a-junior"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstop-being-a-junior&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstop-being-a-junior&output=json&limit=-1",
+      "latencyMs": 71985,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "target": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-03-15T18:12:20Z",
+      "lastSeen": "2026-04-15T06:24:31Z",
+      "firstSeenRaw": "20230315181220",
+      "lastSeenRaw": "20260415062431",
+      "hits": [
+        {
+          "timestamp": "20230315181220",
+          "originalUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IDOWQJDXCJ3FDEHTSO2ZKNWOE7INGH2F",
+          "sourceUrl": "https://web.archive.org/web/20230315181220/https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream"
+        },
+        {
+          "timestamp": "20230327101642",
+          "originalUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CD6SBYL7DJI6BNNH55KVOQTBO4R5GKBZ",
+          "sourceUrl": "https://web.archive.org/web/20230327101642/https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream"
+        },
+        {
+          "timestamp": "20230327125637",
+          "originalUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "B4DTBLZZDLIC7IO255SVMAQI7HXI36LQ",
+          "sourceUrl": "https://web.archive.org/web/20230327125637/https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream"
+        },
+        {
+          "timestamp": "20230328012810",
+          "originalUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LF5GSNLQSZO6QNSHM65O4VC3O35JACVG",
+          "sourceUrl": "https://web.archive.org/web/20230328012810/https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream"
+        },
+        {
+          "timestamp": "20231004054638",
+          "originalUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "2GLXCUDOLERSIUBDRQWSFAPBC3U74QUB",
+          "sourceUrl": "https://web.archive.org/web/20231004054638/https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Frsc-with-dan-abramov-and-joe-savona-live-stream&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Frsc-with-dan-abramov-and-joe-savona-live-stream&output=json&limit=-1",
+      "latencyMs": 26273,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 2
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "target": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2023-01-12T22:21:26Z",
+      "lastSeen": "2026-05-19T07:35:04Z",
+      "firstSeenRaw": "20230112222126",
+      "lastSeenRaw": "20260519073504",
+      "hits": [
+        {
+          "timestamp": "20230112222126",
+          "originalUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "CKEYZGX56KQVFMRKP2IZTOUARZSYX4U7",
+          "sourceUrl": "https://web.archive.org/web/20230112222126/https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app"
+        },
+        {
+          "timestamp": "20230117213323",
+          "originalUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "E6YQQ6D2XF62MHAZIMDGNNEXZN2BGCMH",
+          "sourceUrl": "https://web.archive.org/web/20230117213323/https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app"
+        },
+        {
+          "timestamp": "20230119162610",
+          "originalUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GSHHKRACNAGIBNDS33C7UWA7T66KBVZ7",
+          "sourceUrl": "https://web.archive.org/web/20230119162610/https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app"
+        },
+        {
+          "timestamp": "20230120053132",
+          "originalUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "NSYLLKJT7MNI5GD26UOOUTHM2MDKG4QA",
+          "sourceUrl": "https://web.archive.org/web/20230120053132/https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app"
+        },
+        {
+          "timestamp": "20230121154408",
+          "originalUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "D46HGGXAOUYVHQNSGLMUCA3PBFGX24BZ",
+          "sourceUrl": "https://web.archive.org/web/20230121154408/https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffixing-a-memory-leak-in-a-production-node-js-app&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffixing-a-memory-leak-in-a-production-node-js-app&output=json&limit=-1",
+      "latencyMs": 16852,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2022-in-review",
+      "target": "https://kentcdodds.com/blog/2022-in-review",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-12-29T19:36:45Z",
+      "lastSeen": "2026-02-10T02:14:07Z",
+      "firstSeenRaw": "20221229193645",
+      "lastSeenRaw": "20260210021407",
+      "hits": [
+        {
+          "timestamp": "20221229193645",
+          "originalUrl": "https://kentcdodds.com/blog/2022-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UJVLGRYDCDKBAT55QUOGJJNTAUQL434A",
+          "sourceUrl": "https://web.archive.org/web/20221229193645/https://kentcdodds.com/blog/2022-in-review"
+        },
+        {
+          "timestamp": "20230131125344",
+          "originalUrl": "https://kentcdodds.com/blog/2022-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KKJPZ3GE2XOPIZAJ2NN7F7IXCEHLB7TA",
+          "sourceUrl": "https://web.archive.org/web/20230131125344/https://kentcdodds.com/blog/2022-in-review"
+        },
+        {
+          "timestamp": "20230131213326",
+          "originalUrl": "https://kentcdodds.com/blog/2022-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GHABZQMSJTO24CYO6ME3AWPSNQ3IGEF4",
+          "sourceUrl": "https://web.archive.org/web/20230131213326/https://kentcdodds.com/blog/2022-in-review"
+        },
+        {
+          "timestamp": "20230607145820",
+          "originalUrl": "https://kentcdodds.com/blog/2022-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "AKRUDTFVQU34A6L5M3HL7DLHO76IFYET",
+          "sourceUrl": "https://web.archive.org/web/20230607145820/https://kentcdodds.com/blog/2022-in-review"
+        },
+        {
+          "timestamp": "20231004055020",
+          "originalUrl": "https://kentcdodds.com/blog/2022-in-review",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "54DMWRBV5VRQ5D6EHWO6MGMJIJITEBU3",
+          "sourceUrl": "https://web.archive.org/web/20231004055020/https://kentcdodds.com/blog/2022-in-review"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2022-in-review&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2022-in-review&output=json&limit=-1",
+      "latencyMs": 62798,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/my-car-accident",
+      "target": "https://kentcdodds.com/blog/my-car-accident",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-12-29T18:05:33Z",
+      "lastSeen": "2026-05-15T01:28:43Z",
+      "firstSeenRaw": "20221229180533",
+      "lastSeenRaw": "20260515012843",
+      "hits": [
+        {
+          "timestamp": "20221229180533",
+          "originalUrl": "https://kentcdodds.com/blog/my-car-accident",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QICFA263S4EQN3UD2WSRLN65QKBFJQGF",
+          "sourceUrl": "https://web.archive.org/web/20221229180533/https://kentcdodds.com/blog/my-car-accident"
+        },
+        {
+          "timestamp": "20230131131603",
+          "originalUrl": "https://kentcdodds.com/blog/my-car-accident",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "Y36CRZWV2ZBR262YALZQAKOERG37HERS",
+          "sourceUrl": "https://web.archive.org/web/20230131131603/https://kentcdodds.com/blog/my-car-accident"
+        },
+        {
+          "timestamp": "20230327132418",
+          "originalUrl": "https://kentcdodds.com/blog/my-car-accident",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IUKINNTGJ6S2ADVB4SUEYIE5JSBCVEC3",
+          "sourceUrl": "https://web.archive.org/web/20230327132418/https://kentcdodds.com/blog/my-car-accident"
+        },
+        {
+          "timestamp": "20231004062522",
+          "originalUrl": "https://kentcdodds.com/blog/my-car-accident",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OQNMTEHSHTSS3JNXMLHKLQHLQD65FJKH",
+          "sourceUrl": "https://web.archive.org/web/20231004062522/https://kentcdodds.com/blog/my-car-accident"
+        },
+        {
+          "timestamp": "20240108130202",
+          "originalUrl": "https://kentcdodds.com/blog/my-car-accident",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "XXQGKJSSDVWU2DOKDWJEN4GIONXXXHQI",
+          "sourceUrl": "https://web.archive.org/web/20240108130202/https://kentcdodds.com/blog/my-car-accident"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmy-car-accident&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmy-car-accident&output=json&limit=-1",
+      "latencyMs": 41950,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "target": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-11-23T03:18:07Z",
+      "lastSeen": "2026-05-19T06:35:25Z",
+      "firstSeenRaw": "20221123031807",
+      "lastSeenRaw": "20260519063525",
+      "hits": [
+        {
+          "timestamp": "20221123031807",
+          "originalUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "GRZCKMLRDXUP6RILEN52XKWG4IWUCTBJ",
+          "sourceUrl": "https://web.archive.org/web/20221123031807/https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs"
+        },
+        {
+          "timestamp": "20221202022807",
+          "originalUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QEXY437HWYUO3TBYAZ4ASLTJ6L5QKPCP",
+          "sourceUrl": "https://web.archive.org/web/20221202022807/https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs"
+        },
+        {
+          "timestamp": "20221209194405",
+          "originalUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LMTCVEOW5DILZIUHHKX7UBKDDXWYW225",
+          "sourceUrl": "https://web.archive.org/web/20221209194405/https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs"
+        },
+        {
+          "timestamp": "20221210081921",
+          "originalUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QGT72VC7IM3LZX5O3GQKMSI6Z246DGQ7",
+          "sourceUrl": "https://web.archive.org/web/20221210081921/https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs"
+        },
+        {
+          "timestamp": "20230101072434",
+          "originalUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "NLB5QVBGQTJKKW3LVORR4ISVCAO46MED",
+          "sourceUrl": "https://web.archive.org/web/20230101072434/https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs&output=json&limit=-1",
+      "latencyMs": 21366,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "target": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-09-07T15:10:30Z",
+      "lastSeen": "2026-01-25T12:02:03Z",
+      "firstSeenRaw": "20220907151030",
+      "lastSeenRaw": "20260125120203",
+      "hits": [
+        {
+          "timestamp": "20220907151030",
+          "originalUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "VKSURLGOF45T53GZIAMECHHLVHXFK6DU",
+          "sourceUrl": "https://web.archive.org/web/20220907151030/https://kentcdodds.com/blog/i-m-building-epicweb-dev"
+        },
+        {
+          "timestamp": "20220908090228",
+          "originalUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WVBN3DMCFSDIPIXF6WRTJ6OFFQSBI3OY",
+          "sourceUrl": "https://web.archive.org/web/20220908090228/https://kentcdodds.com/blog/i-m-building-epicweb-dev"
+        },
+        {
+          "timestamp": "20220930030033",
+          "originalUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "C5UMLFEKNFYHAGK5KW5AFFELHVDIZ2PQ",
+          "sourceUrl": "https://web.archive.org/web/20220930030033/https://kentcdodds.com/blog/i-m-building-epicweb-dev"
+        },
+        {
+          "timestamp": "20221201062713",
+          "originalUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "OO2AQ6W4LVK46BDI277PXKBVFVVQOJSF",
+          "sourceUrl": "https://web.archive.org/web/20221201062713/https://kentcdodds.com/blog/i-m-building-epicweb-dev"
+        },
+        {
+          "timestamp": "20230131131443",
+          "originalUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "IY4VPW6HMUYNX5YGQTDHCN7Z4MGLIIXM",
+          "sourceUrl": "https://web.archive.org/web/20230131131443/https://kentcdodds.com/blog/i-m-building-epicweb-dev"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-m-building-epicweb-dev&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-m-building-epicweb-dev&output=json&limit=-1",
+      "latencyMs": 9795,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "target": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-09-07T17:30:31Z",
+      "lastSeen": "2026-06-08T01:47:31Z",
+      "firstSeenRaw": "20220907173031",
+      "lastSeenRaw": "20260608014731",
+      "hits": [
+        {
+          "timestamp": "20220907173031",
+          "originalUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "M4ZW7YDB5DNLXHCAUEX63AMGLTHDXBYM",
+          "sourceUrl": "https://web.archive.org/web/20220907173031/https://kentcdodds.com/blog/a-review-of-my-time-at-remix"
+        },
+        {
+          "timestamp": "20220907195316",
+          "originalUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WXOTOBFMWGSFPDA4SBL6BP675JQF7GHP",
+          "sourceUrl": "https://web.archive.org/web/20220907195316/https://kentcdodds.com/blog/a-review-of-my-time-at-remix"
+        },
+        {
+          "timestamp": "20220930033631",
+          "originalUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "TP7Y6UVWLEXXPTMUI4OJVD4IT4AZXUUU",
+          "sourceUrl": "https://web.archive.org/web/20220930033631/https://kentcdodds.com/blog/a-review-of-my-time-at-remix"
+        },
+        {
+          "timestamp": "20221021032327",
+          "originalUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "FE5N2IWSEMX244Z65RPHMOF5RTEL2PCZ",
+          "sourceUrl": "https://web.archive.org/web/20221021032327/https://kentcdodds.com/blog/a-review-of-my-time-at-remix"
+        },
+        {
+          "timestamp": "20221201071429",
+          "originalUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ADQVZN6DJ5WLSGB4GPAR6QJ5RV7CDETE",
+          "sourceUrl": "https://web.archive.org/web/20221201071429/https://kentcdodds.com/blog/a-review-of-my-time-at-remix"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fa-review-of-my-time-at-remix&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fa-review-of-my-time-at-remix&output=json&limit=-1",
+      "latencyMs": 14047,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "target": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2022-03-25T14:05:38Z",
+      "lastSeen": null,
+      "firstSeenRaw": "20220325140538",
+      "lastSeenRaw": null,
+      "hits": [
+        {
+          "timestamp": "20220325140538",
+          "originalUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LQWZBA7MFQU2BTRL3EFN3O4HE4D6CXGK",
+          "sourceUrl": "https://web.archive.org/web/20220325140538/https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin"
+        },
+        {
+          "timestamp": "20220331105916",
+          "originalUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "QI73E56MDHPSI44BRC7NIQZP2H7KZ5P6",
+          "sourceUrl": "https://web.archive.org/web/20220331105916/https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin"
+        },
+        {
+          "timestamp": "20220403114807",
+          "originalUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "5OOLT33FPKGJRNV2HC5CRFOTGOOLGSFL",
+          "sourceUrl": "https://web.archive.org/web/20220403114807/https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin"
+        },
+        {
+          "timestamp": "20220404150839",
+          "originalUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "UC7JELHJ5PBDWTHX3XXCDJHBNL4Z3GPX",
+          "sourceUrl": "https://web.archive.org/web/20220404150839/https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin"
+        },
+        {
+          "timestamp": "20220405040539",
+          "originalUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "3MZPZOYJ7O7LL76NJMYPFSUMVA73K7PJ",
+          "sourceUrl": "https://web.archive.org/web/20220405040539/https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fremix-the-yang-to-react-s-yin&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fremix-the-yang-to-react-s-yin&output=json&limit=-1",
+      "latencyMs": 67950,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "target": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-11-15T17:46:38Z",
+      "lastSeen": "2026-06-30T02:17:41Z",
+      "firstSeenRaw": "20211115174638",
+      "lastSeenRaw": "20260630021741",
+      "hits": [
+        {
+          "timestamp": "20211115174638",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "42SPIR5E6YPRSCR72NSEMYF6DNSPZS6N",
+          "sourceUrl": "https://web.archive.org/web/20211115174638/https://kentcdodds.com/blog/how-i-help-you-build-better-websites"
+        },
+        {
+          "timestamp": "20211115175941",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "YH5UUWYD72LC25AZAMVOJA7OEFMV3KTG",
+          "sourceUrl": "https://web.archive.org/web/20211115175941/https://kentcdodds.com/blog/how-i-help-you-build-better-websites"
+        },
+        {
+          "timestamp": "20211119033036",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LRPQJRLY4NYBR2VS6EPR76KOZV2BPB2K",
+          "sourceUrl": "https://web.archive.org/web/20211119033036/https://kentcdodds.com/blog/how-i-help-you-build-better-websites"
+        },
+        {
+          "timestamp": "20211122002936",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "V3HILIMQCU2P47RXMP2Y23F3OF3ZYHXO",
+          "sourceUrl": "https://web.archive.org/web/20211122002936/https://kentcdodds.com/blog/how-i-help-you-build-better-websites"
+        },
+        {
+          "timestamp": "20211128182456",
+          "originalUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "WDYFQWVK2M27W2CMH54LVAXTU7GJJCW7",
+          "sourceUrl": "https://web.archive.org/web/20211128182456/https://kentcdodds.com/blog/how-i-help-you-build-better-websites"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-help-you-build-better-websites&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-help-you-build-better-websites&output=json&limit=-1",
+      "latencyMs": 53166,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 2
+    },
+    {
+      "probe": "wayback-cdx",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+      "target": "https://kentcdodds.com/blog/why-i-love-remix",
+      "status": "HIT",
+      "httpStatus": "200",
+      "firstSeen": "2021-11-13T10:09:26Z",
+      "lastSeen": "2026-05-26T09:25:33Z",
+      "firstSeenRaw": "20211113100926",
+      "lastSeenRaw": "20260526092533",
+      "hits": [
+        {
+          "timestamp": "20211113100926",
+          "originalUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "6EPMTSEAMKHR24UOZ4FDLJRVKRTYT3PN",
+          "sourceUrl": "https://web.archive.org/web/20211113100926/https://kentcdodds.com/blog/why-i-love-remix"
+        },
+        {
+          "timestamp": "20211116102648",
+          "originalUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "4QW2LUY4J7KI4NRRR64BOWBKYZ2GSXCH",
+          "sourceUrl": "https://web.archive.org/web/20211116102648/https://kentcdodds.com/blog/why-i-love-remix"
+        },
+        {
+          "timestamp": "20211117194321",
+          "originalUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "KFPIZOV7QIG5SM3MA3G6XOVVB2YR6GS3",
+          "sourceUrl": "https://web.archive.org/web/20211117194321/https://kentcdodds.com/blog/why-i-love-remix"
+        },
+        {
+          "timestamp": "20211122101227",
+          "originalUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "LQHGADWRCLZ5QGSOW557YMWYFOCVHKNB",
+          "sourceUrl": "https://web.archive.org/web/20211122101227/https://kentcdodds.com/blog/why-i-love-remix"
+        },
+        {
+          "timestamp": "20211122101539",
+          "originalUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "3KYYOXJNCHWQWX223GY6BU72NAG2TXOM",
+          "sourceUrl": "https://web.archive.org/web/20211122101539/https://kentcdodds.com/blog/why-i-love-remix"
+        }
+      ],
+      "queryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix&output=json&limit=5",
+      "lastSeenQueryUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix&output=json&limit=-1",
+      "latencyMs": 12106,
+      "ranAt": "2026-07-26T06:17:00Z",
+      "repairedAt": "2026-07-26T06:17:00Z",
+      "repairAttempts": 1
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "domain",
+      "postUrl": null,
+      "target": "kentcdodds.com",
+      "status": "HIT",
+      "httpStatus": "200",
+      "ccIndexesQueried": [
+        {
+          "index": "CC-MAIN-2026-17",
+          "records": 224,
+          "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json"
+        },
+        {
+          "index": "CC-MAIN-2026-21",
+          "records": 294,
+          "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json"
+        },
+        {
+          "index": "CC-MAIN-2026-25",
+          "records": 245,
+          "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json"
+        }
+      ],
+      "recordsScanned": 763,
+      "recordsWithQueryString": 80,
+      "referralParamsFound": {
+        "utm_source": 34,
+        "ref": 24
+      },
+      "distinctReferrerValues": 33,
+      "distinctExternalNamedReferrers": 23,
+      "hits": [
+        {
+          "param": "utm_source",
+          "referrer": "kentcdodds",
+          "captures": 20,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260413103338",
+          "lastCaptureTs": "20260615210000",
+          "ccIndexes": [
+            "CC-MAIN-2026-17",
+            "CC-MAIN-2026-21",
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/?utm_source=kentcdodds&utm_medium=email&utm_campaign=react-devtools",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/",
+            "/blog/how-to-react",
+            "/blog/introducing-the-react-testing-library",
+            "/blog/prop-drilling",
+            "/blog/why-i-never-use-shallow-rendering",
+            "/blog/write-tests",
+            "/subscribe"
+          ],
+          "distinctPostPaths": 7
+        },
+        {
+          "param": "utm_source",
+          "referrer": "fullstackbulletin.com",
+          "captures": 4,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519062019",
+          "lastCaptureTs": "20260519072339",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/application-state-management-with-react?utm_source=fullstackbulletin.com&utm_medium=newsletter&utm_campaign=fullstackBulletin-108&utm_content=title",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/application-state-management-with-react",
+            "/blog/fix-the-slow-render-before-you-fix-the-re-render",
+            "/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+            "/blog/how-i-built-a-modern-website-in-2021"
+          ],
+          "distinctPostPaths": 4
+        },
+        {
+          "param": "ref",
+          "referrer": "blog.nexapp.ca",
+          "captures": 2,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415070459",
+          "lastCaptureTs": "20260615150734",
+          "ccIndexes": [
+            "CC-MAIN-2026-17",
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/write-tests?ref=blog.nexapp.ca",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/avoid-nesting-when-youre-testing",
+            "/blog/write-tests"
+          ],
+          "distinctPostPaths": 2
+        },
+        {
+          "param": "ref",
+          "referrer": "labnotes.org",
+          "captures": 2,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260514191838",
+          "lastCaptureTs": "20260615134503",
+          "ccIndexes": [
+            "CC-MAIN-2026-21",
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/why-i-love-remix?ref=labnotes.org",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/why-i-love-remix"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "pliao39",
+          "captures": 2,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615142635",
+          "lastCaptureTs": "20260615142635",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/about?utm_source=pliao39&utm_medium=email&utm_campaign=2020-11-15-self-expression-typeracer-and-random",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/about"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "Revue newsletter",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260414024700",
+          "lastCaptureTs": "20260414024700",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin?utm_campaign=This%20Week%20In%20React&utm_medium=email&utm_source=Revue%20newsletter",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/remix-the-yang-to-react-s-yin"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "abhaynikam",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519070418",
+          "lastCaptureTs": "20260519070418",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/usememo-and-usecallback?utm_source=abhaynikam&utm_medium=email&utm_campaign=the-monthly-monitor-practice-makes-permanent",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/usememo-and-usecallback"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "agney",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519063136",
+          "lastCaptureTs": "20260519063136",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/tracing-user-interactions-with-react?utm_source=agney&utm_medium=email&utm_campaign=web-in-may-the-mindless-newsletter-by-agney-menon",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/tracing-user-interactions-with-react"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "blog.alexgilleran.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615143508",
+          "lastCaptureTs": "20260615143508",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications?ref=blog.alexgilleran.com",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/the-testing-trophy-and-testing-classifications"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "blog.supermemory.ai",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519064414",
+          "lastCaptureTs": "20260519064414",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/?ref=blog.supermemory.ai",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "blog.tkssharma.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260514190352",
+          "lastCaptureTs": "20260514190352",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/why-i-love-remix?utm_source=blog.tkssharma.com&utm_medium=website&utm_campaign=recommended",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/why-i-love-remix"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "chromaticblog.ghost.io",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415070905",
+          "lastCaptureTs": "20260415070905",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/write-tests?ref=chromaticblog.ghost.io",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/write-tests"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "code-devtools-tech",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260412120644",
+          "lastCaptureTs": "20260412120644",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/use-react-error-boundary-to-handle-errors-in-react?ref=code-devtools-tech",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/use-react-error-boundary-to-handle-errors-in-react"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "joebrady.codes",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415062611",
+          "lastCaptureTs": "20260415062611",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/write-tests?ref=joebrady.codes",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/write-tests"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "johnpapa.net",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415071332",
+          "lastCaptureTs": "20260415071332",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/how-to-test-custom-react-hooks?ref=johnpapa.net",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/how-to-test-custom-react-hooks"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "jsramblings.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415062504",
+          "lastCaptureTs": "20260415062504",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/should-i-usestate-or-usereducer?ref=jsramblings.com",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/should-i-usestate-or-usereducer"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "mikewhite.net",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615135447",
+          "lastCaptureTs": "20260615135447",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/introducing-how-to-contribute-to-open-source?ref=mikewhite.net",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/introducing-how-to-contribute-to-open-source"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "miniroll.app",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415074124",
+          "lastCaptureTs": "20260415074124",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog?ref=miniroll.app",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "navendu_blog",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260414024734",
+          "lastCaptureTs": "20260414024734",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/intentional-career-building?utm_source=navendu_blog&utm_medium=referral&utm_campaign=",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/intentional-career-building"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "neveroff.dev",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519070914",
+          "lastCaptureTs": "20260519070914",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/avoid-the-test-user?ref=neveroff.dev",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/avoid-the-test-user"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "newsletter",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": false,
+          "firstCaptureTs": "20260519064622",
+          "lastCaptureTs": "20260519064622",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/how-i-built-a-modern-website-in-2021?utm_source=newsletter&utm_medium=email&utm_campaign=freekdev-newsletter-157",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/how-i-built-a-modern-website-in-2021"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "nodeland",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260611031317",
+          "lastCaptureTs": "20260611031317",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/why-i-love-remix?utm_source=nodeland&utm_medium=email&utm_campaign=from-5k-to-65k-monthly-downloads-in-3-months-and",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/why-i-love-remix"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "ogfeed.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415071425",
+          "lastCaptureTs": "20260415071425",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/?ref=ogfeed.com",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "utm_source",
+          "referrer": "pocket_mylist",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519073257",
+          "lastCaptureTs": "20260519073257",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/testing-implementation-details?utm_source=pocket_mylist",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/testing-implementation-details"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "qase.io",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615140844",
+          "lastCaptureTs": "20260615140844",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/write-tests?ref=qase.io",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/write-tests"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "reactpractice.dev",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415063740",
+          "lastCaptureTs": "20260415063740",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/stop-mocking-fetch?ref=reactpractice.dev",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/stop-mocking-fetch"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "spot.ghost.io",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615141453",
+          "lastCaptureTs": "20260615141453",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/colocation?ref=spot.ghost.io",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/colocation"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "tailwindweekly.ongloat.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615150105",
+          "lastCaptureTs": "20260615150105",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/?ref=tailwindweekly.ongloat.com",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "theodorusclarence.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260415073038",
+          "lastCaptureTs": "20260415073038",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/?ref=theodorusclarence.com",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "thewhale.cc",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615145912",
+          "lastCaptureTs": "20260615145912",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/?ref=thewhale.cc",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "unicorn-cto.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519062934",
+          "lastCaptureTs": "20260519062934",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/full-time-educator?ref=unicorn-cto.com",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/full-time-educator"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "vaidik.in",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519071239",
+          "lastCaptureTs": "20260519071239",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/write-tests?ref=vaidik.in",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/write-tests"
+          ],
+          "distinctPostPaths": 1
+        },
+        {
+          "param": "ref",
+          "referrer": "xara.one",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615134433",
+          "lastCaptureTs": "20260615134433",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/stop-being-a-junior?ref=xara.one",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=kentcdodds.com%2F*&output=json",
+          "postPaths": [
+            "/blog/stop-being-a-junior"
+          ],
+          "distinctPostPaths": 1
+        }
+      ],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=kentcdodds.com%2F*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "Aggregated offline from the captured CDX JSONL for every listed index. 'looksLikeExternalDomain' = the referral value parses as a hostname that is not this site's own domain."
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "target": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fimplementing-hybrid-semantic-lexical-search*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "target": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fsimplifying-containers-with-cloudflare-sandboxes*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "target": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmigrating-to-workspaces-and-nx*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "target": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Foffloading-ffmpeg-with-cloudflare*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "target": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fbuilding-semantic-search-on-my-content*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "target": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhelping-you-ask-me-questions-with-ai*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "target": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-used-cursor-to-migrate-frameworks*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "target": "https://kentcdodds.com/blog/the-dows-start-on-the-covenant-path",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-dows-start-on-the-covenant-path*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2025-in-review",
+      "target": "https://kentcdodds.com/blog/2025-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2025-in-review*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "target": "https://kentcdodds.com/blog/the-next-chapter-epicai-pro",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fthe-next-chapter-epicai-pro*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "target": "https://kentcdodds.com/blog/ai-is-taking-your-job",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fai-is-taking-your-job*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "target": "https://kentcdodds.com/blog/how-i-increased-my-visibility",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-increased-my-visibility*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2023-in-review",
+      "target": "https://kentcdodds.com/blog/2023-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2023-in-review*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/launching-epic-web",
+      "target": "https://kentcdodds.com/blog/launching-epic-web",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Flaunching-epic-web*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "target": "https://kentcdodds.com/blog/stop-being-a-junior",
+      "status": "HIT",
+      "httpStatus": "200",
+      "hits": [
+        {
+          "param": "ref",
+          "referrer": "xara.one",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260615134433",
+          "lastCaptureTs": "20260615134433",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/stop-being-a-junior?ref=xara.one",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstop-being-a-junior*&output=json"
+        }
+      ],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fstop-being-a-junior*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "target": "https://kentcdodds.com/blog/rsc-with-dan-abramov-and-joe-savona-live-stream",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Frsc-with-dan-abramov-and-joe-savona-live-stream*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "target": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app",
+      "status": "HIT",
+      "httpStatus": "200",
+      "hits": [
+        {
+          "param": "utm_source",
+          "referrer": "fullstackbulletin.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260519063456",
+          "lastCaptureTs": "20260519063456",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/fixing-a-memory-leak-in-a-production-node-js-app?utm_source=fullstackbulletin.com&utm_medium=newsletter&utm_campaign=fullstackBulletin-309&utm_content=title",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffixing-a-memory-leak-in-a-production-node-js-app*&output=json"
+        }
+      ],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Ffixing-a-memory-leak-in-a-production-node-js-app*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/2022-in-review",
+      "target": "https://kentcdodds.com/blog/2022-in-review",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2F2022-in-review*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/my-car-accident",
+      "target": "https://kentcdodds.com/blog/my-car-accident",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fmy-car-accident*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "target": "https://kentcdodds.com/blog/i-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-migrated-from-a-postgres-cluster-to-distributed-sqlite-with-litefs*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "target": "https://kentcdodds.com/blog/i-m-building-epicweb-dev",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fi-m-building-epicweb-dev*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "target": "https://kentcdodds.com/blog/a-review-of-my-time-at-remix",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fa-review-of-my-time-at-remix*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "target": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin",
+      "status": "HIT",
+      "httpStatus": "200",
+      "hits": [
+        {
+          "param": "utm_source",
+          "referrer": "Revue newsletter",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260414024700",
+          "lastCaptureTs": "20260414024700",
+          "ccIndexes": [
+            "CC-MAIN-2026-17"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/remix-the-yang-to-react-s-yin?utm_campaign=This%20Week%20In%20React&utm_medium=email&utm_source=Revue%20newsletter",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fremix-the-yang-to-react-s-yin*&output=json"
+        }
+      ],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fremix-the-yang-to-react-s-yin*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "target": "https://kentcdodds.com/blog/how-i-help-you-build-better-websites",
+      "status": "MISS",
+      "httpStatus": "200",
+      "hits": [],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fhow-i-help-you-build-better-websites*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "commoncrawl-referrals",
+      "scope": "post",
+      "postUrl": "https://kentcdodds.com/blog/why-i-love-remix",
+      "target": "https://kentcdodds.com/blog/why-i-love-remix",
+      "status": "HIT",
+      "httpStatus": "200",
+      "hits": [
+        {
+          "param": "ref",
+          "referrer": "labnotes.org",
+          "captures": 2,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260514191838",
+          "lastCaptureTs": "20260615134503",
+          "ccIndexes": [
+            "CC-MAIN-2026-21",
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/why-i-love-remix?ref=labnotes.org",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix*&output=json"
+        },
+        {
+          "param": "utm_source",
+          "referrer": "blog.tkssharma.com",
+          "captures": 1,
+          "looksLikeExternalDomain": true,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260514190352",
+          "lastCaptureTs": "20260514190352",
+          "ccIndexes": [
+            "CC-MAIN-2026-21"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/why-i-love-remix?utm_source=blog.tkssharma.com&utm_medium=website&utm_campaign=recommended",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix*&output=json"
+        },
+        {
+          "param": "utm_source",
+          "referrer": "nodeland",
+          "captures": 1,
+          "looksLikeExternalDomain": false,
+          "isNamedSource": true,
+          "firstCaptureTs": "20260611031317",
+          "lastCaptureTs": "20260611031317",
+          "ccIndexes": [
+            "CC-MAIN-2026-25"
+          ],
+          "exampleCapturedUrl": "https://kentcdodds.com/blog/why-i-love-remix?utm_source=nodeland&utm_medium=email&utm_campaign=from-5k-to-65k-monthly-downloads-in-3-months-and",
+          "sourceUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix*&output=json"
+        }
+      ],
+      "queryUrl": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fkentcdodds.com%2Fblog%2Fwhy-i-love-remix*&output=json",
+      "latencyMs": 0,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "derived from the domain-wide CDX capture; queryUrl is the per-post query that reproduces it"
+    },
+    {
+      "probe": "github-issues",
+      "scope": "domain",
+      "postUrl": null,
+      "target": "kentcdodds.com",
+      "status": "HIT",
+      "httpStatus": "200",
+      "totalMatches": 3434,
+      "hits": [
+        {
+          "issueTitle": "feature(library): Preserve Bundled Document Folder Hierarchy",
+          "htmlUrl": "https://github.com/muhannadnouri/papercut.io/pull/63",
+          "repository": "muhannadnouri/papercut.io",
+          "state": "open",
+          "comments": 2,
+          "createdAt": "2026-07-25T22:44:55Z",
+          "user": "muhannadnouri",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/muhannadnouri/papercut.io/pull/63"
+        },
+        {
+          "issueTitle": "Fix search sync D1 batch overflowing 32 MiB RPC limit",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/861",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 3,
+          "createdAt": "2026-07-24T22:54:18Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/861"
+        },
+        {
+          "issueTitle": "Fix Sentry app bugs: OG meta attributes, backslash paths, search timeout degradation",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/860",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-24T20:28:52Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/860"
+        },
+        {
+          "issueTitle": "Filter Sentry client noise from extensions and crawlers (C-2)",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/859",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-24T20:00:40Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/859"
+        },
+        {
+          "issueTitle": "Ground search ranking quality: spec (search_text, per-worktree corpus identity, eval-gated rerank flip)",
+          "htmlUrl": "https://github.com/paulnsorensen/hallouminate/issues/288",
+          "repository": "paulnsorensen/hallouminate",
+          "state": "closed",
+          "comments": 8,
+          "createdAt": "2026-07-24T06:59:31Z",
+          "user": "paulnsorensen",
+          "isPullRequest": false,
+          "sourceUrl": "https://github.com/paulnsorensen/hallouminate/issues/288"
+        },
+        {
+          "issueTitle": "Enable disaster-recovery backups: multi-store exporter, Access-gated DR UI, one-button restore",
+          "htmlUrl": "https://github.com/kentcdodds/kody/pull/904",
+          "repository": "kentcdodds/kody",
+          "state": "closed",
+          "comments": 3,
+          "createdAt": "2026-07-23T20:42:48Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kody/pull/904"
+        },
+        {
+          "issueTitle": "Feature/historical report fixes",
+          "htmlUrl": "https://github.com/friskytrails/friskytrailsCRM/pull/38",
+          "repository": "friskytrails/friskytrailsCRM",
+          "state": "closed",
+          "comments": 2,
+          "createdAt": "2026-07-23T05:35:09Z",
+          "user": "Rishabh200729",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/friskytrails/friskytrailsCRM/pull/38"
+        },
+        {
+          "issueTitle": "feat: unified retention for job logs, job history, and pruned archives",
+          "htmlUrl": "https://github.com/ioanalytica/borg-ui/pull/11",
+          "repository": "ioanalytica/borg-ui",
+          "state": "closed",
+          "comments": 8,
+          "createdAt": "2026-07-22T22:00:39Z",
+          "user": "ioanalytica",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/ioanalytica/borg-ui/pull/11"
+        },
+        {
+          "issueTitle": "feat(observability): durable metric history, trend charts & trace exemplars",
+          "htmlUrl": "https://github.com/anolilab/lunora/pull/158",
+          "repository": "anolilab/lunora",
+          "state": "closed",
+          "comments": 8,
+          "createdAt": "2026-07-21T18:02:38Z",
+          "user": "prisis",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/anolilab/lunora/pull/158"
+        },
+        {
+          "issueTitle": "Fix password reset 500 from upsert bind-order bug",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/857",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-21T17:46:13Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/857"
+        },
+        {
+          "issueTitle": "docs(testing): CV-default Mobile testing layers",
+          "htmlUrl": "https://github.com/MetaMask/skills/pull/70",
+          "repository": "MetaMask/skills",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-20T14:39:31Z",
+          "user": "racitores",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/MetaMask/skills/pull/70"
+        },
+        {
+          "issueTitle": "Frame Kody as a platform for builders",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/856",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-19T22:35:19Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/856"
+        },
+        {
+          "issueTitle": "Add cross-links to Kody (heykody.dev)",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/855",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-19T21:00:12Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/855"
+        },
+        {
+          "issueTitle": "Initialize Next.js app with lefthook, Vitest, and CI hooks",
+          "htmlUrl": "https://github.com/vinxenc/vnstock-web/pull/1",
+          "repository": "vinxenc/vnstock-web",
+          "state": "closed",
+          "comments": 2,
+          "createdAt": "2026-07-19T13:11:11Z",
+          "user": "vinxenc",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/vinxenc/vnstock-web/pull/1"
+        },
+        {
+          "issueTitle": "Docs: Clerk authentication hooks and component usage guide",
+          "htmlUrl": "https://github.com/SatyamPandey-07/WorkSphere/pull/754",
+          "repository": "SatyamPandey-07/WorkSphere",
+          "state": "closed",
+          "comments": 3,
+          "createdAt": "2026-07-19T02:16:01Z",
+          "user": "Huzaifaahmedbhutto",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/SatyamPandey-07/WorkSphere/pull/754"
+        },
+        {
+          "issueTitle": "Email new Call Kent notifications",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/854",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-15T05:37:03Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/854"
+        },
+        {
+          "issueTitle": "Refresh Call Kent caches after publishing",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/853",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-15T04:18:52Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/853"
+        },
+        {
+          "issueTitle": "Support Web streams in Call Kent R2 reads",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/852",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-15T02:33:59Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/852"
+        },
+        {
+          "issueTitle": "Make Call Kent transcription durable",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/851",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-14T23:42:56Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/851"
+        },
+        {
+          "issueTitle": "Fix recurring phantom RSS post",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/850",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-14T04:54:52Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/850"
+        },
+        {
+          "issueTitle": "Bump cross-env from 7.0.3 to 10.1.0",
+          "htmlUrl": "https://github.com/hirayap/chia-blockchain-gui--023/pull/10",
+          "repository": "hirayap/chia-blockchain-gui--023",
+          "state": "open",
+          "comments": 2,
+          "createdAt": "2026-07-14T02:45:13Z",
+          "user": "dependabot[bot]",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/hirayap/chia-blockchain-gui--023/pull/10"
+        },
+        {
+          "issueTitle": "Bump match-sorter from 6.3.4 to 8.3.0",
+          "htmlUrl": "https://github.com/Jortegata/chia-blockchain-gui--020/pull/10",
+          "repository": "Jortegata/chia-blockchain-gui--020",
+          "state": "open",
+          "comments": 2,
+          "createdAt": "2026-07-14T02:08:59Z",
+          "user": "dependabot[bot]",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/Jortegata/chia-blockchain-gui--020/pull/10"
+        },
+        {
+          "issueTitle": "Bump cross-env from 7.0.3 to 10.1.0",
+          "htmlUrl": "https://github.com/Camomtat/chia-blockchain-gui--011/pull/8",
+          "repository": "Camomtat/chia-blockchain-gui--011",
+          "state": "open",
+          "comments": 2,
+          "createdAt": "2026-07-14T00:19:15Z",
+          "user": "dependabot[bot]",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/Camomtat/chia-blockchain-gui--011/pull/8"
+        },
+        {
+          "issueTitle": "Bump match-sorter from 6.3.4 to 8.3.0",
+          "htmlUrl": "https://github.com/hirayap/chia-blockchain-gui--003/pull/5",
+          "repository": "hirayap/chia-blockchain-gui--003",
+          "state": "open",
+          "comments": 2,
+          "createdAt": "2026-07-13T22:41:04Z",
+          "user": "dependabot[bot]",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/hirayap/chia-blockchain-gui--003/pull/5"
+        },
+        {
+          "issueTitle": "Send Kit welcome email on waiting-list signup",
+          "htmlUrl": "https://github.com/kentcdodds/kody/pull/729",
+          "repository": "kentcdodds/kody",
+          "state": "closed",
+          "comments": 2,
+          "createdAt": "2026-07-11T14:49:04Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kody/pull/729"
+        },
+        {
+          "issueTitle": "Extract shared worker request pipeline from dev-entry and dynamic bootstrap",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/848",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T19:57:12Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/848"
+        },
+        {
+          "issueTitle": "Post-migration cleanup: dedupe cache-encoding, drop Prisma-shaped homework shim, dead files",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/847",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T19:34:41Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/847"
+        },
+        {
+          "issueTitle": "Prewarm changed content after refresh",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/846",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T18:28:23Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/846"
+        },
+        {
+          "issueTitle": "Consolidate MSW mocks and workerd outbound-mock fixtures",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/845",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T17:30:11Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/845"
+        },
+        {
+          "issueTitle": "Post-migration cleanup audit: dead env vars, orphan scripts, stale docs, CI cruft",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/844",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T16:57:25Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/844"
+        },
+        {
+          "issueTitle": "Include Better with Kent playlist on /better YouTube links",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/843",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T16:55:58Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/843"
+        },
+        {
+          "issueTitle": "Fix semantic-search JSX indexer dev-server readiness across IPv4/IPv6",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/842",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T16:37:23Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/842"
+        },
+        {
+          "issueTitle": "React 19 bugs",
+          "htmlUrl": "https://github.com/js2me/mobx-view-model/pull/87",
+          "repository": "js2me/mobx-view-model",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T16:32:15Z",
+          "user": "js2me",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/js2me/mobx-view-model/pull/87"
+        },
+        {
+          "issueTitle": "Rip remaining Fly/staging/cutover history from code and docs",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/841",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T15:47:31Z",
+          "user": "kentcdodds",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/841"
+        },
+        {
+          "issueTitle": "✨ [Feature] 홈 - 오늘의 응원메시지/소비질문 섹션 구현",
+          "htmlUrl": "https://github.com/SWUWEB/DonWorry-FE/pull/39",
+          "repository": "SWUWEB/DonWorry-FE",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T11:16:26Z",
+          "user": "moonjeongyuni",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/SWUWEB/DonWorry-FE/pull/39"
+        },
+        {
+          "issueTitle": "fix(mdxish): preserve invalid-HTML nesting from evaluated JSX expressions",
+          "htmlUrl": "https://github.com/readmeio/markdown/pull/1538",
+          "repository": "readmeio/markdown",
+          "state": "closed",
+          "comments": 3,
+          "createdAt": "2026-07-09T06:29:07Z",
+          "user": "eaglethrost",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/readmeio/markdown/pull/1538"
+        },
+        {
+          "issueTitle": "Cache MDX dev artifacts for Playwright",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/840",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T04:09:23Z",
+          "user": "kody-bot",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/840"
+        },
+        {
+          "issueTitle": "Replace post-cutover playbook with tracking issues",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/839",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 2,
+          "createdAt": "2026-07-09T01:32:59Z",
+          "user": "kody-bot",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/839"
+        },
+        {
+          "issueTitle": "Use local placeholder worker bindings",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/835",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T01:12:51Z",
+          "user": "kody-bot",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/835"
+        },
+        {
+          "issueTitle": "Remove Cloudinary migration script",
+          "htmlUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/834",
+          "repository": "kentcdodds/kentcdodds.com",
+          "state": "closed",
+          "comments": 1,
+          "createdAt": "2026-07-09T00:48:31Z",
+          "user": "kody-bot",
+          "isPullRequest": true,
+          "sourceUrl": "https://github.com/kentcdodds/kentcdodds.com/pull/834"
+        }
+      ],
+      "queryUrl": "https://api.github.com/search/issues?q=%22kentcdodds.com%22&per_page=50&sort=created&order=desc",
+      "latencyMs": 929,
+      "ranAt": "2026-07-26T06:07:16Z",
+      "note": "unauthenticated GitHub code/issue search, 10 req/min limit; one domain-level query per site"
+    }
+  ]
+}

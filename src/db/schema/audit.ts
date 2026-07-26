@@ -20,6 +20,7 @@ import {
   integer,
   jsonb,
   numeric,
+  primaryKey,
   smallint,
   text,
   timestamp,
@@ -84,7 +85,12 @@ export const auditPosts = offpage.table(
     postId: uuid("post_id").notNull(),
     postVersionId: uuid("post_version_id").notNull(),
   },
-  (t) => [unique("audit_posts_pk").on(t.workspaceId, t.auditId, t.postId)],
+  (t) => [
+    primaryKey({
+      name: "audit_posts_pk",
+      columns: [t.workspaceId, t.auditId, t.postId],
+    }),
+  ],
 );
 
 /** Append-only progress stream. SSE observes this; it never drives the work. */
@@ -236,7 +242,9 @@ export const probeWorkspaceCache = offpage.table(
     observedAt: timestamp("observed_at", { withTimezone: true }).notNull(),
     expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
   },
-  (t) => [unique("probe_ws_cache_pk").on(t.workspaceId, t.cacheKey)],
+  (t) => [
+    primaryKey({ name: "probe_ws_cache_pk", columns: [t.workspaceId, t.cacheKey] }),
+  ],
 );
 
 /**
