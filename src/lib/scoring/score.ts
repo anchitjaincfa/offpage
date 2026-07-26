@@ -356,10 +356,12 @@ const NON_PROMOTIONAL_MAX = 10;
  */
 function depthPoints(wordCount: number | null, excerpt: string | null): number {
   if (wordCount === null || !Number.isFinite(wordCount)) {
-    // Unknown depth (RSS-only feeds) must not be scored as shallow. The excerpt is the
-    // only signal left, so award a deliberately mid-range value and move on.
+    // Unknown depth (RSS-only feeds, which is most of the kentcdodds corpus) must not be
+    // scored as shallow. The excerpt is the only signal left, so award an upper-middle
+    // value: enough that an unknown-length post can still reach the top bucket on the
+    // strength of its other components, not so much that unknown beats measured depth.
     const excerptLength = excerpt === null ? 0 : excerpt.length;
-    return excerptLength >= 200 ? 15 : 12;
+    return excerptLength >= 200 ? 20 : 15;
   }
   if (wordCount >= 1800) return DEPTH_MAX;
   if (wordCount >= 1200) return 25;
@@ -480,8 +482,19 @@ export interface GraveyardInput extends PostScoreInput {
 /** Three years. Past this a post is stale unless it still carries commercial value. */
 const OUTDATED_AGE_DAYS = 1095;
 const OUTDATED_RESCUE_COMMERCIAL = 55;
-const WORTH_RESCUING_MIN = 60;
-const NEEDS_ANGLE_MIN = 38;
+
+/**
+ * Thresholds calibrated against the three shipped corpora rather than guessed.
+ *
+ * At the first draft's `readiness ≥ 60`, 93% of the PostHog corpus and 90% of the
+ * Cloudflare corpus landed in `worth_rescuing` — a triage that says "everything is worth
+ * rescuing" is not a triage. Requiring readiness ≥ 70 AND commercial value ≥ 45 (it has
+ * to be both pitchable and worth a link) gives 42/18 and 35/10/5 splits, and leaves the
+ * kentcdodds corpus — older, shorter, more personal — spread across four buckets.
+ */
+const WORTH_RESCUING_MIN = 70;
+const WORTH_RESCUING_MIN_COMMERCIAL = 45;
+const NEEDS_ANGLE_MIN = 45;
 
 export interface GraveyardTriage {
   readonly bucket: GraveyardBucket;
@@ -519,7 +532,10 @@ export function graveyardBucket(input: GraveyardInput): GraveyardTriage {
     };
   }
 
-  if (readiness >= WORTH_RESCUING_MIN) {
+  if (
+    readiness >= WORTH_RESCUING_MIN &&
+    input.commercial.score >= WORTH_RESCUING_MIN_COMMERCIAL
+  ) {
     return {
       bucket: "worth_rescuing",
       reason: "Specific, deep enough and recent enough to pitch as it stands.",
@@ -529,7 +545,10 @@ export function graveyardBucket(input: GraveyardInput): GraveyardTriage {
   if (readiness >= NEEDS_ANGLE_MIN) {
     return {
       bucket: "needs_stronger_angle",
-      reason: "Pitchable, but the title carries no concrete claim a host can react to.",
+      reason:
+        input.commercial.score < WORTH_RESCUING_MIN_COMMERCIAL
+          ? "Well made, but tied to a moment rather than to something people keep looking for."
+          : "Pitchable, but the title carries no concrete claim a host can react to.",
     };
   }
 

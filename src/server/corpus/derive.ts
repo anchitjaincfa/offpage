@@ -13,8 +13,16 @@
 
 import { getDomain } from "tldts";
 
-import { SCORING_POLICY_VERSION, type Verdict } from "@/contracts/audit";
-import type { CorpusPost, CorpusProbeRun } from "@/contracts/fixtures";
+import {
+  SCORING_POLICY_VERSION,
+  resolveTerminalState,
+  type Verdict,
+} from "@/contracts/audit";
+import {
+  CORPUS_VERSION,
+  type CorpusPost,
+  type CorpusProbeRun,
+} from "@/contracts/fixtures";
 import {
   PROBE_SET_V1,
   PROBE_SET_VERSION,
@@ -22,12 +30,36 @@ import {
   type ProbeDescriptor,
   type ProbeId,
 } from "@/contracts/probes";
-
 import type {
-  CorpusDomainProbeRun,
-  LoadedPost,
-  LoadedProbeFile,
-  LoadedSite,
+  DerivedAudit,
+  DerivedCadenceBucket,
+  DerivedCorpusFile,
+  DerivedCorpusHealth,
+  DerivedMatch,
+  DerivedOpportunity,
+  DerivedPostVerdict,
+  DerivedProbeCell,
+  DerivedProbeCoverage,
+  DerivedSiteSummary,
+  ProbeCellStatus,
+} from "@/contracts/views";
+import {
+  MIN_PITCHABLE_SCORE,
+  buildOpportunityIndex,
+  rankOpportunities,
+  type MatchOpportunity,
+} from "@/lib/matcher/match";
+import { triagePost, type ScorablePost } from "@/lib/scoring/score";
+import { detectChangepoint } from "@/lib/scoring/changepoint";
+
+import {
+  readCorpusCached,
+  type CorpusDomainProbeRun,
+  type CorpusSnapshot,
+  type LoadedPodcast,
+  type LoadedPost,
+  type LoadedProbeFile,
+  type LoadedSite,
 } from "./read";
 
 /* -------------------------------------------------------------------------- */
@@ -83,8 +115,13 @@ export interface PostAudit {
   /** e.g. `2 hits / 4 verdict-bearing probes (+1 contextual)`. */
   readonly receipt: string;
   readonly cells: readonly ProbeCell[];
-  /** Verdict-bearing evidence items only. Contextual hits never count here. */
+  /**
+   * Verdict-bearing probes that returned at least one piece of evidence.
+   * Probe-level so it can never exceed `verdictBearingCompleted`.
+   */
   readonly hitCount: number;
+  /** Total verdict-bearing evidence items. May exceed `hitCount`. */
+  readonly evidenceCount: number;
   readonly verdictBearingCompleted: number;
   readonly verdictBearingApplicable: number;
   readonly contextualCompleted: number;
@@ -270,19 +307,34 @@ function evidenceFor(
 /* -------------------------------------------------------------------------- */
 
 /**
- * Which probes may move a verdict in THIS deployment.
+ * Which probes may move a verdict for THIS SITE's audit.
  *
- * Verdict-bearing, minus credentialed probes that produced no run — Bing
- * Webmaster is unavailable without a connected account, and counting it as an
- * uncompleted probe would drag every post to INCOMPLETE forever. A credentialed
- * probe that *did* run is included, because then we really did look.
+ * A verdict-bearing probe counts only if the capture ran it per-post at least
+ * once for this site. Two real cases in the shipped corpus make this the only
+ * workable rule:
+ *
+ *  - `bing-wmt` needs a credential nobody connected, so it never ran. Counting
+ *    it as an uncompleted probe would pin every post to INCOMPLETE forever.
+ *  - `github-issues` was queried once **per domain**, never per post. A domain
+ *    hit says someone on GitHub linked the site, not that they linked post #37,
+ *    so it surfaces as a `DomainSignal` and must not sit in every post's
+ *    denominator as a permanently missing cell.
+ *
+ * Note this is decided per site, not per post. A post inside the probed subset
+ * and a post outside it get the SAME denominator — which is the point: the
+ * unprobed post then has NOT_RUN cells and correctly reads INCOMPLETE, rather
+ * than shrinking its own denominator to zero and claiming NO_EVIDENCE_FOUND.
  */
-function applicableProbes(
-  runs: ReadonlyMap<ProbeId, CorpusProbeRun>,
-): readonly ProbeDescriptor[] {
-  return PROBE_SET_V1.filter(
-    (probe) =>
-      probe.verdictBearing && (!probe.requiresCredential || runs.has(probe.id)),
+function siteApplicableProbeIds(
+  probeFile: LoadedProbeFile | null,
+): ReadonlySet<ProbeId> {
+  const perPostRuns = new Set<ProbeId>(
+    (probeFile?.probeRuns ?? []).map((run) => run.probe as ProbeId),
+  );
+  return new Set(
+    PROBE_SET_V1.filter(
+      (probe) => probe.verdictBearing && perPostRuns.has(probe.id),
+    ).map((probe) => probe.id),
   );
 }
 
@@ -329,6 +381,19 @@ function resolveVerdict(cells: readonly ProbeCell[]): VerdictOutcome {
   const verdictCells = cells.filter(
     (cell) => cell.verdictBearing && cell.applicable,
   );
+
+  // Zero applicable probes must never read as NO_EVIDENCE_FOUND. An empty
+  // denominator is the absence of an audit, not the absence of a link.
+  if (verdictCells.length === 0) {
+    return {
+      verdict: "INCOMPLETE",
+      selfCreatedOnly: false,
+      rationale: [
+        "No verdict-bearing probe ran against this post, so nothing about its outside pickup was established.",
+      ],
+    };
+  }
+
   const evidence = verdictCells.flatMap((cell) =>
     cell.evidence.map((item) => ({ cell, item })),
   );
@@ -420,6 +485,8 @@ export function derivePostAudit(args: {
   readonly siteRegistrableDomain: string | null;
   readonly post: LoadedPost;
   readonly runs: readonly CorpusProbeRun[];
+  /** Verdict-bearing probes this site's capture actually ran per-post. */
+  readonly applicableProbeIds: ReadonlySet<ProbeId>;
 }): PostAudit {
   const byProbe = new Map<ProbeId, CorpusProbeRun>();
   for (const run of args.runs) {
@@ -427,13 +494,11 @@ export function derivePostAudit(args: {
     byProbe.set(run.probe as ProbeId, run);
   }
 
-  const applicable = new Set(applicableProbes(byProbe).map((probe) => probe.id));
-
   const cells = PROBE_SET_V1.map((descriptor) =>
     buildCell(
       descriptor,
       byProbe.get(descriptor.id),
-      applicable.has(descriptor.id),
+      args.applicableProbeIds.has(descriptor.id),
       args.siteRegistrableDomain,
     ),
   ).filter(
@@ -447,7 +512,14 @@ export function derivePostAudit(args: {
   const verdictCells = cells.filter(
     (cell) => cell.verdictBearing && cell.applicable,
   );
-  const hitCount = verdictCells.reduce(
+
+  // PROBE-level, not evidence-level. The receipt renders as
+  // "N hits / M verdict-bearing probes", so a numerator that can exceed its
+  // denominator reads as a bug. Raw volume is `evidenceCount`.
+  const hitCount = verdictCells.filter(
+    (cell) => cell.evidence.length > 0,
+  ).length;
+  const evidenceCount = verdictCells.reduce(
     (total, cell) => total + cell.evidence.length,
     0,
   );
@@ -469,6 +541,7 @@ export function derivePostAudit(args: {
     }),
     cells,
     hitCount,
+    evidenceCount,
     verdictBearingCompleted,
     verdictBearingApplicable: verdictCells.length,
     contextualCompleted,
@@ -503,12 +576,15 @@ export function deriveSiteAudit(
     else runsByPost.set(run.postUrl, [run]);
   }
 
+  const applicableProbeIds = siteApplicableProbeIds(probeFile);
+
   const posts = site.posts.map((post) =>
     derivePostAudit({
       siteSlug: site.slug,
       siteRegistrableDomain,
       post,
       runs: runsByPost.get(post.url) ?? [],
+      applicableProbeIds,
     }),
   );
 
@@ -528,6 +604,22 @@ export function deriveSiteAudit(
   if (!probeFile) {
     warnings.push(
       `No probe results shipped for ${site.slug}; every post reads INCOMPLETE.`,
+    );
+  } else if (probeFile.postsProbedCount < site.posts.length) {
+    warnings.push(
+      `Probes ran against ${probeFile.postsProbedCount} of ${site.posts.length} posts. ` +
+        `The remaining ${site.posts.length - probeFile.postsProbedCount} read INCOMPLETE because they were never checked, not because nothing links to them.`,
+    );
+  }
+  const domainOnly = PROBE_SET_V1.filter(
+    (probe) =>
+      probe.verdictBearing &&
+      !applicableProbeIds.has(probe.id) &&
+      (probeFile?.domainRuns ?? []).some((run) => run.probe === probe.id),
+  );
+  for (const probe of domainOnly) {
+    warnings.push(
+      `${probe.displayName} was queried once for the whole domain, not per post, so it is reported as a domain signal and excluded from per-post receipts.`,
     );
   }
   for (const id of probeFile?.unknownProbeIds ?? []) {
@@ -604,4 +696,674 @@ function timestamp(post: CorpusPost): number {
   if (!post.publishedAt) return Number.NEGATIVE_INFINITY;
   const parsed = Date.parse(post.publishedAt);
   return Number.isNaN(parsed) ? Number.NEGATIVE_INFINITY : parsed;
+}
+
+/* ========================================================================== */
+/* View layer — the six functions `_data/view-models.ts` consumes             */
+/* ========================================================================== */
+
+/**
+ * Everything below returns plain JSON-serializable data with ISO-8601 date
+ * STRINGS, because these values cross the server/client boundary as props.
+ *
+ * They read through `readCorpusCached()` rather than `./load.ts` so this module
+ * stays free of `server-only` and remains importable by `seed-db.ts` under
+ * `tsx`. The per-site derivation and the per-site match ranking are both
+ * memoised, so a page that calls four of these functions still does one read and
+ * one BM25F pass.
+ */
+
+/** The snapshot capture time, used as `now` so every derived number is reproducible. */
+function snapshotNow(snapshot: CorpusSnapshot): Date {
+  const stamps = snapshot.sites
+    .map((site) => Date.parse(site.capturedAt))
+    .filter((value) => !Number.isNaN(value));
+  return stamps.length > 0 ? new Date(Math.max(...stamps)) : new Date(0);
+}
+
+let auditsMemo: Promise<ReadonlyMap<string, SiteAudit>> | null = null;
+
+async function siteAudits(): Promise<ReadonlyMap<string, SiteAudit>> {
+  if (!auditsMemo) {
+    auditsMemo = (async () => {
+      const snapshot = await readCorpusCached();
+      const audits = deriveAllSiteAudits({
+        sites: snapshot.sites,
+        probeFiles: snapshot.probeFiles,
+      });
+      return new Map(audits.map((audit) => [audit.site.slug, audit]));
+    })().catch((error: unknown) => {
+      auditsMemo = null;
+      throw error;
+    });
+  }
+  return auditsMemo;
+}
+
+/** Drops the derived memos. Pairs with `invalidateCorpusCache()`. */
+export function invalidateDerivedCache(): void {
+  auditsMemo = null;
+  matchesMemo = null;
+  opportunitiesMemo = null;
+}
+
+export async function getSites(): Promise<readonly DerivedSiteSummary[]> {
+  const snapshot = await readCorpusCached();
+  return snapshot.sites.map((site) => ({
+    slug: site.slug,
+    domain: site.domain,
+    name: site.name,
+    capturedAt: site.capturedAt,
+    postCount: site.posts.length,
+  }));
+}
+
+/* -------------------------------------------------------------------------- */
+/* Cadence                                                                     */
+/* -------------------------------------------------------------------------- */
+
+function monthKey(at: Date): string {
+  return `${at.getUTCFullYear()}-${String(at.getUTCMonth() + 1).padStart(2, "0")}`;
+}
+
+/**
+ * A DENSE ascending monthly series, including months with zero posts.
+ *
+ * A sparse series draws a bar chart that silently compresses a publishing gap
+ * into a narrow gutter — which is the exact opposite of what a cadence chart is
+ * for. Posts with no trustworthy date are simply absent from the series.
+ */
+function buildCadence(
+  posts: readonly LoadedPost[],
+): readonly DerivedCadenceBucket[] {
+  const counts = new Map<string, number>();
+  let earliest: Date | null = null;
+  let latest: Date | null = null;
+
+  for (const post of posts) {
+    if (!post.publishedAt) continue;
+    const ms = Date.parse(post.publishedAt);
+    if (Number.isNaN(ms)) continue;
+    const at = new Date(ms);
+    const key = monthKey(at);
+    counts.set(key, (counts.get(key) ?? 0) + 1);
+    if (earliest === null || ms < earliest.getTime()) earliest = at;
+    if (latest === null || ms > latest.getTime()) latest = at;
+  }
+
+  if (earliest === null || latest === null) return [];
+
+  const buckets: DerivedCadenceBucket[] = [];
+  const cursor = new Date(
+    Date.UTC(earliest.getUTCFullYear(), earliest.getUTCMonth(), 1),
+  );
+  const end = Date.UTC(latest.getUTCFullYear(), latest.getUTCMonth(), 1);
+
+  while (cursor.getTime() <= end) {
+    buckets.push({
+      monthStart: cursor.toISOString(),
+      posts: counts.get(monthKey(cursor)) ?? 0,
+    });
+    cursor.setUTCMonth(cursor.getUTCMonth() + 1);
+  }
+  return buckets;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Probe coverage                                                              */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * One row per probe in PROBE_SET_V1, including probes that never ran.
+ *
+ * Counts domain-scoped runs alongside per-post ones: `attempted` answers "did we
+ * query this source at all", and reporting `github-issues` as 0/0/0/0 when we
+ * demonstrably queried it once per domain would be false.
+ */
+function buildProbeCoverage(
+  probeFile: LoadedProbeFile | null,
+): readonly DerivedProbeCoverage[] {
+  const blank = () => ({
+    attempted: 0,
+    completed: 0,
+    hits: 0,
+    errors: 0,
+    unsupported: 0,
+  });
+  const tally = new Map<ProbeId, ReturnType<typeof blank>>(
+    PROBE_SET_V1.map((probe) => [probe.id, blank()]),
+  );
+
+  const record = (probeId: ProbeId, status: CorpusProbeRun["status"]): void => {
+    const row = tally.get(probeId);
+    if (!row) return;
+    row.attempted += 1;
+    if (status === "HIT") {
+      row.completed += 1;
+      row.hits += 1;
+    } else if (status === "MISS") {
+      row.completed += 1;
+    } else if (status === "ERROR") {
+      row.errors += 1;
+    } else {
+      row.unsupported += 1;
+    }
+  };
+
+  for (const run of probeFile?.probeRuns ?? []) {
+    record(run.probe as ProbeId, run.status);
+  }
+  for (const run of probeFile?.domainRuns ?? []) {
+    record(run.probe, run.status);
+  }
+
+  return PROBE_SET_V1.map((probe) => {
+    const row = tally.get(probe.id) ?? blank();
+    return { probeId: probe.id, ...row };
+  });
+}
+
+/* -------------------------------------------------------------------------- */
+/* Audit                                                                       */
+/* -------------------------------------------------------------------------- */
+
+export async function getAuditForSite(
+  slug: string,
+): Promise<DerivedAudit | null> {
+  const [snapshot, audits] = await Promise.all([
+    readCorpusCached(),
+    siteAudits(),
+  ]);
+  const audit = audits.get(slug);
+  if (!audit) return null;
+
+  const probeFile =
+    snapshot.probeFiles.find((file) => file.site === slug) ?? null;
+
+  const probeErrors = audit.posts.reduce(
+    (total, post) =>
+      total +
+      post.cells.filter(
+        (cell) => cell.status === "ERROR" || cell.status === "BLOCKED",
+      ).length,
+    0,
+  );
+
+  return {
+    siteSlug: audit.site.slug,
+    domain: audit.site.domain,
+    siteName: audit.site.name,
+    capturedAt: audit.site.capturedAt,
+    discovery: {
+      method: audit.site.discovery.method,
+      sourceUrl: audit.site.discovery.sourceUrl,
+      robotsUrl: audit.site.discovery.robotsUrl ?? null,
+    },
+    state: resolveTerminalState({
+      hasInventory: audit.posts.length > 0,
+      probeErrors,
+    }),
+    probeSetVersion: audit.probeSetVersion,
+    scoringPolicyVersion: audit.scoringPolicyVersion,
+    // Stays null for the captured corpus, always. The buyer supplies this; it is
+    // NEVER inferred from `changepoint.date`. Keeping the detected publishing
+    // surge and the actual AI rollout apart is a core product promise.
+    aiRolloutDate: null,
+    scores: {
+      postsTotal: audit.posts.length,
+      postsObserved: audit.verdictCounts.OBSERVED,
+      postsWeak: audit.verdictCounts.WEAK,
+      postsNoEvidence: audit.verdictCounts.NO_EVIDENCE_FOUND,
+      postsIncomplete: audit.verdictCounts.INCOMPLETE,
+      invisibilityScore: audit.invisibilityScore,
+      evidenceConfidence: audit.evidenceConfidence,
+    },
+    // `now` is the snapshot capture time, not wall clock, so the fallback
+    // windows this reports do not drift every time the page is rendered.
+    changepoint: detectChangepoint({
+      publishedAt: audit.site.posts.map((post) => post.publishedAt),
+      now: snapshotNow(snapshot),
+    }),
+    cadence: buildCadence(audit.site.posts),
+    probeCoverage: buildProbeCoverage(probeFile),
+    warnings: audit.warnings,
+  };
+}
+
+/* -------------------------------------------------------------------------- */
+/* Posts and verdicts                                                          */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * Capture status → presentation status.
+ *
+ * BLOCKED maps to `unsupported`, and NOT_RUN does too — both mean "we did not
+ * get an answer", which is a different claim from `miss` ("we looked and there
+ * was nothing"). `error` and `unsupported` are never folded into `miss`.
+ */
+function toCellStatus(status: CorpusCellStatus): ProbeCellStatus {
+  switch (status) {
+    case "HIT":
+      return "hit";
+    case "MISS":
+      return "miss";
+    case "ERROR":
+      return "error";
+    default:
+      return "unsupported";
+  }
+}
+
+function cellNote(cell: ProbeCell): string | null {
+  switch (cell.status) {
+    case "ERROR":
+      return "The source did not return a usable response, so absence was not established.";
+    case "BLOCKED":
+      return "The source refused the request.";
+    case "NOT_RUN":
+      return cell.descriptor.requiresCredential
+        ? "Credential not connected, so this source was never queried."
+        : "Not run for this post in the captured subset.";
+    default:
+      return null;
+  }
+}
+
+function toDerivedCells(
+  post: PostAudit,
+  observedAt: string | null,
+): readonly DerivedProbeCell[] {
+  return post.cells.map((cell) => ({
+    probeId: cell.probeId,
+    status: toCellStatus(cell.status),
+    hitCount: cell.evidence.length,
+    queryUrl: cell.queryUrl,
+    observedAt: cell.status === "NOT_RUN" ? null : observedAt,
+    note: cellNote(cell),
+  }));
+}
+
+export async function getPostsWithVerdicts(
+  slug: string,
+): Promise<readonly DerivedPostVerdict[]> {
+  const [audits, matchCounts] = await Promise.all([
+    siteAudits(),
+    matchCountsForSite(slug),
+  ]);
+  const audit = audits.get(slug);
+  if (!audit) return [];
+
+  const now = new Date(Date.parse(audit.site.capturedAt) || Date.now());
+
+  return audit.posts.map((post) => {
+    const scorable: ScorablePost = {
+      url: post.post.url,
+      title: post.post.title,
+      excerpt: post.post.excerpt ?? null,
+      wordCount: post.post.wordCount ?? null,
+      publishedAt: post.post.publishedAt,
+    };
+    const triage = triagePost({ post: scorable, now });
+
+    return {
+      postUrl: post.post.url,
+      title: post.post.title,
+      publishedAt: post.post.publishedAt,
+      wordCount: post.post.wordCount ?? null,
+      excerpt: post.post.excerpt ?? null,
+      verdict: post.verdict,
+      hitCount: post.hitCount,
+      evidenceCount: post.evidenceCount,
+      verdictBearingCompleted: post.verdictBearingCompleted,
+      contextualCompleted: post.contextualCompleted,
+      promotionReadiness: triage.promotionReadiness,
+      commercialValue: triage.commercialValue,
+      graveyardBucket: triage.graveyardBucket,
+      pitchableInsight: triage.pitchableInsight,
+      // TODO(pitch-angles): `src/lib/pitch/generate.ts` produces a full pitch,
+      // which needs a chosen opportunity AND spokesperson facts the corpus does
+      // not have. Emitting generic angles here would be filler, so this stays
+      // empty and the Recovery screen renders its explicit "no angle was
+      // generated" panel instead.
+      pitchAngles: [],
+      matchCount: matchCounts.get(post.post.url) ?? 0,
+      cells: toDerivedCells(post, audit.probesCapturedAt),
+    };
+  });
+}
+
+/* -------------------------------------------------------------------------- */
+/* Opportunities                                                               */
+/* -------------------------------------------------------------------------- */
+
+function podcastId(show: LoadedPodcast): string {
+  return `podcast:${show.feedUrl ?? show.collectionViewUrl ?? show.collectionName}`;
+}
+
+/**
+ * Guest likelihood stays NULL.
+ *
+ * The corpus records how many of at most eight recent episode titles matched a
+ * guest regex — a count over a tiny sample, not a 0-100 likelihood. The matcher
+ * takes the raw numerator and denominator via `guestEvidence` and applies its
+ * own Laplace smoothing; converting it to a percentage here would assert
+ * precision a sample of eight cannot support.
+ */
+function toDerivedOpportunities(
+  snapshot: CorpusSnapshot,
+): readonly DerivedOpportunity[] {
+  const out: DerivedOpportunity[] = [];
+
+  for (const show of snapshot.podcasts.podcasts) {
+    // Provenance or nothing: an address without the URL that proves where it
+    // came from is exactly what the guardrails forbid.
+    const hasProvenance = Boolean(show.ownerEmail && show.feedUrl);
+    out.push({
+      id: podcastId(show),
+      kind: "podcast",
+      name: show.collectionName,
+      publisher: show.artistName ?? null,
+      homepageUrl: show.collectionViewUrl ?? null,
+      description: show.description ?? null,
+      topics: show.genres ?? [],
+      categories: show.genres ?? [],
+      recentTitles: show.recentEpisodeTitles ?? [],
+      audienceEstimate: null,
+      authorityScore: null,
+      guestLikelihood: null,
+      difficultyTier: null,
+      lastPublishedAt: show.releaseDate ?? null,
+      itemCount: show.trackCount ?? null,
+      contactEmail: hasProvenance ? (show.ownerEmail ?? null) : null,
+      contactSourceUrl: hasProvenance ? (show.feedUrl ?? null) : null,
+      contactSourceKind: hasProvenance ? "feed_owner" : null,
+      isSynthetic: false,
+      syntheticNote: null,
+      source: "itunes",
+      capturedAt: snapshot.podcasts.capturedAt,
+    });
+  }
+
+  for (const letter of snapshot.newsletters.newsletters) {
+    out.push({
+      id: `newsletter:${letter.url}`,
+      kind: "newsletter",
+      name: letter.name,
+      publisher: null,
+      homepageUrl: letter.url,
+      description: letter.description ?? null,
+      topics: letter.category ? [letter.category] : [],
+      categories: letter.category ? [letter.category] : [],
+      recentTitles: [],
+      audienceEstimate: null,
+      authorityScore: null,
+      guestLikelihood: null,
+      difficultyTier: null,
+      lastPublishedAt: null,
+      itemCount: null,
+      contactEmail: null,
+      contactSourceUrl: null,
+      contactSourceKind: null,
+      isSynthetic: false,
+      syntheticNote: null,
+      source: "awesome-newsletters",
+      capturedAt: snapshot.newsletters.capturedAt,
+    });
+  }
+
+  for (const request of snapshot.quoteRequests.quoteRequests) {
+    out.push({
+      id: `quote-request:${request.id}`,
+      kind: "quote_request",
+      name: request.outlet,
+      publisher: request.outlet,
+      homepageUrl: null,
+      description: request.query,
+      topics: request.topics,
+      categories: request.topics,
+      recentTitles: [],
+      audienceEstimate: null,
+      authorityScore: null,
+      guestLikelihood: null,
+      difficultyTier: null,
+      lastPublishedAt: null,
+      itemCount: null,
+      contactEmail: null,
+      contactSourceUrl: null,
+      contactSourceKind: null,
+      isSynthetic: true,
+      // Carries the capture note through so the "Illustrative" badge can
+      // explain WHY the record is not live, rather than just asserting it.
+      syntheticNote: request.note ?? snapshot.quoteRequests.note ?? null,
+      source: "quote-request",
+      capturedAt: snapshot.quoteRequests.capturedAt,
+    });
+  }
+
+  return out;
+}
+
+let opportunitiesMemo: Promise<readonly DerivedOpportunity[]> | null = null;
+
+export async function getOpportunities(): Promise<
+  readonly DerivedOpportunity[]
+> {
+  if (!opportunitiesMemo) {
+    opportunitiesMemo = readCorpusCached()
+      .then(toDerivedOpportunities)
+      .catch((error: unknown) => {
+        opportunitiesMemo = null;
+        throw error;
+      });
+  }
+  return opportunitiesMemo;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Matching                                                                    */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * Relevance floor for a returned match. Below this the pairing is noise; the
+ * guardrail for actually pitching is much higher (`MIN_PITCHABLE_SCORE` = 75)
+ * and the UI renders that distinction itself.
+ */
+const MATCH_RELEVANCE_FLOOR = 40;
+
+/** Ranked matches kept per post. The Recovery screen shows the top 5 of these. */
+const MATCHES_PER_POST = 25;
+
+function toMatchOpportunity(
+  opportunity: DerivedOpportunity,
+  guestEvidence: { readonly matched: number; readonly sampled: number } | null,
+): MatchOpportunity {
+  return {
+    id: opportunity.id,
+    title: opportunity.name,
+    categories: opportunity.categories,
+    recentTitles: opportunity.recentTitles,
+    description: opportunity.description ?? "",
+    kind: opportunity.kind,
+    guestLikelihood: opportunity.guestLikelihood,
+    guestEvidence,
+    lastPublishedAt: opportunity.lastPublishedAt,
+    difficultyTier: opportunity.difficultyTier,
+    authorityScore: opportunity.authorityScore,
+  };
+}
+
+let matchesMemo: Map<
+  string,
+  Promise<ReadonlyMap<string, readonly DerivedMatch[]>>
+> | null = null;
+
+/**
+ * Ranks every opportunity against every post of one site, once.
+ *
+ * The BM25F index is built a single time and reused across all posts of the
+ * site — building it per post would be an O(posts × corpus) rebuild for an index
+ * that never changes.
+ */
+async function matchesForSite(
+  slug: string,
+): Promise<ReadonlyMap<string, readonly DerivedMatch[]>> {
+  if (!matchesMemo) matchesMemo = new Map();
+  const existing = matchesMemo.get(slug);
+  if (existing) return existing;
+
+  const pending = (async (): Promise<
+    ReadonlyMap<string, readonly DerivedMatch[]>
+  > => {
+    const [snapshot, audits, opportunities] = await Promise.all([
+      readCorpusCached(),
+      siteAudits(),
+      getOpportunities(),
+    ]);
+    const audit = audits.get(slug);
+    if (!audit) return new Map<string, readonly DerivedMatch[]>();
+
+    const byId = new Map(opportunities.map((item) => [item.id, item]));
+
+    const guestEvidenceById = new Map<
+      string,
+      { readonly matched: number; readonly sampled: number }
+    >();
+    for (const show of snapshot.podcasts.podcasts) {
+      if (
+        show.guestPatternHits !== undefined &&
+        show.guestPatternSampleSize !== undefined &&
+        show.guestPatternSampleSize > 0
+      ) {
+        guestEvidenceById.set(podcastId(show), {
+          matched: show.guestPatternHits,
+          sampled: show.guestPatternSampleSize,
+        });
+      }
+    }
+
+    const matchOpportunities = opportunities.map((item) =>
+      toMatchOpportunity(item, guestEvidenceById.get(item.id) ?? null),
+    );
+    const index = buildOpportunityIndex(matchOpportunities);
+    const now = snapshotNow(snapshot);
+
+    const result = new Map<string, readonly DerivedMatch[]>();
+    for (const post of audit.posts) {
+      const ranked = rankOpportunities({
+        post: {
+          url: post.post.url,
+          title: post.post.title,
+          excerpt: post.post.excerpt ?? null,
+          topics: [],
+        },
+        opportunities: matchOpportunities,
+        index,
+        now,
+        limit: MATCHES_PER_POST,
+      });
+
+      const matches: DerivedMatch[] = [];
+      for (const item of ranked) {
+        if (item.score < MATCH_RELEVANCE_FLOOR) continue;
+        const opportunity = byId.get(item.opportunityId);
+        if (!opportunity) continue;
+        matches.push({
+          id: `${post.post.url}::${item.opportunityId}`,
+          postUrl: post.post.url,
+          score: item.score,
+          rationale: item.rationale,
+          matchedTerms: item.matchedTerms,
+          opportunity,
+        });
+      }
+      result.set(post.post.url, matches);
+    }
+    return result;
+  })().catch((error: unknown) => {
+    matchesMemo?.delete(slug);
+    throw error;
+  });
+
+  matchesMemo.set(slug, pending);
+  return pending;
+}
+
+/**
+ * Pitchable match counts per post URL.
+ *
+ * Counts matches at or above the pitch guardrail, not every ranked pairing — the
+ * number the UI shows next to a post should mean "outlets we could actually
+ * pitch this to", not "outlets that share a word with it".
+ */
+async function matchCountsForSite(
+  slug: string,
+): Promise<ReadonlyMap<string, number>> {
+  const matches = await matchesForSite(slug);
+  const counts = new Map<string, number>();
+  for (const [postUrl, list] of matches) {
+    counts.set(
+      postUrl,
+      list.filter((match) => match.score >= MIN_PITCHABLE_SCORE).length,
+    );
+  }
+  return counts;
+}
+
+export async function getMatchesForPost(
+  postUrl: string,
+): Promise<readonly DerivedMatch[]> {
+  const snapshot = await readCorpusCached();
+  // Keyed by absolute post URL — the corpus has no database ids.
+  const site = snapshot.sites.find((candidate) =>
+    candidate.posts.some((post) => post.url === postUrl),
+  );
+  if (!site) return [];
+  return (await matchesForSite(site.slug)).get(postUrl) ?? [];
+}
+
+/* -------------------------------------------------------------------------- */
+/* Health                                                                      */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * The banner-facing view of corpus health.
+ *
+ * Distinct from `corpusHealth()` in `./health.ts`, which is the far more
+ * detailed ops-panel report. This one is deliberately small, JSON-serializable
+ * and free of `server-only`.
+ */
+export async function corpusHealth(): Promise<DerivedCorpusHealth> {
+  const snapshot = await readCorpusCached();
+
+  const loaded = snapshot.files.filter((file) => file.status === "loaded");
+
+  const files: DerivedCorpusFile[] = loaded.map((file) => ({
+    path: file.path,
+    records: file.records,
+    capturedAt: file.capturedAt,
+    // Quote requests are the one authored collection; everything else was
+    // captured from a live source.
+    live: file.kind !== "quote-requests",
+  }));
+
+  const generatedAt =
+    snapshot.manifest?.generatedAt ??
+    loaded
+      .map((file) => file.capturedAt)
+      .filter((stamp): stamp is string => typeof stamp === "string")
+      .sort()
+      .at(-1) ??
+    new Date(0).toISOString();
+
+  const blocked = new Set<string>(snapshot.manifest?.blockedSources ?? []);
+  for (const source of snapshot.quoteRequests.blockedSources) {
+    blocked.add(source.source);
+  }
+
+  return {
+    version: snapshot.version || CORPUS_VERSION,
+    generatedAt,
+    files,
+    blockedSources: [...blocked],
+  };
 }

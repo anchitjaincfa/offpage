@@ -30,8 +30,15 @@
  *     rejects; one is marked ADVERSARIAL because it is the exact false positive the
  *     lexical matcher is expected to make.
  *
- * The pool is 22 opportunities, deliberately including four shows in German and French
- * and several with no lexical hook at all, because a real catalogue is mostly noise.
+ * The pool is 22 opportunities (18 podcasts, 4 newsletters), deliberately including one
+ * German show, one French show, five shows that have been dormant for over 18 months and
+ * several with no lexical hook at all, because a real catalogue is mostly noise.
+ *
+ * MEASURED RESULT at the time of writing, `unjudgedPolicy: "ignore"`:
+ * macro precision@5 = 0.567, recall@10 = 0.467, MRR = 0.700.
+ * Under the harsher `"negative"` policy: precision@5 = 0.280, recall@10 = 0.467.
+ * With five posts these numbers carry error bars of roughly ±0.2 — they are a regression
+ * baseline and a way to catch a change that makes things worse, not a benchmark score.
  *
  * Judged pairs: see `EVAL_LABELS`. Unjudged pairs are handled by the harness's
  * `unjudgedPolicy` (default: excluded from the ranked list, TREC-style condensed lists).

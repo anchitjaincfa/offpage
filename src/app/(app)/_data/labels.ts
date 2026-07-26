@@ -8,6 +8,7 @@
 
 import type { OpportunityKind } from "@/db/schema/growth";
 import type { Verdict } from "@/contracts/audit";
+import type { ContactSourceKind } from "@/contracts/views";
 
 /** Guardrail literal from PLAN v2. A match below this is never pitchable. */
 export const MIN_MATCH_SCORE = 75;
@@ -23,7 +24,9 @@ export const OPPORTUNITY_KIND_LABELS: Record<OpportunityKind, string> = {
   roundup: "Roundup",
 };
 
-export type ContactSourceKind = "feed_owner" | "public_page" | "user_supplied";
+// Declared in `@/contracts/views` so the server derivation layer and these
+// client-safe labels share one union rather than two copies that can drift.
+export type { ContactSourceKind };
 
 export const CONTACT_SOURCE_LABELS: Record<ContactSourceKind, string> = {
   feed_owner: "Published in the outlet's own feed",

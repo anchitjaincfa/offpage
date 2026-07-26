@@ -106,8 +106,13 @@ function isCompleted(result: ProbeResult): boolean {
   return result.status === "hit" || result.status === "miss";
 }
 
-function hasIndependentEvidence(evidence: readonly Evidence[]): boolean {
-  return evidence.some((item) => item.selfCreated !== true);
+/**
+ * Evidence the site owner could not plausibly have created. This is the distinction that
+ * separates OBSERVED from WEAK: an author's own Hacker News submission is a signal, but
+ * it is not outside pickup.
+ */
+function independentEvidence(evidence: readonly Evidence[]): readonly Evidence[] {
+  return evidence.filter((item) => item.selfCreated !== true);
 }
 
 /** Verdict-bearing probes among an intended set. Used for the evidence-confidence denominator. */
@@ -180,13 +185,13 @@ export function computeVerdict(input: VerdictInput): VerdictReceipt {
     allApplicableMissed = false;
     hits += 1;
     evidenceCount += result.evidence.length;
-    const independent = result.evidence.filter((item) => item.selfCreated !== true);
+    const independent = independentEvidence(result.evidence);
     independentEvidenceCount += independent.length;
 
     if (
       observedProbeId === null &&
       descriptor.confidenceTier === "high" &&
-      hasIndependentEvidence(result.evidence)
+      independent.length > 0
     ) {
       observedProbeId = probeId;
     }

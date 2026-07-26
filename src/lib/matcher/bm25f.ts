@@ -27,10 +27,11 @@
  * The composite matcher needs a bounded lexical component. Normalising by the best score
  * in the candidate set would make scores incomparable between queries (a bad match in a
  * bad field would look perfect), so the divisor is instead a fixed, query-dependent
- * ceiling: what a document would score if every matchable query term appeared once in its
- * title. Terms absent from the entire corpus (df = 0) are excluded from that ceiling —
- * no document could ever match them, so charging every document for them would punish
- * documents for the query's vocabulary.
+ * ceiling: what a document would score if the query's `CEILING_TERM_LIMIT` most valuable
+ * matchable terms each appeared once in its title. Terms absent from the entire corpus
+ * (df = 0) are excluded — no document could ever match them, so charging every document
+ * for them would punish documents for the query's vocabulary. See `Bm25fIndex.ceiling`
+ * for why the term limit exists and what it measurably fixed.
  */
 
 /* -------------------------------------------------------------------------- */
