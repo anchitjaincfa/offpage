@@ -48,14 +48,13 @@ CREATE TABLE offpage.users (
   CONSTRAINT users_email_normalized_unique UNIQUE (email_normalized)
 );
 
--- NOTE: the TS declares only unique("memberships_pk"); there is no PRIMARY KEY.
 CREATE TABLE offpage.memberships (
   workspace_id  uuid        NOT NULL,
   user_id       uuid        NOT NULL,
   role          text        NOT NULL,
   created_at    timestamptz NOT NULL DEFAULT now(),
   updated_at    timestamptz NOT NULL DEFAULT now(),
-  CONSTRAINT memberships_pk UNIQUE (workspace_id, user_id),
+  CONSTRAINT memberships_pk PRIMARY KEY (workspace_id, user_id),
   CONSTRAINT memberships_role_check CHECK (role IN ('owner', 'member', 'viewer')),
   FOREIGN KEY (workspace_id) REFERENCES offpage.workspaces (id),
   FOREIGN KEY (user_id)      REFERENCES offpage.users (id)
@@ -125,7 +124,6 @@ CREATE TABLE offpage.posts (
 
 CREATE INDEX posts_site_seen_idx ON offpage.posts (workspace_id, site_id, last_seen_at);
 
--- NOTE: the TS declares only unique("post_url_aliases_pk"); there is no PRIMARY KEY.
 CREATE TABLE offpage.post_url_aliases (
   workspace_id   uuid        NOT NULL,
   post_id        uuid        NOT NULL,
@@ -134,7 +132,7 @@ CREATE TABLE offpage.post_url_aliases (
   alias_kind     text        NOT NULL,
   first_seen_at  timestamptz NOT NULL,
   last_seen_at   timestamptz NOT NULL,
-  CONSTRAINT post_url_aliases_pk UNIQUE (workspace_id, post_id, url_sha256),
+  CONSTRAINT post_url_aliases_pk PRIMARY KEY (workspace_id, post_id, url_sha256),
   CONSTRAINT post_url_aliases_alias_kind_check
     CHECK (alias_kind IN ('redirect', 'canonical', 'sitemap', 'feed')),
   CONSTRAINT post_url_aliases_url_sha256_len_check CHECK (octet_length(url_sha256) = 32),
@@ -265,27 +263,25 @@ CREATE TABLE offpage.crawl_frontier (
 
 CREATE INDEX crawl_frontier_claim_idx ON offpage.crawl_frontier (crawl_run_id, state, depth);
 
--- NOTE: the TS declares only unique("crawl_post_observations_pk"); there is no PRIMARY KEY.
 CREATE TABLE offpage.crawl_post_observations (
   workspace_id     uuid        NOT NULL,
   crawl_run_id     uuid        NOT NULL,
   post_id          uuid        NOT NULL,
   post_version_id  uuid        NOT NULL,
   observed_at      timestamptz NOT NULL,
-  CONSTRAINT crawl_post_observations_pk UNIQUE (workspace_id, crawl_run_id, post_id),
+  CONSTRAINT crawl_post_observations_pk PRIMARY KEY (workspace_id, crawl_run_id, post_id),
   FOREIGN KEY (workspace_id, crawl_run_id)    REFERENCES offpage.crawl_runs (workspace_id, id),
   FOREIGN KEY (workspace_id, post_id)         REFERENCES offpage.posts (workspace_id, id),
   FOREIGN KEY (workspace_id, post_version_id) REFERENCES offpage.post_versions (workspace_id, id)
 );
 
 -- Frozen snapshot of exactly which post versions this audit judged.
--- NOTE: the TS declares only unique("audit_posts_pk"); there is no PRIMARY KEY.
 CREATE TABLE offpage.audit_posts (
   workspace_id     uuid NOT NULL,
   audit_id         uuid NOT NULL,
   post_id          uuid NOT NULL,
   post_version_id  uuid NOT NULL,
-  CONSTRAINT audit_posts_pk UNIQUE (workspace_id, audit_id, post_id),
+  CONSTRAINT audit_posts_pk PRIMARY KEY (workspace_id, audit_id, post_id),
   FOREIGN KEY (workspace_id, audit_id)        REFERENCES offpage.audits (workspace_id, id),
   FOREIGN KEY (workspace_id, post_id)         REFERENCES offpage.posts (workspace_id, id),
   FOREIGN KEY (workspace_id, post_version_id) REFERENCES offpage.post_versions (workspace_id, id)
@@ -383,12 +379,12 @@ CREATE TABLE offpage.probe_public_cache (
   probe_version  text        NOT NULL,
   result         jsonb       NOT NULL,
   observed_at    timestamptz NOT NULL,
-  expires_at     timestamptz NOT NULL
+  expires_at     timestamptz NOT NULL,
+  CONSTRAINT probe_public_cache_cache_key_len_check CHECK (octet_length(cache_key) = 32)
 );
 
 CREATE INDEX probe_public_cache_expiry_idx ON offpage.probe_public_cache (expires_at);
 
--- NOTE: the TS declares only unique("probe_ws_cache_pk"); there is no PRIMARY KEY.
 CREATE TABLE offpage.probe_workspace_cache (
   workspace_id            uuid        NOT NULL,
   cache_key               bytea       NOT NULL,
@@ -399,7 +395,8 @@ CREATE TABLE offpage.probe_workspace_cache (
   result                  jsonb       NOT NULL,
   observed_at             timestamptz NOT NULL,
   expires_at              timestamptz NOT NULL,
-  CONSTRAINT probe_ws_cache_pk UNIQUE (workspace_id, cache_key),
+  CONSTRAINT probe_ws_cache_pk PRIMARY KEY (workspace_id, cache_key),
+  CONSTRAINT probe_workspace_cache_cache_key_len_check CHECK (octet_length(cache_key) = 32),
   FOREIGN KEY (workspace_id) REFERENCES offpage.workspaces (id)
 );
 
@@ -673,6 +670,9 @@ CREATE TABLE offpage.matches (
   matched_terms             jsonb         NOT NULL DEFAULT '[]'::jsonb,
   created_at                timestamptz   NOT NULL DEFAULT now(),
   updated_at                timestamptz   NOT NULL DEFAULT now(),
+  -- Required so `pitches.match_id` can use a COMPOSITE tenant FK. Without it a
+  -- pitch could reference a match belonging to another workspace.
+  CONSTRAINT matches_ws_id_uq UNIQUE (workspace_id, id),
   CONSTRAINT matches_uq UNIQUE (workspace_id, audit_id, post_id, workspace_opportunity_id, matcher_version),
   FOREIGN KEY (workspace_id, audit_id) REFERENCES offpage.audits (workspace_id, id),
   FOREIGN KEY (workspace_id, post_id)  REFERENCES offpage.posts (workspace_id, id),
@@ -744,9 +744,7 @@ CREATE TABLE offpage.pitches (
   )),
   CONSTRAINT pitches_generator_check CHECK (generator IN ('template', 'llm_assisted')),
   CONSTRAINT pitches_guardrail_status_check CHECK (guardrail_status IN ('pass', 'warn', 'block')),
-  -- NOTE: `matches` has no UNIQUE (workspace_id, id), so this cannot be a composite
-  -- tenant FK. See drizzle/README.md — the TS schema is missing `matches_ws_id_uq`.
-  FOREIGN KEY (match_id) REFERENCES offpage.matches (id),
+  FOREIGN KEY (workspace_id, match_id)    REFERENCES offpage.matches (workspace_id, id),
   FOREIGN KEY (workspace_id, post_id)     REFERENCES offpage.posts (workspace_id, id),
   FOREIGN KEY (workspace_id, campaign_id) REFERENCES offpage.campaigns (workspace_id, id),
   FOREIGN KEY (workspace_id, contact_id)  REFERENCES offpage.opportunity_contacts (workspace_id, id),

@@ -149,12 +149,14 @@ def probe_wikipedia(site, posts):
 
 
 # ------------------------------------------------------------- 3. Wayback CDX
-def probe_wayback(site, posts):
-    runs = []
-    for p in posts:
+def _wayback_one(p):
         u = p["url"]
         q = f"https://web.archive.org/cdx/search/cdx?url={enc(u)}&output=json&limit=5"
         code, data, lat, raw = curl_json(q, timeout="45")
+        if code in ("503", "429", "000"):  # transient; one retry
+            time.sleep(3)
+            code, data, lat2, raw = curl_json(q, timeout="45")
+            lat += lat2
         status, hits, first, last = "MISS", [], None, None
         if code != "200":
             status = "BLOCKED" if code in ("403", "429", "503") else "ERROR"
@@ -175,6 +177,10 @@ def probe_wayback(site, posts):
         # companion call for the most recent capture
         q2 = f"https://web.archive.org/cdx/search/cdx?url={enc(u)}&output=json&limit=-1"
         code2, data2, lat2, _ = curl_json(q2, timeout="45")
+        if code2 in ("503", "429", "000"):
+            time.sleep(3)
+            code2, data2, lat3, _ = curl_json(q2, timeout="45")
+            lat2 += lat3
         if code2 == "200" and isinstance(data2, list) and len(data2) > 1:
             last = dict(zip(data2[0], data2[1])).get("timestamp")
 
@@ -182,16 +188,26 @@ def probe_wayback(site, posts):
             return (f"{t[0:4]}-{t[4:6]}-{t[6:8]}T{t[8:10]}:{t[10:12]}:{t[12:14]}Z"
                     if t and len(t) >= 14 else None)
 
-        runs.append({
+        print(f"    wb {status:5s} first={ts(first)} last={ts(last)} {u[:55]}")
+        return {
             "probe": "wayback-cdx", "scope": "post", "postUrl": u, "target": u,
             "status": status, "httpStatus": code,
             "firstSeen": ts(first), "lastSeen": ts(last),
             "firstSeenRaw": first, "lastSeenRaw": last,
             "hits": hits, "queryUrl": q, "lastSeenQueryUrl": q2,
             "latencyMs": lat + lat2, "ranAt": NOW,
-        })
-        print(f"    wb {status:5s} first={ts(first)} last={ts(last)} {u[:55]}")
-        time.sleep(0.8)
+        }
+
+
+def probe_wayback(site, posts):
+    # web.archive.org CDX runs 20-45s per call and intermittently 503s, so a small
+    # thread pool (4) is used instead of a strict 1-req/sec serial loop. That is
+    # still a very light load on the endpoint and keeps the capture tractable.
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        runs = list(ex.map(_wayback_one, posts))
+    order = {p["url"]: i for i, p in enumerate(posts)}
+    runs.sort(key=lambda r: order[r["postUrl"]])
     return runs
 
 

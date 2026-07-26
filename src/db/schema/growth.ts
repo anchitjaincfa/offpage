@@ -193,6 +193,9 @@ export const matches = offpage.table(
     ...timestamps,
   },
   (t) => [
+    // Required so `pitches.match_id` can use a COMPOSITE tenant FK. Without it a
+    // pitch could reference a match belonging to another workspace.
+    unique("matches_ws_id_uq").on(t.workspaceId, t.id),
     unique("matches_uq").on(
       t.workspaceId,
       t.auditId,
